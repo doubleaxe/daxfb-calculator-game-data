@@ -1,0 +1,1282 @@
+[
+ [
+  "fL",
+  "Aluminiowy złom"
+ ],
+ [
+  "fK",
+  "Aluminium"
+ ],
+ [
+  "6K",
+  "Amoniak"
+ ],
+ [
+  "6N",
+  "Antybiotyki"
+ ],
+ [
+  "g6",
+  "Artykuły biurowe"
+ ],
+ [
+  "g2",
+  "Artykuły luksusowe"
+ ],
+ [
+  "87",
+  "Artykuły medyczne"
+ ],
+ [
+  "88",
+  "Artykuły medyczne II"
+ ],
+ [
+  "89",
+  "Artykuły medyczne III"
+ ],
+ [
+  "7L",
+  "Artykuły użytku domowego"
+ ],
+ [
+  "3r",
+  "Assembly I"
+ ],
+ [
+  "3h",
+  "Assembly II"
+ ],
+ [
+  "2O",
+  "Assembly III"
+ ],
+ [
+  "2o",
+  "Assembly IV"
+ ],
+ [
+  "2d",
+  "Assembly V"
+ ],
+ [
+  "8u",
+  "Azot"
+ ],
+ [
+  "1S",
+  "Betoniarnia"
+ ],
+ [
+  "1P",
+  "Betoniarnia II"
+ ],
+ [
+  "1M",
+  "Betoniarnia III"
+ ],
+ [
+  "6O",
+  "Biomasa"
+ ],
+ [
+  "S",
+  "Bioreaktor beztlenowy"
+ ],
+ [
+  "1i",
+  "Bojler"
+ ],
+ [
+  "1u",
+  "Bojler elektryczny"
+ ],
+ [
+  "1m",
+  "Bojler gazowy"
+ ],
+ [
+  "fO",
+  "Boksyt"
+ ],
+ [
+  "1K",
+  "Cegielnia"
+ ],
+ [
+  "6W",
+  "Cement"
+ ],
+ [
+  "6P",
+  "Chleb"
+ ],
+ [
+  "4c",
+  "Chłodnia kominowa"
+ ],
+ [
+  "4g",
+  "Chłodnia kominowa II"
+ ],
+ [
+  "1I",
+  "Chłodziarka wody"
+ ],
+ [
+  "6Z",
+  "Chlor"
+ ],
+ [
+  "gf",
+  "Chlorek tytanu"
+ ],
+ [
+  "gg",
+  "Chlorek tytanu (czysty)"
+ ],
+ [
+  "6T",
+  "Ciasto"
+ ],
+ [
+  "8Z",
+  "Cukier"
+ ],
+ [
+  "g9",
+  "Czerwony szlam"
+ ],
+ [
+  "9a",
+  "Części do pojazdów"
+ ],
+ [
+  "9b",
+  "Części do pojazdów II"
+ ],
+ [
+  "9c",
+  "Części do pojazdów III"
+ ],
+ [
+  "84",
+  "Części mechaniczne"
+ ],
+ [
+  "gb",
+  "Części sondy kosmicznej"
+ ],
+ [
+  "gc",
+  "Części stacji kosmicznej"
+ ],
+ [
+  "gd",
+  "Części stacji kosmicznej (podstawowe)"
+ ],
+ [
+  "g8",
+  "Części torów kolejowych"
+ ],
+ [
+  "fN",
+  "Części wzmacniacza asteroid"
+ ],
+ [
+  "7Z",
+  "Części zamienne I"
+ ],
+ [
+  "80",
+  "Części zamienne II"
+ ],
+ [
+  "81",
+  "Części zamienne III"
+ ],
+ [
+  "5J",
+  "Destylator (faza I)"
+ ],
+ [
+  "5L",
+  "Destylator (Faza II)"
+ ],
+ [
+  "5N",
+  "Destylator (Faza III)"
+ ],
+ [
+  "fW",
+  "Diament"
+ ],
+ [
+  "g0",
+  "Dobra importowane"
+ ],
+ [
+  "9i",
+  "Drewno"
+ ],
+ [
+  "6V",
+  "Dwutlenek węgla"
+ ],
+ [
+  "5a",
+  "Elektroliza miedzi"
+ ],
+ [
+  "40",
+  "Elektrolizer"
+ ],
+ [
+  "c0",
+  "Elektrolizer II"
+ ],
+ [
+  "7m",
+  "Elektronika"
+ ],
+ [
+  "7n",
+  "Elektronika II"
+ ],
+ [
+  "7o",
+  "Elektronika III"
+ ],
+ [
+  "fY",
+  "Elektronika IV"
+ ],
+ [
+  "78",
+  "Elektronika użytkowa"
+ ],
+ [
+  "7l",
+  "Elektryczność"
+ ],
+ [
+  "85",
+  "Energia mechaniczna"
+ ],
+ [
+  "7p",
+  "Etanol"
+ ],
+ [
+  "7u",
+  "Filtr"
+ ],
+ [
+  "D",
+  "Flara"
+ ],
+ [
+  "7N",
+  "Fluorowodór"
+ ],
+ [
+  "gk",
+  "Gąbka tytanowa"
+ ],
+ [
+  "7y",
+  "Gaz ziemny"
+ ],
+ [
+  "8",
+  "Generator Diesla"
+ ],
+ [
+  "b5",
+  "Generator Diesla II"
+ ],
+ [
+  "4",
+  "Generator elektryczny"
+ ],
+ [
+  "5",
+  "Generator elektryczny (duży)"
+ ],
+ [
+  "7i",
+  "Gleba"
+ ],
+ [
+  "7H",
+  "Grafit"
+ ],
+ [
+  "8E",
+  "Guma"
+ ],
+ [
+  "5j",
+  "Huta szkła"
+ ],
+ [
+  "5h",
+  "Huta szkła II"
+ ],
+ [
+  "7k",
+  "Jajka"
+ ],
+ [
+  "8D",
+  "Kamień"
+ ],
+ [
+  "8H",
+  "Kiełbasa"
+ ],
+ [
+  "18",
+  "Kiwon"
+ ],
+ [
+  "gD",
+  "Koło zamachowe"
+ ],
+ [
+  "k",
+  "Komin"
+ ],
+ [
+  "c",
+  "Komin (duży)"
+ ],
+ [
+  "71",
+  "Kompost"
+ ],
+ [
+  "7D",
+  "Koncentrat rudy złota"
+ ],
+ [
+  "dm",
+  "Koncentrat uranowy (yellowcake)"
+ ],
+ [
+  "5f",
+  "Konwertor"
+ ],
+ [
+  "5d",
+  "Konwertor II"
+ ],
+ [
+  "7c",
+  "Kruszona ruda miedzi"
+ ],
+ [
+  "gi",
+  "Kruszona ruda tytanu"
+ ],
+ [
+  "7R",
+  "Kruszona ruda żelaza"
+ ],
+ [
+  "7E",
+  "Kruszona ruda złota"
+ ],
+ [
+  "dd",
+  "Kruszony kwarc"
+ ],
+ [
+  "8N",
+  "Kruszony żużel"
+ ],
+ [
+  "5l",
+  "Krystalizator"
+ ],
+ [
+  "8K",
+  "Krzem polikrystaliczny"
+ ],
+ [
+  "7e",
+  "Kukurydza"
+ ],
+ [
+  "8B",
+  "Kwarc"
+ ],
+ [
+  "6I",
+  "Kwas"
+ ],
+ [
+  "8S",
+  "Kwaśna woda"
+ ],
+ [
+  "7X",
+  "Lekki olej"
+ ],
+ [
+  "8z",
+  "Mak"
+ ],
+ [
+  "7v",
+  "Mąka"
+ ],
+ [
+  "3N",
+  "Maszyna do mikroprocesorów"
+ ],
+ [
+  "3A",
+  "Maszyna do mikroprocesorów 2"
+ ],
+ [
+  "es",
+  "Maszyna do polerowania soczewek"
+ ],
+ [
+  "5P",
+  "Maszyna do produkcji gumy"
+ ],
+ [
+  "74",
+  "Materiały budowlane"
+ ],
+ [
+  "75",
+  "Materiały budowlane II"
+ ],
+ [
+  "76",
+  "Materiały budowlane III"
+ ],
+ [
+  "77",
+  "Materiały budowlane IV"
+ ],
+ [
+  "8C",
+  "Materiały do recyklingu"
+ ],
+ [
+  "7J",
+  "Mazut"
+ ],
+ [
+  "7a",
+  "Miedź"
+ ],
+ [
+  "7d",
+  "Miedziany złom"
+ ],
+ [
+  "82",
+  "Mięso"
+ ],
+ [
+  "1X",
+  "Mieszalnik"
+ ],
+ [
+  "bh",
+  "Mieszalnik II"
+ ],
+ [
+  "eR",
+  "Mieszalnik stopów"
+ ],
+ [
+  "7A",
+  "Mieszanka szklana"
+ ],
+ [
+  "8b",
+  "Mikrochipy"
+ ],
+ [
+  "8c",
+  "Mikrochipy etap 1 a"
+ ],
+ [
+  "8d",
+  "Mikrochipy etap 1 b"
+ ],
+ [
+  "8e",
+  "Mikrochipy etap 1 c"
+ ],
+ [
+  "8f",
+  "Mikrochipy etap 2 a"
+ ],
+ [
+  "8g",
+  "Mikrochipy etap 2 b"
+ ],
+ [
+  "8h",
+  "Mikrochipy etap 2 c"
+ ],
+ [
+  "8i",
+  "Mikrochipy etap 3 a"
+ ],
+ [
+  "8j",
+  "Mikrochipy etap 3 b"
+ ],
+ [
+  "8k",
+  "Mikrochipy etap 3 c"
+ ],
+ [
+  "8l",
+  "Mikrochipy etap 4 a"
+ ],
+ [
+  "8m",
+  "Mikrochipy etap 4 b"
+ ],
+ [
+  "6k",
+  "Młyn"
+ ],
+ [
+  "4o",
+  "Młyn kulowy"
+ ],
+ [
+  "cf",
+  "Młyn kulowy (duży)"
+ ],
+ [
+  "72",
+  "Moc obliczeniowa"
+ ],
+ [
+  "8s",
+  "Morfina"
+ ],
+ [
+  "8t",
+  "Nafta"
+ ],
+ [
+  "7r",
+  "Nawóz (organiczny)"
+ ],
+ [
+  "7s",
+  "Nawóz I"
+ ],
+ [
+  "7t",
+  "Nawóz II"
+ ],
+ [
+  "dg",
+  "Nieaktywne odpady"
+ ],
+ [
+  "O",
+  "Oczyszczalnia ścieków"
+ ],
+ [
+  "52",
+  "Odlewnia chłodzona"
+ ],
+ [
+  "50",
+  "Odlewnia chłodzona II"
+ ],
+ [
+  "57",
+  "Odlewnia metali"
+ ],
+ [
+  "54",
+  "Odlewnia metali II"
+ ],
+ [
+  "9d",
+  "Odpady"
+ ],
+ [
+  "1E",
+  "Odsalarnia termiczna"
+ ],
+ [
+  "df",
+  "Odzyskany uran (1%)"
+ ],
+ [
+  "eM",
+  "Ogniwo elektrolizy aluminium"
+ ],
+ [
+  "8R",
+  "Ogniwo monokrystaliczne"
+ ],
+ [
+  "8Q",
+  "Ogniwo słoneczne"
+ ],
+ [
+  "79",
+  "Olej do gotowania"
+ ],
+ [
+  "7h",
+  "Olej napędowy (diesel)"
+ ],
+ [
+  "8O",
+  "Osad"
+ ],
+ [
+  "48",
+  "Osadnik"
+ ],
+ [
+  "7x",
+  "Owoce"
+ ],
+ [
+  "7w",
+  "Pakiet żywności"
+ ],
+ [
+  "fQ",
+  "Paliwo chemiczne"
+ ],
+ [
+  "cY",
+  "Paliwo płaszczowe"
+ ],
+ [
+  "d1",
+  "Paliwo rdzenia"
+ ],
+ [
+  "d2",
+  "Paliwo rdzenia (zużyte)"
+ ],
+ [
+  "fU",
+  "Panel kompozytowy"
+ ],
+ [
+  "6",
+  "Panel słoneczny"
+ ],
+ [
+  "7",
+  "Panel słoneczny (mono)"
+ ],
+ [
+  "db",
+  "Papier"
+ ],
+ [
+  "8X",
+  "Para niskociśnieniowa"
+ ],
+ [
+  "di",
+  "Para superciśnieniowa"
+ ],
+ [
+  "8W",
+  "Para wysokociśnieniowa"
+ ],
+ [
+  "fX",
+  "Pasta diamentowa"
+ ],
+ [
+  "6M",
+  "Pasza"
+ ],
+ [
+  "d9",
+  "Piach przemysłowy"
+ ],
+ [
+  "8G",
+  "Piasek"
+ ],
+ [
+  "5p",
+  "Piec do wytopu złota"
+ ],
+ [
+  "4T",
+  "Piec hutniczy"
+ ],
+ [
+  "4M",
+  "Piec hutniczy II"
+ ],
+ [
+  "4K",
+  "Piec łukowy"
+ ],
+ [
+  "4C",
+  "Piec łukowy II"
+ ],
+ [
+  "4A",
+  "Piec obrotowy"
+ ],
+ [
+  "4x",
+  "Piec obrotowy (gaz)"
+ ],
+ [
+  "6x",
+  "Piekarnia"
+ ],
+ [
+  "8y",
+  "Plastik"
+ ],
+ [
+  "dc",
+  "Pluton"
+ ],
+ [
+  "73",
+  "Płyta betonowa"
+ ],
+ [
+  "8x",
+  "Płytka drukowana"
+ ],
+ [
+  "1a",
+  "Pompa wód gruntowych"
+ ],
+ [
+  "1e",
+  "Pompa wody morskiej"
+ ],
+ [
+  "1g",
+  "Pompa wody morskiej (wysoka)"
+ ],
+ [
+  "1c",
+  "Pompa wtryskowa gazu"
+ ],
+ [
+  "bB",
+  "Prasa"
+ ],
+ [
+  "da",
+  "Pręt MOX"
+ ],
+ [
+  "98",
+  "Pręt uranowy"
+ ],
+ [
+  "d6",
+  "Produkt rozszczepienia"
+ ],
+ [
+  "9",
+  "Prosty destylator"
+ ],
+ [
+  "8P",
+  "Przekąska"
+ ],
+ [
+  "6p",
+  "Przetwarzacz żywności"
+ ],
+ [
+  "9h",
+  "Pszenica"
+ ],
+ [
+  "fS",
+  "Rdzeń kompozytowy"
+ ],
+ [
+  "fT",
+  "Rdzeń kompozytowy (podstawowy)"
+ ],
+ [
+  "eq",
+  "Reaktor HPHT (prod. diamenty)"
+ ],
+ [
+  "fR",
+  "Reaktor kompaktowy"
+ ],
+ [
+  "5V",
+  "Reaktor krakingowy"
+ ],
+ [
+  "5n",
+  "Reaktor krzemowy"
+ ],
+ [
+  "62",
+  "Reformer wodorowy"
+ ],
+ [
+  "4m",
+  "Retorta"
+ ],
+ [
+  "7g",
+  "Ropa naftowa"
+ ],
+ [
+  "6S",
+  "Rozbite szkło"
+ ],
+ [
+  "bH",
+  "Rozdrabniarka"
+ ],
+ [
+  "7b",
+  "Ruda miedzi"
+ ],
+ [
+  "gh",
+  "Ruda tytanu"
+ ],
+ [
+  "95",
+  "Ruda uranu"
+ ],
+ [
+  "7Q",
+  "Ruda żelaza"
+ ],
+ [
+  "7C",
+  "Ruda złota"
+ ],
+ [
+  "6U",
+  "Rzepak"
+ ],
+ [
+  "dj",
+  "Sadzonka drzewa"
+ ],
+ [
+  "1A",
+  "Salina"
+ ],
+ [
+  "1w",
+  "Salina (podgrzewana)"
+ ],
+ [
+  "6Y",
+  "Schłodzona woda"
+ ],
+ [
+  "9e",
+  "Ścieki"
+ ],
+ [
+  "3y",
+  "Separator powietrza"
+ ],
+ [
+  "8J",
+  "Serwer"
+ ],
+ [
+  "91",
+  "Siarka"
+ ],
+ [
+  "ad",
+  "Składowisko odpadów promieniotwórczych"
+ ],
+ [
+  "M",
+  "Skruber spalin"
+ ],
+ [
+  "g1",
+  "Soczewka"
+ ],
+ [
+  "8T",
+  "Soja"
+ ],
+ [
+  "8F",
+  "Sól"
+ ],
+ [
+  "6R",
+  "Solanka"
+ ],
+ [
+  "10",
+  "Spalarnia odpadów stałych"
+ ],
+ [
+  "bP",
+  "Spalarnia śmieci"
+ ],
+ [
+  "7q",
+  "Spaliny"
+ ],
+ [
+  "de",
+  "Sprasowane materiały do recyklingu"
+ ],
+ [
+  "dk",
+  "Sprasowane odpady"
+ ],
+ [
+  "fM",
+  "Sprasowany aluminiowy złom"
+ ],
+ [
+  "d0",
+  "Sprasowany miedziany złom"
+ ],
+ [
+  "d8",
+  "Sprasowany żelazny złom"
+ ],
+ [
+  "d7",
+  "Sprasowany złoty złom"
+ ],
+ [
+  "96",
+  "Sproszkowana ruda uranu"
+ ],
+ [
+  "7F",
+  "Sproszkowana ruda złota"
+ ],
+ [
+  "fP",
+  "Sproszkowany boksyt"
+ ],
+ [
+  "7K",
+  "Sprzęt AGD"
+ ],
+ [
+  "7T",
+  "Sprzęt laboratoryjny"
+ ],
+ [
+  "7U",
+  "Sprzęt laboratoryjny II"
+ ],
+ [
+  "7V",
+  "Sprzęt laboratoryjny III"
+ ],
+ [
+  "7W",
+  "Sprzęt laboratoryjny IV"
+ ],
+ [
+  "8a",
+  "Średni olej"
+ ],
+ [
+  "7j",
+  "Środek dezynfekujący"
+ ],
+ [
+  "6L",
+  "Środki znieczulające"
+ ],
+ [
+  "8Y",
+  "Stal"
+ ],
+ [
+  "ge",
+  "Stop tytanu"
+ ],
+ [
+  "8n",
+  "Stopiona miedź"
+ ],
+ [
+  "8r",
+  "Stopiona stal"
+ ],
+ [
+  "g3",
+  "Stopione aluminium"
+ ],
+ [
+  "8o",
+  "Stopione szkło"
+ ],
+ [
+  "8p",
+  "Stopione żelazo"
+ ],
+ [
+  "8q",
+  "Stopiony krzem"
+ ],
+ [
+  "g5",
+  "Stopiony stop tytanu"
+ ],
+ [
+  "g4",
+  "Stopiony tytan"
+ ],
+ [
+  "7z",
+  "Szkło"
+ ],
+ [
+  "8w",
+  "Tlen"
+ ],
+ [
+  "fJ",
+  "Tlenek glinu"
+ ],
+ [
+  "92",
+  "Tofu"
+ ],
+ [
+  "93",
+  "Toksyczny szlam"
+ ],
+ [
+  "83",
+  "Trimmingi mięsne"
+ ],
+ [
+  "90",
+  "Trzcina cukrowa"
+ ],
+ [
+  "3",
+  "Turbina niskociśnieniowa"
+ ],
+ [
+  "2",
+  "Turbina niskociśnieniowa II"
+ ],
+ [
+  "b4",
+  "Turbina superciśnieniowa"
+ ],
+ [
+  "1",
+  "Turbina wysokociśnieniowa"
+ ],
+ [
+  "0",
+  "Turbina wysokociśnieniowa II"
+ ],
+ [
+  "6X",
+  "Tusza z kurczaka"
+ ],
+ [
+  "64",
+  "Urządzenie do usuwania kwaśnej wody"
+ ],
+ [
+  "fZ",
+  "Uwodniony tlenek glinu"
+ ],
+ [
+  "8L",
+  "Wafel krzemowy"
+ ],
+ [
+  "ga",
+  "Wafel szafirowy"
+ ],
+ [
+  "7Y",
+  "Wapień"
+ ],
+ [
+  "6f",
+  "Warsztat konserwacji"
+ ],
+ [
+  "6i",
+  "Warsztat konserwacji (podstawowy)"
+ ],
+ [
+  "6c",
+  "Warsztat konserwacji II"
+ ],
+ [
+  "69",
+  "Warsztat konserwacji III"
+ ],
+ [
+  "99",
+  "Warzywa"
+ ],
+ [
+  "70",
+  "Węgiel"
+ ],
+ [
+  "9f",
+  "Woda"
+ ],
+ [
+  "8I",
+  "Woda morska"
+ ],
+ [
+  "7M",
+  "Wodór"
+ ],
+ [
+  "8V",
+  "Wyczerpana para"
+ ],
+ [
+  "86",
+  "Wyposażenie medyczne"
+ ],
+ [
+  "cZ",
+  "Wzbogacone paliwo płaszczowe"
+ ],
+ [
+  "d4",
+  "Wzbogacony uran (20%)"
+ ],
+ [
+  "d5",
+  "Wzbogacony uran (4%)"
+ ],
+ [
+  "7f",
+  "Zacier kukurydziany"
+ ],
+ [
+  "5D",
+  "Zakład chemiczny"
+ ],
+ [
+  "5s",
+  "Zakład chemiczny II"
+ ],
+ [
+  "66",
+  "Zakład polimeryzacji"
+ ],
+ [
+  "c8",
+  "Zakład przetwarzania odpadów promieniotwórczych"
+ ],
+ [
+  "4k",
+  "Zakład wzbogacania uranu"
+ ],
+ [
+  "6J",
+  "Zanieczyszczenie powietrza"
+ ],
+ [
+  "9g",
+  "Zanieczyszczenie wody"
+ ],
+ [
+  "7O",
+  "Zanieczyszczona miedź"
+ ],
+ [
+  "fV",
+  "Zaopatrzenie załogi"
+ ],
+ [
+  "44",
+  "Zbiornik fermentacyjny"
+ ],
+ [
+  "7S",
+  "Żelazny złom"
+ ],
+ [
+  "7P",
+  "Żelazo"
+ ],
+ [
+  "8A",
+  "Ziemniak"
+ ],
+ [
+  "7B",
+  "Złoto"
+ ],
+ [
+  "7G",
+  "Złoty złom"
+ ],
+ [
+  "dl",
+  "Zrębki drzewne"
+ ],
+ [
+  "s",
+  "Zrzut cieczy"
+ ],
+ [
+  "d3",
+  "Zubożony uran"
+ ],
+ [
+  "8M",
+  "Żużel"
+ ],
+ [
+  "gj",
+  "Żużel tytanu"
+ ],
+ [
+  "8U",
+  "Zużyte paliwo"
+ ],
+ [
+  "dh",
+  "Zużyte paliwo MOX"
+ ],
+ [
+  "7I",
+  "Żwir"
+ ]
+]

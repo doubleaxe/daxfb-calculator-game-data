@@ -1,0 +1,1282 @@
+[
+ [
+  "8P",
+  "Abur cubur"
+ ],
+ [
+  "dj",
+  "Ağaç fidanı"
+ ],
+ [
+  "7J",
+  "Ağır petrol"
+ ],
+ [
+  "eR",
+  "Alaşım karıştırıcı"
+ ],
+ [
+  "3",
+  "Alçak basınç türbini"
+ ],
+ [
+  "2",
+  "Alçak basınç türbini II"
+ ],
+ [
+  "D",
+  "Alev"
+ ],
+ [
+  "7B",
+  "Altın"
+ ],
+ [
+  "7C",
+  "Altın cevheri"
+ ],
+ [
+  "7D",
+  "Altın cevheri konsantresi"
+ ],
+ [
+  "7F",
+  "Altın cevheri tozu"
+ ],
+ [
+  "7G",
+  "Altın hurdası"
+ ],
+ [
+  "5p",
+  "Altın ocağı"
+ ],
+ [
+  "fJ",
+  "Alümina"
+ ],
+ [
+  "fK",
+  "Alüminyum"
+ ],
+ [
+  "eM",
+  "Alüminyum hücre"
+ ],
+ [
+  "fL",
+  "Alüminyum hurdası"
+ ],
+ [
+  "6K",
+  "Amonyak"
+ ],
+ [
+  "S",
+  "Anaerobik Öğütücü"
+ ],
+ [
+  "6L",
+  "Anestezikler"
+ ],
+ [
+  "6N",
+  "Antibiyotikler"
+ ],
+ [
+  "9a",
+  "Araç Parçaları"
+ ],
+ [
+  "9b",
+  "Araç parçaları II"
+ ],
+ [
+  "9c",
+  "Araç parçaları III"
+ ],
+ [
+  "4K",
+  "Ark ocağı"
+ ],
+ [
+  "4C",
+  "Ark Ocağı II"
+ ],
+ [
+  "6I",
+  "Asit"
+ ],
+ [
+  "3r",
+  "Assembly I"
+ ],
+ [
+  "3h",
+  "Assembly II"
+ ],
+ [
+  "2O",
+  "Assembly III"
+ ],
+ [
+  "2o",
+  "Assembly IV"
+ ],
+ [
+  "2d",
+  "Assembly V"
+ ],
+ [
+  "fN",
+  "Asteroit İtici Parçaları"
+ ],
+ [
+  "9d",
+  "Atık"
+ ],
+ [
+  "9e",
+  "Atık su"
+ ],
+ [
+  "O",
+  "Atık su arıtıcı"
+ ],
+ [
+  "bP",
+  "Atık yakma tesisi"
+ ],
+ [
+  "8u",
+  "Azot"
+ ],
+ [
+  "k",
+  "Baca"
+ ],
+ [
+  "c",
+  "Baca (büyük)"
+ ],
+ [
+  "M",
+  "Baca filtresi"
+ ],
+ [
+  "7Z",
+  "Bakım I"
+ ],
+ [
+  "80",
+  "Bakım II"
+ ],
+ [
+  "81",
+  "Bakım III"
+ ],
+ [
+  "6f",
+  "Bakım istasyonu"
+ ],
+ [
+  "6i",
+  "Bakım istasyonu (basit)"
+ ],
+ [
+  "6c",
+  "Bakım istasyonu II"
+ ],
+ [
+  "69",
+  "Bakım istasyonu III"
+ ],
+ [
+  "7a",
+  "Bakır"
+ ],
+ [
+  "7b",
+  "Bakır cevheri"
+ ],
+ [
+  "5a",
+  "Bakır elektroliz"
+ ],
+ [
+  "7d",
+  "Bakır hurda"
+ ],
+ [
+  "9",
+  "Basit damıtıcı"
+ ],
+ [
+  "8x",
+  "Baskılı devre kartı"
+ ],
+ [
+  "73",
+  "Beton blok"
+ ],
+ [
+  "1S",
+  "Beton Mikseri"
+ ],
+ [
+  "1P",
+  "Beton Mikseri II"
+ ],
+ [
+  "1M",
+  "Beton mikseri III"
+ ],
+ [
+  "72",
+  "Bilgi işlem"
+ ],
+ [
+  "6O",
+  "Biyokütle"
+ ],
+ [
+  "fO",
+  "Boksit"
+ ],
+ [
+  "fP",
+  "Boksit tozu"
+ ],
+ [
+  "9h",
+  "Buğday"
+ ],
+ [
+  "8X",
+  "Buhar (düşük basınç)"
+ ],
+ [
+  "di",
+  "Buhar (süper)"
+ ],
+ [
+  "8W",
+  "Buhar (yüksek basınç)"
+ ],
+ [
+  "1i",
+  "Buhar kazanı"
+ ],
+ [
+  "1u",
+  "Buhar kazanı (Elektrikli)"
+ ],
+ [
+  "1m",
+  "Buhar kazanı (Gazlı)"
+ ],
+ [
+  "8V",
+  "Buhar tükendi"
+ ],
+ [
+  "1A",
+  "Buharlaştırma havuzu"
+ ],
+ [
+  "1w",
+  "Buharlaştırma havuzu (Isıtmalı)"
+ ],
+ [
+  "7I",
+  "Çakıl"
+ ],
+ [
+  "7z",
+  "Cam"
+ ],
+ [
+  "7A",
+  "Cam karışımı"
+ ],
+ [
+  "5j",
+  "Cam üreticisi"
+ ],
+ [
+  "5h",
+  "Cam üreticisi II"
+ ],
+ [
+  "7i",
+  "Çamur"
+ ],
+ [
+  "d1",
+  "Çekirdek yakıtı"
+ ],
+ [
+  "d2",
+  "Çekirdek yakıtı (kullanılmış)"
+ ],
+ [
+  "8Y",
+  "Çelik"
+ ],
+ [
+  "6W",
+  "Çimento"
+ ],
+ [
+  "48",
+  "Çökeltme tankı"
+ ],
+ [
+  "8M",
+  "Cüruf"
+ ],
+ [
+  "5J",
+  "Damıtma (aşama I)"
+ ],
+ [
+  "5L",
+  "Damıtma (aşama II)"
+ ],
+ [
+  "5N",
+  "Damıtma (aşama III)"
+ ],
+ [
+  "6k",
+  "Değirmen"
+ ],
+ [
+  "7P",
+  "Demir"
+ ],
+ [
+  "7Q",
+  "Demir cevheri"
+ ],
+ [
+  "7S",
+  "Demir hurdası"
+ ],
+ [
+  "8I",
+  "Deniz suyu"
+ ],
+ [
+  "1e",
+  "Deniz suyu pompası"
+ ],
+ [
+  "1g",
+  "Deniz suyu pompası (Büyük)"
+ ],
+ [
+  "7j",
+  "Dezenfektan"
+ ],
+ [
+  "7h",
+  "Dizel"
+ ],
+ [
+  "8",
+  "Dizel jeneratör"
+ ],
+ [
+  "b5",
+  "Dizel jeneratör II"
+ ],
+ [
+  "4A",
+  "Döner fırın"
+ ],
+ [
+  "4x",
+  "Döner Fırın (gaz)"
+ ],
+ [
+  "7q",
+  "Duman"
+ ],
+ [
+  "6P",
+  "Ekmek"
+ ],
+ [
+  "8S",
+  "Ekşi su"
+ ],
+ [
+  "64",
+  "Ekşi su çıkarıcı"
+ ],
+ [
+  "c0",
+  "Electrolyzer II"
+ ],
+ [
+  "7l",
+  "Elektrik"
+ ],
+ [
+  "40",
+  "Elektrolizör"
+ ],
+ [
+  "7m",
+  "Elektronik"
+ ],
+ [
+  "78",
+  "Elektronik eşya"
+ ],
+ [
+  "7n",
+  "Elektronik II"
+ ],
+ [
+  "7o",
+  "Elektronik III"
+ ],
+ [
+  "fY",
+  "Elektronik IV"
+ ],
+ [
+  "fW",
+  "Elmas"
+ ],
+ [
+  "fX",
+  "Elmas macunu"
+ ],
+ [
+  "eq",
+  "Elmas reaktör"
+ ],
+ [
+  "g3",
+  "Erimiş alüminyum"
+ ],
+ [
+  "8n",
+  "Erimiş bakır"
+ ],
+ [
+  "8o",
+  "Erimiş cam"
+ ],
+ [
+  "8r",
+  "Erimiş çelik"
+ ],
+ [
+  "8p",
+  "Erimiş demir"
+ ],
+ [
+  "8q",
+  "Erimiş silikon"
+ ],
+ [
+  "g4",
+  "Erimiş titanyum"
+ ],
+ [
+  "g5",
+  "Erimiş titanyum alaşımı"
+ ],
+ [
+  "82",
+  "Et"
+ ],
+ [
+  "7p",
+  "Etanol"
+ ],
+ [
+  "7K",
+  "Ev aletleri"
+ ],
+ [
+  "7L",
+  "Ev eşyaları"
+ ],
+ [
+  "8N",
+  "Ezilmiş cüruf"
+ ],
+ [
+  "44",
+  "Fermantasyon tankı"
+ ],
+ [
+  "7u",
+  "Filtre malzemesi"
+ ],
+ [
+  "d6",
+  "Fisyon ürünü"
+ ],
+ [
+  "1K",
+  "Fırın"
+ ],
+ [
+  "1c",
+  "Gaz enjeksiyon pompası"
+ ],
+ [
+  "8C",
+  "Geri dönüştürülebilir"
+ ],
+ [
+  "6p",
+  "Gıda işlemcisi"
+ ],
+ [
+  "7w",
+  "Gıda paketi"
+ ],
+ [
+  "7H",
+  "Grafit"
+ ],
+ [
+  "7r",
+  "Gübre (Organik)"
+ ],
+ [
+  "7s",
+  "Gübre I"
+ ],
+ [
+  "7t",
+  "Gübre II"
+ ],
+ [
+  "4",
+  "Güç jeneratörü"
+ ],
+ [
+  "5",
+  "Güç jeneratörü II"
+ ],
+ [
+  "6",
+  "Güneş paneli"
+ ],
+ [
+  "7",
+  "Güneş paneli (tekli)"
+ ],
+ [
+  "8Q",
+  "Güneş pili"
+ ],
+ [
+  "7X",
+  "Hafif petrol"
+ ],
+ [
+  "7g",
+  "Ham petrol"
+ ],
+ [
+  "8z",
+  "Haşhaş"
+ ],
+ [
+  "3y",
+  "Hava ayırıştırıcı"
+ ],
+ [
+  "6J",
+  "Hava kirliliği"
+ ],
+ [
+  "6M",
+  "Hayvan yemi"
+ ],
+ [
+  "fZ",
+  "Hidrate alüminyum oksit"
+ ],
+ [
+  "7M",
+  "Hidrojen"
+ ],
+ [
+  "62",
+  "Hidrojen dönüştürücü"
+ ],
+ [
+  "7N",
+  "Hidrojen florid"
+ ],
+ [
+  "74",
+  "İnşaat Malzemesi"
+ ],
+ [
+  "75",
+  "İnşaat Malzemesi II"
+ ],
+ [
+  "76",
+  "İnşaat Malzemesi III"
+ ],
+ [
+  "77",
+  "İnşaat Malzemesi IV"
+ ],
+ [
+  "gd",
+  "İstasyon parçaları (temel)"
+ ],
+ [
+  "g0",
+  "İthal mallar"
+ ],
+ [
+  "db",
+  "Kağıt"
+ ],
+ [
+  "6U",
+  "Kanola"
+ ],
+ [
+  "6V",
+  "Karbondioksit"
+ ],
+ [
+  "1X",
+  "Karıştırıcı"
+ ],
+ [
+  "bh",
+  "Karıştırıcı II"
+ ],
+ [
+  "8E",
+  "Kauçuk"
+ ],
+ [
+  "5P",
+  "Kauçuk üreticisi"
+ ],
+ [
+  "8D",
+  "Kaya"
+ ],
+ [
+  "5D",
+  "Kimya Tesisi"
+ ],
+ [
+  "5s",
+  "Kimya Tesisi II"
+ ],
+ [
+  "fQ",
+  "Kimyasal yakıt"
+ ],
+ [
+  "7Y",
+  "Kireçtaşı"
+ ],
+ [
+  "4o",
+  "Kırıcı"
+ ],
+ [
+  "cf",
+  "Kırıcı (büyük)"
+ ],
+ [
+  "6S",
+  "Kırık cam"
+ ],
+ [
+  "7R",
+  "Kırık demir cevheri"
+ ],
+ [
+  "7E",
+  "Kırılmış altın cevheri"
+ ],
+ [
+  "7c",
+  "Kırılmış bakır cevheri"
+ ],
+ [
+  "dd",
+  "Kırılmış kuvars"
+ ],
+ [
+  "gi",
+  "Kırılmış titanyum cevheri"
+ ],
+ [
+  "5V",
+  "Kırma ünitesi"
+ ],
+ [
+  "g6",
+  "Kırtasiye malzemeleri"
+ ],
+ [
+  "g9",
+  "Kızıl çamur"
+ ],
+ [
+  "6Z",
+  "Klor"
+ ],
+ [
+  "fR",
+  "Kompakt reaktör"
+ ],
+ [
+  "fS",
+  "Kompozit çekirdek"
+ ],
+ [
+  "fU",
+  "Kompozit panel"
+ ],
+ [
+  "70",
+  "Kömür"
+ ],
+ [
+  "4m",
+  "Kömür üreticisi"
+ ],
+ [
+  "5l",
+  "Kristalleştirici"
+ ],
+ [
+  "91",
+  "Kükürt"
+ ],
+ [
+  "dh",
+  "Kullanılmış MOX"
+ ],
+ [
+  "8U",
+  "Kullanılmış yakıt"
+ ],
+ [
+  "ad",
+  "Kullanılmış yakıt deposu"
+ ],
+ [
+  "8G",
+  "Kum"
+ ],
+ [
+  "8B",
+  "Kuvars"
+ ],
+ [
+  "7T",
+  "Laboratuar ekipmanı"
+ ],
+ [
+  "7U",
+  "Laboratuar Ekipmanı II"
+ ],
+ [
+  "7V",
+  "Laboratuar Ekipmanı III"
+ ],
+ [
+  "7W",
+  "Laboratuar ekipmanı IV"
+ ],
+ [
+  "8O",
+  "Lağım pisliği"
+ ],
+ [
+  "g2",
+  "Lüks ürünler"
+ ],
+ [
+  "85",
+  "Mekanik güç"
+ ],
+ [
+  "84",
+  "Mekanik Parçalar"
+ ],
+ [
+  "g1",
+  "Mercek"
+ ],
+ [
+  "es",
+  "Mercek parlatıcı"
+ ],
+ [
+  "57",
+  "Metal döküm evi"
+ ],
+ [
+  "54",
+  "Metal döküm evi II"
+ ],
+ [
+  "7x",
+  "Meyve"
+ ],
+ [
+  "3N",
+  "Mikroçip makinesi"
+ ],
+ [
+  "3A",
+  "Mikroçip makinesi II"
+ ],
+ [
+  "8b",
+  "Mikroçipler"
+ ],
+ [
+  "8c",
+  "Mikroçipler aşama 1 a"
+ ],
+ [
+  "8d",
+  "Mikroçipler aşama 1 b"
+ ],
+ [
+  "8e",
+  "Mikroçipler aşama 1 c"
+ ],
+ [
+  "8f",
+  "Mikroçipler aşama 2 a"
+ ],
+ [
+  "8g",
+  "Mikroçipler aşama 2 b"
+ ],
+ [
+  "8h",
+  "Mikroçipler aşama 2 c"
+ ],
+ [
+  "8i",
+  "Mikroçipler aşama 3 a"
+ ],
+ [
+  "8j",
+  "Mikroçipler aşama 3 b"
+ ],
+ [
+  "8k",
+  "Mikroçipler aşama 3 c"
+ ],
+ [
+  "8l",
+  "Mikroçipler aşama 4 a"
+ ],
+ [
+  "8m",
+  "Mikroçipler aşama 4 b"
+ ],
+ [
+  "7e",
+  "Mısır"
+ ],
+ [
+  "7f",
+  "Mısır püresi"
+ ],
+ [
+  "8s",
+  "Morfin"
+ ],
+ [
+  "da",
+  "MOX çubuğu"
+ ],
+ [
+  "fV",
+  "Mürettebat malzemeleri"
+ ],
+ [
+  "8t",
+  "Nafta"
+ ],
+ [
+  "c8",
+  "Nükleer yeniden işleme tesisi"
+ ],
+ [
+  "9i",
+  "Odun"
+ ],
+ [
+  "dl",
+  "Odun yongası"
+ ],
+ [
+  "8w",
+  "Oksijen"
+ ],
+ [
+  "5f",
+  "Oksijen fırını"
+ ],
+ [
+  "5d",
+  "Oksijen fırını II"
+ ],
+ [
+  "71",
+  "Organik gübre"
+ ],
+ [
+  "8a",
+  "Orta seviye petrol"
+ ],
+ [
+  "cY",
+  "Örtü yakıtı"
+ ],
+ [
+  "cZ",
+  "Örtü yakıtı (zenginleştirilmiş)"
+ ],
+ [
+  "83",
+  "Parçalanmış et"
+ ],
+ [
+  "bH",
+  "Parçalayıcı"
+ ],
+ [
+  "6T",
+  "Pasta"
+ ],
+ [
+  "8A",
+  "Patates"
+ ],
+ [
+  "18",
+  "Petrol pompası"
+ ],
+ [
+  "6x",
+  "Pişirme ünitesi"
+ ],
+ [
+  "8y",
+  "Plastik"
+ ],
+ [
+  "dc",
+  "Plütonyum"
+ ],
+ [
+  "66",
+  "Polimerizasyon tesisi"
+ ],
+ [
+  "fM",
+  "Preslenmiş alüminyum hurda"
+ ],
+ [
+  "dg",
+  "Radyasyonsuz atık"
+ ],
+ [
+  "g8",
+  "Ray Parçaları"
+ ],
+ [
+  "7O",
+  "Saf olmayan bakır"
+ ],
+ [
+  "ga",
+  "Safir plaka"
+ ],
+ [
+  "dm",
+  "Sarı pasta"
+ ],
+ [
+  "99",
+  "Sebzeler"
+ ],
+ [
+  "8Z",
+  "Şeker"
+ ],
+ [
+  "90",
+  "Şeker kamışı"
+ ],
+ [
+  "d3",
+  "Seyreltilmiş uranyum"
+ ],
+ [
+  "8K",
+  "Silicon (Çoklu)"
+ ],
+ [
+  "8L",
+  "Silikon plaka"
+ ],
+ [
+  "5n",
+  "Silikon reaktörü"
+ ],
+ [
+  "bB",
+  "Sıkıştırıcı"
+ ],
+ [
+  "d7",
+  "Sıkıştırılmış altın hurdası"
+ ],
+ [
+  "dk",
+  "Sıkıştırılmış atık"
+ ],
+ [
+  "d0",
+  "Sıkıştırılmış bakır hurdası"
+ ],
+ [
+  "d8",
+  "Sıkıştırılmış demir hurdası"
+ ],
+ [
+  "de",
+  "Sıkıştırılmış geri dönüştürülebilir"
+ ],
+ [
+  "s",
+  "Sıvı boşaltmahane"
+ ],
+ [
+  "4c",
+  "Soğutma kulesi"
+ ],
+ [
+  "4g",
+  "Soğutma kulesi (Büyük)"
+ ],
+ [
+  "52",
+  "Soğutmalı Dökümcü"
+ ],
+ [
+  "50",
+  "Soğutmalı Dökümcü II"
+ ],
+ [
+  "6Y",
+  "Soğutulmuş su"
+ ],
+ [
+  "8H",
+  "Sosis"
+ ],
+ [
+  "8T",
+  "Soya fasulyesi"
+ ],
+ [
+  "92",
+  "Soya peyniri"
+ ],
+ [
+  "9f",
+  "Su"
+ ],
+ [
+  "9g",
+  "Su kirliliği"
+ ],
+ [
+  "1I",
+  "Su soğutucu"
+ ],
+ [
+  "8J",
+  "Sunucu"
+ ],
+ [
+  "b4",
+  "Süper basınç türbini"
+ ],
+ [
+  "6X",
+  "Tavuk gövdesi"
+ ],
+ [
+  "8R",
+  "Tek güneş pili"
+ ],
+ [
+  "fT",
+  "Temel kompozit çekirdek"
+ ],
+ [
+  "1E",
+  "Termal tuz giderici"
+ ],
+ [
+  "ge",
+  "Titanyum alaşımı"
+ ],
+ [
+  "gh",
+  "Titanyum cevheri"
+ ],
+ [
+  "gj",
+  "Titanyum cürufu"
+ ],
+ [
+  "gf",
+  "Titanyum klorür"
+ ],
+ [
+  "gg",
+  "Titanyum klorür (saf)"
+ ],
+ [
+  "gk",
+  "Titanyum süngeri"
+ ],
+ [
+  "86",
+  "Tıbbi malzeme"
+ ],
+ [
+  "87",
+  "Tıbbi malzemeler"
+ ],
+ [
+  "88",
+  "Tıbbi malzemeler II"
+ ],
+ [
+  "89",
+  "Tıbbi malzemeler III"
+ ],
+ [
+  "8F",
+  "Tuz"
+ ],
+ [
+  "6R",
+  "Tuzlu su"
+ ],
+ [
+  "7v",
+  "Un"
+ ],
+ [
+  "95",
+  "Uranyum cevheri"
+ ],
+ [
+  "96",
+  "Uranyum cevheri tozu"
+ ],
+ [
+  "98",
+  "Uranyum çubuğu"
+ ],
+ [
+  "gc",
+  "Uzay istasyonu parçaları"
+ ],
+ [
+  "gb",
+  "Uzay sondası parçaları"
+ ],
+ [
+  "gD",
+  "Volan"
+ ],
+ [
+  "10",
+  "Yakıcı (Katı)"
+ ],
+ [
+  "7y",
+  "Yakılacak gaz"
+ ],
+ [
+  "d9",
+  "Yapay kum"
+ ],
+ [
+  "79",
+  "Yemeklik yağ"
+ ],
+ [
+  "df",
+  "Yeniden işlenmiş uranyum (%1)"
+ ],
+ [
+  "1a",
+  "Yeraltı suyu pompası"
+ ],
+ [
+  "1",
+  "Yüksek basınç türbini"
+ ],
+ [
+  "0",
+  "Yüksek basınç türbini II"
+ ],
+ [
+  "4T",
+  "Yüksek fırın"
+ ],
+ [
+  "4M",
+  "Yüksek fırın II"
+ ],
+ [
+  "7k",
+  "Yumurtalar"
+ ],
+ [
+  "93",
+  "Zehirli bulamaç"
+ ],
+ [
+  "d4",
+  "Zenginleştirilmiş uranyum (%20)"
+ ],
+ [
+  "d5",
+  "Zenginleştirilmiş uranyum (%4)"
+ ],
+ [
+  "4k",
+  "Zenginleştirme tesisi"
+ ]
+]

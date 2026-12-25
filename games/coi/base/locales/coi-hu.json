@@ -1,0 +1,1282 @@
+[
+ [
+  "8Y",
+  "Acél"
+ ],
+ [
+  "3",
+  "Alacsony nyomású turbina"
+ ],
+ [
+  "2",
+  "Alacsony nyomású turbina II"
+ ],
+ [
+  "9",
+  "Alapszintű lepárló"
+ ],
+ [
+  "6M",
+  "Állat eledel"
+ ],
+ [
+  "fK",
+  "Alumínium"
+ ],
+ [
+  "eM",
+  "Alumínium cella"
+ ],
+ [
+  "fJ",
+  "Alumínium-dioxid"
+ ],
+ [
+  "fL",
+  "Alumíniumhulladék"
+ ],
+ [
+  "6K",
+  "Ammónia"
+ ],
+ [
+  "S",
+  "Anaerob emésztő"
+ ],
+ [
+  "6N",
+  "Antibiotikumok"
+ ],
+ [
+  "bH",
+  "Aprítógép"
+ ],
+ [
+  "4",
+  "Áramfejlesztő"
+ ],
+ [
+  "5",
+  "Áramfejlesztő (nagy)"
+ ],
+ [
+  "7B",
+  "Arany"
+ ],
+ [
+  "7C",
+  "Arany érc"
+ ],
+ [
+  "7D",
+  "Arany érc koncentrátum"
+ ],
+ [
+  "5p",
+  "Arany kohó"
+ ],
+ [
+  "7F",
+  "Arany por"
+ ],
+ [
+  "7G",
+  "Arany törmelék"
+ ],
+ [
+  "d7",
+  "Aranyhulladék sajtolva"
+ ],
+ [
+  "3r",
+  "Assembly I"
+ ],
+ [
+  "3h",
+  "Assembly II"
+ ],
+ [
+  "2O",
+  "Assembly III"
+ ],
+ [
+  "2o",
+  "Assembly IV"
+ ],
+ [
+  "2d",
+  "Assembly V"
+ ],
+ [
+  "fN",
+  "Aszteroida gyorsítórakéta alkatrészek"
+ ],
+ [
+  "fO",
+  "Bauxit"
+ ],
+ [
+  "fP",
+  "Bauxit por"
+ ],
+ [
+  "73",
+  "Betongerenda"
+ ],
+ [
+  "1S",
+  "Betonkeverő"
+ ],
+ [
+  "1P",
+  "Betonkeverő II"
+ ],
+ [
+  "1M",
+  "Betonkeverő III"
+ ],
+ [
+  "6O",
+  "Biomassza"
+ ],
+ [
+  "1u",
+  "Bojler (elektromos)"
+ ],
+ [
+  "8A",
+  "Burgonya"
+ ],
+ [
+  "9h",
+  "Búza"
+ ],
+ [
+  "6W",
+  "Cement"
+ ],
+ [
+  "6X",
+  "Csirke előkészítve"
+ ],
+ [
+  "8Z",
+  "Cukor"
+ ],
+ [
+  "90",
+  "Cukornád"
+ ],
+ [
+  "7h",
+  "Dízel"
+ ],
+ [
+  "b5",
+  "Dízel generátor II"
+ ],
+ [
+  "4k",
+  "Dúsító üzem"
+ ],
+ [
+  "d4",
+  "Dúsított urán (20%)"
+ ],
+ [
+  "d5",
+  "Dúsított urán (4%)"
+ ],
+ [
+  "1K",
+  "Égető kemence"
+ ],
+ [
+  "40",
+  "Elektrolízis gép"
+ ],
+ [
+  "c0",
+  "Elektrolízis gép II"
+ ],
+ [
+  "7m",
+  "Elektronika"
+ ],
+ [
+  "7n",
+  "Elektronika II"
+ ],
+ [
+  "7o",
+  "Elektronika III"
+ ],
+ [
+  "fY",
+  "Elektronika IV"
+ ],
+ [
+  "7w",
+  "Élelmiszer csomag"
+ ],
+ [
+  "6p",
+  "Élelmiszer feldolgozó"
+ ],
+ [
+  "8V",
+  "Elhasznált gőz"
+ ],
+ [
+  "dh",
+  "Elhasznált MOX"
+ ],
+ [
+  "74",
+  "Építőipari alkatrészek"
+ ],
+ [
+  "75",
+  "Építőipari alkatrészek II"
+ ],
+ [
+  "76",
+  "Építőipari alkatrészek III"
+ ],
+ [
+  "77",
+  "Építőipari alkatrészek IV"
+ ],
+ [
+  "44",
+  "Erjesztő tartály"
+ ],
+ [
+  "6L",
+  "Érzéstelenítő"
+ ],
+ [
+  "7p",
+  "Etanol"
+ ],
+ [
+  "9i",
+  "Fa"
+ ],
+ [
+  "dj",
+  "Facsemete"
+ ],
+ [
+  "dl",
+  "Faforgács"
+ ],
+ [
+  "4m",
+  "Faszénégető"
+ ],
+ [
+  "57",
+  "Fémöntő"
+ ],
+ [
+  "54",
+  "Fémöntő II"
+ ],
+ [
+  "7j",
+  "Fertőtlenítő"
+ ],
+ [
+  "7i",
+  "Föld"
+ ],
+ [
+  "79",
+  "Fözőolaj"
+ ],
+ [
+  "k",
+  "Füst kémény"
+ ],
+ [
+  "c",
+  "Füst kémény (nagy)"
+ ],
+ [
+  "7q",
+  "Füstgáz"
+ ],
+ [
+  "M",
+  "Füstgáztisztító üzem"
+ ],
+ [
+  "1c",
+  "Gáz befecskendező szivattyú"
+ ],
+ [
+  "D",
+  "Gázégő"
+ ],
+ [
+  "8",
+  "Gázolaj üzemű generátor"
+ ],
+ [
+  "8X",
+  "Gőz (A)"
+ ],
+ [
+  "8W",
+  "Gőz (M)"
+ ],
+ [
+  "di",
+  "Gőz (S)"
+ ],
+ [
+  "7H",
+  "Grafit"
+ ],
+ [
+  "8E",
+  "Gumi"
+ ],
+ [
+  "5P",
+  "Gumigyár"
+ ],
+ [
+  "d9",
+  "Gyártott homok"
+ ],
+ [
+  "fW",
+  "Gyémánt"
+ ],
+ [
+  "fX",
+  "Gyémánt paszta"
+ ],
+ [
+  "eq",
+  "Gyémánt reaktor"
+ ],
+ [
+  "7x",
+  "Gyümölcs"
+ ],
+ [
+  "d6",
+  "Hasadási termék"
+ ],
+ [
+  "7L",
+  "Háztartási cikkek"
+ ],
+ [
+  "7K",
+  "Háztartási készülékek"
+ ],
+ [
+  "fZ",
+  "Hidratált alumínium-oxid"
+ ],
+ [
+  "7M",
+  "Hidrogén"
+ ],
+ [
+  "62",
+  "Hidrogén reformáló"
+ ],
+ [
+  "7N",
+  "Hidrogén-fluorid"
+ ],
+ [
+  "8G",
+  "Homok"
+ ],
+ [
+  "9d",
+  "Hulladék"
+ ],
+ [
+  "dk",
+  "Hulladék sajtolt"
+ ],
+ [
+  "10",
+  "Hulladékégető"
+ ],
+ [
+  "bP",
+  "Hulladékégető üzem"
+ ],
+ [
+  "82",
+  "Hús"
+ ],
+ [
+  "83",
+  "Húsipari nyesedék"
+ ],
+ [
+  "4c",
+  "Hűtőtorony"
+ ],
+ [
+  "4g",
+  "Hűtőtorony (nagy)"
+ ],
+ [
+  "52",
+  "Hűtött fémöntő"
+ ],
+ [
+  "50",
+  "Hűtött fémöntő II"
+ ],
+ [
+  "6Y",
+  "Hűtött víz"
+ ],
+ [
+  "g0",
+  "Import termékek"
+ ],
+ [
+  "1X",
+  "Ipari keverőgép"
+ ],
+ [
+  "g6",
+  "Irodai kellékek"
+ ],
+ [
+  "8O",
+  "Iszap"
+ ],
+ [
+  "4K",
+  "Ívkemence"
+ ],
+ [
+  "4C",
+  "Ívkemence II"
+ ],
+ [
+  "9a",
+  "Járműalkatrészek"
+ ],
+ [
+  "9b",
+  "Járműalkatrészek II"
+ ],
+ [
+  "9c",
+  "Járműalkatrészek III"
+ ],
+ [
+  "7Z",
+  "Karbantart I"
+ ],
+ [
+  "80",
+  "Karbantart II"
+ ],
+ [
+  "81",
+  "Karbantart III"
+ ],
+ [
+  "6f",
+  "Karbantartási depó I"
+ ],
+ [
+  "6c",
+  "Karbantartási depó II"
+ ],
+ [
+  "69",
+  "Karbantartási depó III"
+ ],
+ [
+  "6i",
+  "Karbantartó raktár (alap)"
+ ],
+ [
+  "7I",
+  "Kavics"
+ ],
+ [
+  "1i",
+  "Kazán"
+ ],
+ [
+  "1m",
+  "Kazán (gáz)"
+ ],
+ [
+  "fQ",
+  "Kémiai üzemanyag"
+ ],
+ [
+  "91",
+  "Kén"
+ ],
+ [
+  "6P",
+  "Kenyér"
+ ],
+ [
+  "bh",
+  "Keverő II"
+ ],
+ [
+  "8U",
+  "Kiégett üzemanyag"
+ ],
+ [
+  "dg",
+  "Kivont nukleáris hulladék"
+ ],
+ [
+  "6Z",
+  "Klór"
+ ],
+ [
+  "8D",
+  "Kő"
+ ],
+ [
+  "8H",
+  "Kolbász"
+ ],
+ [
+  "fR",
+  "Kompakt reaktor"
+ ],
+ [
+  "71",
+  "Komposzt"
+ ],
+ [
+  "fT",
+  "Kompozit alapmag"
+ ],
+ [
+  "fS",
+  "Kompozit mag"
+ ],
+ [
+  "fU",
+  "Kompozit panel"
+ ],
+ [
+  "7X",
+  "Könnyű olaj"
+ ],
+ [
+  "18",
+  "Kőolaj szivattyú"
+ ],
+ [
+  "8a",
+  "Közepes olaj"
+ ],
+ [
+  "5l",
+  "Kristályosító"
+ ],
+ [
+  "7e",
+  "Kukorica"
+ ],
+ [
+  "7f",
+  "Kukoricapép"
+ ],
+ [
+  "8B",
+  "Kvarc"
+ ],
+ [
+  "dd",
+  "Kvarc zúzott"
+ ],
+ [
+  "7T",
+  "Laboratóriumi berendezés"
+ ],
+ [
+  "7U",
+  "Laboratóriumi berendezés II"
+ ],
+ [
+  "7V",
+  "Laboratóriumi berendezés III"
+ ],
+ [
+  "7W",
+  "Laboratóriumi berendezés IV"
+ ],
+ [
+  "fV",
+  "Legénységi ellátmány"
+ ],
+ [
+  "6J",
+  "Légszennyezés"
+ ],
+ [
+  "es",
+  "Lencse polírozó"
+ ],
+ [
+  "g1",
+  "Lencsék"
+ ],
+ [
+  "gD",
+  "Lendkerék"
+ ],
+ [
+  "5J",
+  "Lepárló I"
+ ],
+ [
+  "5L",
+  "Lepárló II"
+ ],
+ [
+  "5N",
+  "Lepárló III"
+ ],
+ [
+  "3y",
+  "Levegő szétválasztó"
+ ],
+ [
+  "7v",
+  "Liszt"
+ ],
+ [
+  "g2",
+  "Luxus termékek"
+ ],
+ [
+  "d1",
+  "Mag üzemanyag"
+ ],
+ [
+  "d2",
+  "Mag üzemanyag (elhasznált)"
+ ],
+ [
+  "8z",
+  "Mák"
+ ],
+ [
+  "6k",
+  "Malom"
+ ],
+ [
+  "84",
+  "Mechanikai alkatrészek"
+ ],
+ [
+  "85",
+  "Mechanikai teljesítmény"
+ ],
+ [
+  "7Y",
+  "Mészkő"
+ ],
+ [
+  "8c",
+  "Microchip fázis 1 a"
+ ],
+ [
+  "8d",
+  "Microchip fázis 1 b"
+ ],
+ [
+  "8e",
+  "Microchip fázis 1 c"
+ ],
+ [
+  "8f",
+  "Microchip fázis 2 a"
+ ],
+ [
+  "8g",
+  "Microchip fázis 2 b"
+ ],
+ [
+  "8h",
+  "Microchip fázis 2 c"
+ ],
+ [
+  "8i",
+  "Microchip fázis 3 a"
+ ],
+ [
+  "8j",
+  "Microchip fázis 3 b"
+ ],
+ [
+  "8k",
+  "Microchip fázis 3 c"
+ ],
+ [
+  "8l",
+  "Microchip fázis 4 a"
+ ],
+ [
+  "8m",
+  "Microchip fázis 4 b"
+ ],
+ [
+  "3N",
+  "Mikrochip gyár"
+ ],
+ [
+  "3A",
+  "Mikrochip gyár II"
+ ],
+ [
+  "8b",
+  "Mikrochipek"
+ ],
+ [
+  "8s",
+  "Morfin"
+ ],
+ [
+  "da",
+  "MOX rúd"
+ ],
+ [
+  "8y",
+  "Műanyag"
+ ],
+ [
+  "7s",
+  "Műtrágya"
+ ],
+ [
+  "7r",
+  "Műtrágya (organikus)"
+ ],
+ [
+  "7t",
+  "Műtrágya II"
+ ],
+ [
+  "8t",
+  "Nafta"
+ ],
+ [
+  "1",
+  "Nagynyomású turbina"
+ ],
+ [
+  "0",
+  "Nagynyomású turbina II"
+ ],
+ [
+  "6",
+  "Napelem"
+ ],
+ [
+  "8Q",
+  "Napelem"
+ ],
+ [
+  "7",
+  "Napelem (mono)"
+ ],
+ [
+  "8R",
+  "Napelem mono"
+ ],
+ [
+  "8P",
+  "Nasi"
+ ],
+ [
+  "7J",
+  "Nehéz olaj"
+ ],
+ [
+  "8u",
+  "Nitrogén"
+ ],
+ [
+  "c8",
+  "Nukleáris újrafeldolgozó üzem"
+ ],
+ [
+  "7g",
+  "Nyersolaj"
+ ],
+ [
+  "8x",
+  "Nyomtatott áramkör"
+ ],
+ [
+  "ga",
+  "Nyomtatott zafír ostya"
+ ],
+ [
+  "g3",
+  "Olvadt alumínium"
+ ],
+ [
+  "g4",
+  "Olvadt titán"
+ ],
+ [
+  "g5",
+  "Olvadt titánötvözet"
+ ],
+ [
+  "4T",
+  "Olvasztó kemence"
+ ],
+ [
+  "4M",
+  "Olvasztó kemence II"
+ ],
+ [
+  "8r",
+  "Olvasztott acél"
+ ],
+ [
+  "8n",
+  "Olvasztott réz"
+ ],
+ [
+  "8q",
+  "Olvasztott szilícium"
+ ],
+ [
+  "8o",
+  "Olvasztott üveg"
+ ],
+ [
+  "8p",
+  "Olvasztott vas"
+ ],
+ [
+  "87",
+  "Orvosi eszközök"
+ ],
+ [
+  "88",
+  "Orvosi eszközök II"
+ ],
+ [
+  "89",
+  "Orvosi eszközök III"
+ ],
+ [
+  "86",
+  "Orvosi felszerelés"
+ ],
+ [
+  "eR",
+  "Ötvözet keverőgép"
+ ],
+ [
+  "8w",
+  "Oxigén"
+ ],
+ [
+  "5f",
+  "Oxigén kemence"
+ ],
+ [
+  "5d",
+  "Oxigén kemence II"
+ ],
+ [
+  "db",
+  "Papír"
+ ],
+ [
+  "1A",
+  "Párologtató medence"
+ ],
+ [
+  "1w",
+  "Párologtató medence (fűtött)"
+ ],
+ [
+  "dc",
+  "Plutónium"
+ ],
+ [
+  "66",
+  "Polimerizációs üzem"
+ ],
+ [
+  "ad",
+  "Radioaktív hulladék tároló"
+ ],
+ [
+  "6U",
+  "Repce"
+ ],
+ [
+  "7a",
+  "Réz"
+ ],
+ [
+  "5a",
+  "Réz elektrolízis"
+ ],
+ [
+  "7b",
+  "Réz érc"
+ ],
+ [
+  "7d",
+  "Rézhulladék"
+ ],
+ [
+  "d0",
+  "Rézhulladék sajtolva"
+ ],
+ [
+  "4A",
+  "Rotációs kemence"
+ ],
+ [
+  "4x",
+  "Rotációs kemence (gáz)"
+ ],
+ [
+  "fM",
+  "Sajtolt alumíniumhulladék"
+ ],
+ [
+  "8M",
+  "Salak"
+ ],
+ [
+  "6I",
+  "Sav"
+ ],
+ [
+  "8S",
+  "Savanyú víz"
+ ],
+ [
+  "64",
+  "Savanyúvizes átmosó"
+ ],
+ [
+  "g8",
+  "Sín elemek"
+ ],
+ [
+  "8F",
+  "Só"
+ ],
+ [
+  "6R",
+  "sóoldat"
+ ],
+ [
+  "6x",
+  "Sütőegység"
+ ],
+ [
+  "72",
+  "Számítástechnika"
+ ],
+ [
+  "d3",
+  "Szegényített urán"
+ ],
+ [
+  "70",
+  "Szén"
+ ],
+ [
+  "6V",
+  "Szén-dioxid"
+ ],
+ [
+  "9e",
+  "Szennyvíz"
+ ],
+ [
+  "s",
+  "Szennyvíz kiömlő"
+ ],
+ [
+  "O",
+  "Szennyvíztisztító"
+ ],
+ [
+  "8J",
+  "Szerver"
+ ],
+ [
+  "8K",
+  "Szilícium (poly)"
+ ],
+ [
+  "8L",
+  "Szilícium ostya"
+ ],
+ [
+  "5n",
+  "Szilícium reaktor"
+ ],
+ [
+  "8T",
+  "Szója"
+ ],
+ [
+  "78",
+  "Szórakoztató elektronika"
+ ],
+ [
+  "b4",
+  "Szuper-nyomású turbina"
+ ],
+ [
+  "7u",
+  "Szűrő anyag"
+ ],
+ [
+  "cY",
+  "Takaró üzemanyag"
+ ],
+ [
+  "cZ",
+  "Takaró üzemanyag (dúsított)"
+ ],
+ [
+  "1a",
+  "Talajvíz pumpa"
+ ],
+ [
+  "8I",
+  "Tengervíz"
+ ],
+ [
+  "1e",
+  "Tengervíz szivattyú"
+ ],
+ [
+  "1g",
+  "Tengervíz szivattyú (magas)"
+ ],
+ [
+  "1E",
+  "Termikus sótalanító"
+ ],
+ [
+  "7O",
+  "Tisztítatlan réz"
+ ],
+ [
+  "gj",
+  "Titán salak"
+ ],
+ [
+  "gf",
+  "Titán-klorid"
+ ],
+ [
+  "gg",
+  "Titán-klorid (tiszta)"
+ ],
+ [
+  "gh",
+  "Titánérc"
+ ],
+ [
+  "ge",
+  "Titánötvözet"
+ ],
+ [
+  "gk",
+  "Titánszivacs"
+ ],
+ [
+  "92",
+  "Tofu"
+ ],
+ [
+  "7k",
+  "Tojás"
+ ],
+ [
+  "bB",
+  "Tömörítő"
+ ],
+ [
+  "6S",
+  "Törött üveg"
+ ],
+ [
+  "6T",
+  "Torta"
+ ],
+ [
+  "93",
+  "Toxikus hígtrágya"
+ ],
+ [
+  "7y",
+  "Tüzelő gáz"
+ ],
+ [
+  "df",
+  "Újrafeldolgozott urán (1%)"
+ ],
+ [
+  "de",
+  "Újrahaszn sajtolt"
+ ],
+ [
+  "8C",
+  "Újrahasznosíthatók"
+ ],
+ [
+  "48",
+  "Ülepítő tartály"
+ ],
+ [
+  "gc",
+  "Űrállomás alkatrészek"
+ ],
+ [
+  "gd",
+  "Űrállomás alkatrészek (alap)"
+ ],
+ [
+  "dm",
+  "Urán-oxid por"
+ ],
+ [
+  "95",
+  "Uránérc"
+ ],
+ [
+  "96",
+  "Uránérc por"
+ ],
+ [
+  "98",
+  "Uránium rúd"
+ ],
+ [
+  "gb",
+  "Űrszonda alkatrészek"
+ ],
+ [
+  "7z",
+  "Üveg"
+ ],
+ [
+  "7A",
+  "Üveg keverék"
+ ],
+ [
+  "5j",
+  "Üvegkészítő"
+ ],
+ [
+  "5h",
+  "Üvegkészítő II"
+ ],
+ [
+  "5V",
+  "Üzemanyag átalakító"
+ ],
+ [
+  "7P",
+  "Vas"
+ ],
+ [
+  "7Q",
+  "Vas érc"
+ ],
+ [
+  "7S",
+  "Vashulladék"
+ ],
+ [
+  "d8",
+  "Vashulladék sajtolva"
+ ],
+ [
+  "5D",
+  "Vegyi üzem"
+ ],
+ [
+  "5s",
+  "Vegyi üzem II"
+ ],
+ [
+  "7l",
+  "Villamosság"
+ ],
+ [
+  "9f",
+  "Víz"
+ ],
+ [
+  "1I",
+  "Vízhűtő"
+ ],
+ [
+  "9g",
+  "Vízszennyezés"
+ ],
+ [
+  "g9",
+  "Vörösiszap"
+ ],
+ [
+  "99",
+  "Zöldségek"
+ ],
+ [
+  "4o",
+  "Zúzó"
+ ],
+ [
+  "cf",
+  "Zúzó (nagy)"
+ ],
+ [
+  "7E",
+  "Zúzott arany érc"
+ ],
+ [
+  "7c",
+  "Zúzott réz érc"
+ ],
+ [
+  "8N",
+  "Zúzott salak"
+ ],
+ [
+  "gi",
+  "Zúzott titánérc"
+ ],
+ [
+  "7R",
+  "Zúzott vas érc"
+ ]
+]

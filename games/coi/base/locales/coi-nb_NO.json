@@ -1,0 +1,1282 @@
+[
+ [
+  "fJ",
+  "Alumina"
+ ],
+ [
+  "fK",
+  "Aluminium"
+ ],
+ [
+  "fL",
+  "Aluminiumsskrap"
+ ],
+ [
+  "6K",
+  "Ammoniakk"
+ ],
+ [
+  "d4",
+  "Anriket uran (20 %)"
+ ],
+ [
+  "d5",
+  "Anriket uran (4 %)"
+ ],
+ [
+  "4k",
+  "Anrikningsanlegg"
+ ],
+ [
+  "6N",
+  "Antibiotika"
+ ],
+ [
+  "3r",
+  "Assembly I"
+ ],
+ [
+  "3h",
+  "Assembly II"
+ ],
+ [
+  "2O",
+  "Assembly III"
+ ],
+ [
+  "2o",
+  "Assembly IV"
+ ],
+ [
+  "2d",
+  "Assembly V"
+ ],
+ [
+  "c8",
+  "Atomreprosesseringsanlegg"
+ ],
+ [
+  "9d",
+  "Avfall"
+ ],
+ [
+  "50",
+  "Avkjølet metallstøper II"
+ ],
+ [
+  "52",
+  "Avkjølt trinse I"
+ ],
+ [
+  "O",
+  "Avløpsrensing"
+ ],
+ [
+  "9e",
+  "Avløpsvann"
+ ],
+ [
+  "6x",
+  "Bakeri"
+ ],
+ [
+  "fO",
+  "Bauksitt"
+ ],
+ [
+  "fP",
+  "Bausittpulver"
+ ],
+ [
+  "6L",
+  "Bedøvelse"
+ ],
+ [
+  "1S",
+  "Betongblander I"
+ ],
+ [
+  "1P",
+  "Betongblander II"
+ ],
+ [
+  "1M",
+  "Betongblander III"
+ ],
+ [
+  "73",
+  "Betongplate"
+ ],
+ [
+  "6O",
+  "Biomasse"
+ ],
+ [
+  "S",
+  "Bioreaktor"
+ ],
+ [
+  "D",
+  "Bluss"
+ ],
+ [
+  "10",
+  "Brenner (solid)"
+ ],
+ [
+  "6P",
+  "Brød"
+ ],
+ [
+  "8U",
+  "Brukt drivstoff"
+ ],
+ [
+  "dh",
+  "Brukt MOX"
+ ],
+ [
+  "72",
+  "Datahåndtering"
+ ],
+ [
+  "gb",
+  "Deler av romsonden"
+ ],
+ [
+  "fN",
+  "Deler til asteroidebooster"
+ ],
+ [
+  "7j",
+  "Desinfeksjonsmiddel"
+ ],
+ [
+  "5N",
+  "Destillasjonslys"
+ ],
+ [
+  "fW",
+  "Diamant"
+ ],
+ [
+  "fX",
+  "Diamantpasta"
+ ],
+ [
+  "eq",
+  "Diamantreaktor"
+ ],
+ [
+  "7h",
+  "Diesel"
+ ],
+ [
+  "8",
+  "Dieselgenerator I"
+ ],
+ [
+  "b5",
+  "Dieselgenerator II"
+ ],
+ [
+  "7y",
+  "Drivstoffgass"
+ ],
+ [
+  "6M",
+  "Dyrefôr"
+ ],
+ [
+  "7k",
+  "Egg"
+ ],
+ [
+  "7q",
+  "Eksos"
+ ],
+ [
+  "M",
+  "Eksosrenser"
+ ],
+ [
+  "7l",
+  "Elektrisitet"
+ ],
+ [
+  "1u",
+  "Elektrisk kjel"
+ ],
+ [
+  "40",
+  "Elektrolysator I"
+ ],
+ [
+  "c0",
+  "Elektrolysator II"
+ ],
+ [
+  "eM",
+  "Elektrolysecelle"
+ ],
+ [
+  "7m",
+  "Elektronikk I"
+ ],
+ [
+  "7n",
+  "Elektronikk II"
+ ],
+ [
+  "7o",
+  "Elektronikk III"
+ ],
+ [
+  "fY",
+  "Elektronikk IV"
+ ],
+ [
+  "9",
+  "Enkel destillator"
+ ],
+ [
+  "7p",
+  "Etanol"
+ ],
+ [
+  "44",
+  "Fermenteringstank"
+ ],
+ [
+  "7u",
+  "Filtermedier"
+ ],
+ [
+  "d6",
+  "Fisjonsprodukt"
+ ],
+ [
+  "gg",
+  "Flytende titanklorid (rent)"
+ ],
+ [
+  "bP",
+  "Forbrenningsanlegg"
+ ],
+ [
+  "78",
+  "Forbrukerelektronikk"
+ ],
+ [
+  "1A",
+  "Fordampingsdam"
+ ],
+ [
+  "1w",
+  "Fordampingsdam (oppvarmet)"
+ ],
+ [
+  "6J",
+  "Forurenset luft"
+ ],
+ [
+  "9g",
+  "Forurenset vann"
+ ],
+ [
+  "7x",
+  "Frukt"
+ ],
+ [
+  "1c",
+  "Gassinnsprøytningspumpe"
+ ],
+ [
+  "1m",
+  "Gasskjel"
+ ],
+ [
+  "93",
+  "Gaveaktig smell"
+ ],
+ [
+  "df",
+  "Gjenopparbeidet uran (1 %)"
+ ],
+ [
+  "7r",
+  "Gjødsel (organisk)"
+ ],
+ [
+  "7s",
+  "Gjødsel I"
+ ],
+ [
+  "7t",
+  "Gjødsel II"
+ ],
+ [
+  "7z",
+  "Glass"
+ ],
+ [
+  "7A",
+  "Glassblanding"
+ ],
+ [
+  "5j",
+  "Glassmaker I"
+ ],
+ [
+  "5h",
+  "Glassmaker II"
+ ],
+ [
+  "7H",
+  "Grafitt"
+ ],
+ [
+  "99",
+  "Grønnsaker"
+ ],
+ [
+  "fT",
+  "Grunnleggende komposittkjerne"
+ ],
+ [
+  "1a",
+  "Grunnvannspumpe"
+ ],
+ [
+  "7I",
+  "Grus"
+ ],
+ [
+  "dm",
+  "Gulkake"
+ ],
+ [
+  "7B",
+  "Gull"
+ ],
+ [
+  "7C",
+  "Gullmalm"
+ ],
+ [
+  "7D",
+  "Gullmalmkonsentrat"
+ ],
+ [
+  "7F",
+  "Gullmalmspulver"
+ ],
+ [
+  "5p",
+  "Gullovn"
+ ],
+ [
+  "7G",
+  "Gullskrap"
+ ],
+ [
+  "8E",
+  "Gummi"
+ ],
+ [
+  "5P",
+  "Gummiprodusent"
+ ],
+ [
+  "8W",
+  "Høytrykksdamp"
+ ],
+ [
+  "1",
+  "Høytrykksturbin I"
+ ],
+ [
+  "0",
+  "Høytrykksturbin II"
+ ],
+ [
+  "7K",
+  "Husholdningsapparater"
+ ],
+ [
+  "7L",
+  "Husholdningsvarer"
+ ],
+ [
+  "9h",
+  "Hvete"
+ ],
+ [
+  "fZ",
+  "Hydrert alumina"
+ ],
+ [
+  "7M",
+  "Hydrogen"
+ ],
+ [
+  "7N",
+  "Hydrogenfluorid"
+ ],
+ [
+  "62",
+  "Hydrogenreformator"
+ ],
+ [
+  "g0",
+  "Importerte varer"
+ ],
+ [
+  "1X",
+  "Industriell blander"
+ ],
+ [
+  "7P",
+  "Jern"
+ ],
+ [
+  "7Q",
+  "Jernmalm"
+ ],
+ [
+  "7i",
+  "Jord"
+ ],
+ [
+  "6T",
+  "Kake"
+ ],
+ [
+  "7Y",
+  "Kalkstein"
+ ],
+ [
+  "6V",
+  "Karbondioksid"
+ ],
+ [
+  "1i",
+  "Kjel"
+ ],
+ [
+  "5D",
+  "Kjemisk anlegg I"
+ ],
+ [
+  "5s",
+  "Kjemisk anlegg II"
+ ],
+ [
+  "fQ",
+  "Kjemisk drivstoff"
+ ],
+ [
+  "d1",
+  "Kjernebrensel"
+ ],
+ [
+  "d2",
+  "Kjernebrensel (brukt)"
+ ],
+ [
+  "4c",
+  "Kjøletårn"
+ ],
+ [
+  "4g",
+  "Kjøletårn (stort)"
+ ],
+ [
+  "9a",
+  "Kjøretøydeler I"
+ ],
+ [
+  "9b",
+  "Kjøretøydeler II"
+ ],
+ [
+  "9c",
+  "Kjøretøydeler III"
+ ],
+ [
+  "82",
+  "Kjøtt"
+ ],
+ [
+  "83",
+  "Kjøttavskjær"
+ ],
+ [
+  "6Z",
+  "Klor"
+ ],
+ [
+  "4o",
+  "Knuser"
+ ],
+ [
+  "cf",
+  "Knuser (stor)"
+ ],
+ [
+  "6S",
+  "Knust glass"
+ ],
+ [
+  "7E",
+  "Knust gullmalm"
+ ],
+ [
+  "7R",
+  "Knust jernmalm"
+ ],
+ [
+  "7c",
+  "Knust kobbermalm"
+ ],
+ [
+  "dd",
+  "Knust kvarts"
+ ],
+ [
+  "8N",
+  "Knust slagg"
+ ],
+ [
+  "gi",
+  "Knust titanmalm"
+ ],
+ [
+  "7a",
+  "Kobber"
+ ],
+ [
+  "5a",
+  "Kobberelektrolyse"
+ ],
+ [
+  "7b",
+  "Kobbermalm"
+ ],
+ [
+  "7d",
+  "Kobberskrap"
+ ],
+ [
+  "fR",
+  "Kompakt reaktor"
+ ],
+ [
+  "fS",
+  "Komposittkjerne"
+ ],
+ [
+  "fU",
+  "Komposittpanel"
+ ],
+ [
+  "71",
+  "Kompost"
+ ],
+ [
+  "bB",
+  "Komprimator"
+ ],
+ [
+  "74",
+  "Konstruksjonsdeler I"
+ ],
+ [
+  "75",
+  "Konstruksjonsdeler II"
+ ],
+ [
+  "76",
+  "Konstruksjonsdeler III"
+ ],
+ [
+  "77",
+  "Konstruksjonsdeler IV"
+ ],
+ [
+  "g6",
+  "Kontorrekvisita"
+ ],
+ [
+  "5V",
+  "Krakkingenhet"
+ ],
+ [
+  "5l",
+  "Krystallisator"
+ ],
+ [
+  "70",
+  "Kull"
+ ],
+ [
+  "4m",
+  "Kull fabrikk"
+ ],
+ [
+  "8B",
+  "Kvarts"
+ ],
+ [
+  "6X",
+  "Kyllingkadaver"
+ ],
+ [
+  "7V",
+  "Laboratorieutstyr III"
+ ],
+ [
+  "7W",
+  "Laboratorieutstyr IV"
+ ],
+ [
+  "7T",
+  "Labutstyr I"
+ ],
+ [
+  "7U",
+  "Labutstyr II"
+ ],
+ [
+  "ad",
+  "Lagring av radioaktivt avfall"
+ ],
+ [
+  "8X",
+  "Lavtrykksdamp"
+ ],
+ [
+  "3",
+  "Lavtrykksturbin I"
+ ],
+ [
+  "2",
+  "Lavtrykksturbin II"
+ ],
+ [
+  "eR",
+  "Legeringsblander"
+ ],
+ [
+  "7X",
+  "Lett olje"
+ ],
+ [
+  "g1",
+  "Linse"
+ ],
+ [
+  "es",
+  "Linsepoleringsmaskin"
+ ],
+ [
+  "3y",
+  "Luftseparator"
+ ],
+ [
+  "g2",
+  "Luksusvarer"
+ ],
+ [
+  "4K",
+  "Lysbueovn I"
+ ],
+ [
+  "4C",
+  "Lysbueovn II"
+ ],
+ [
+  "7e",
+  "Mais"
+ ],
+ [
+  "7f",
+  "Maismos"
+ ],
+ [
+  "bH",
+  "Makuleringsmaskin"
+ ],
+ [
+  "fV",
+  "Mannskapsforsyninger"
+ ],
+ [
+  "4T",
+  "Masovn I"
+ ],
+ [
+  "4M",
+  "Masovn II"
+ ],
+ [
+  "8P",
+  "Matbit"
+ ],
+ [
+  "79",
+  "Matolje"
+ ],
+ [
+  "7w",
+  "Matpakke"
+ ],
+ [
+  "6p",
+  "Matprosessor"
+ ],
+ [
+  "86",
+  "Medisinsk utstyr"
+ ],
+ [
+  "87",
+  "Medisinsk utstyr I"
+ ],
+ [
+  "88",
+  "Medisinsk utstyr II"
+ ],
+ [
+  "89",
+  "Medisinsk utstyr III"
+ ],
+ [
+  "85",
+  "Mekanisk kraft"
+ ],
+ [
+  "84",
+  "Mekaniske deler"
+ ],
+ [
+  "7v",
+  "Mel"
+ ],
+ [
+  "57",
+  "Metallhjul I"
+ ],
+ [
+  "54",
+  "Metallhjul II"
+ ],
+ [
+  "8a",
+  "Middels olje"
+ ],
+ [
+  "3N",
+  "Mikrobrikemaskin I"
+ ],
+ [
+  "3A",
+  "Mikrobrikemaskin ll"
+ ],
+ [
+  "8b",
+  "Mikrobrikker"
+ ],
+ [
+  "8c",
+  "Mikrobrikker trinn 1 a"
+ ],
+ [
+  "8d",
+  "Mikrobrikker trinn 1 b"
+ ],
+ [
+  "8e",
+  "Mikrobrikker trinn 1 c"
+ ],
+ [
+  "8f",
+  "Mikrobrikker trinn 2 a"
+ ],
+ [
+  "8g",
+  "Mikrobrikker trinn 2 b"
+ ],
+ [
+  "8h",
+  "Mikrobrikker trinn 2 c"
+ ],
+ [
+  "8i",
+  "Mikrobrikker trinn 3 a"
+ ],
+ [
+  "8j",
+  "Mikrobrikker trinn 3 b"
+ ],
+ [
+  "8k",
+  "Mikrobrikker trinn 3 c"
+ ],
+ [
+  "8l",
+  "Mikrobrikker trinn 4 a"
+ ],
+ [
+  "8m",
+  "Mikrobrikker trinn 4 b"
+ ],
+ [
+  "bh",
+  "Mikser II"
+ ],
+ [
+  "6k",
+  "Mølle"
+ ],
+ [
+  "8s",
+  "Morfin"
+ ],
+ [
+  "da",
+  "MOX-stang"
+ ],
+ [
+  "8t",
+  "Nafta"
+ ],
+ [
+  "6Y",
+  "Nedkjølt vann"
+ ],
+ [
+  "8u",
+  "Nitrogen"
+ ],
+ [
+  "8w",
+  "Oksygen"
+ ],
+ [
+  "5f",
+  "Oksygenovn I"
+ ],
+ [
+  "5d",
+  "Oksygenovn II"
+ ],
+ [
+  "18",
+  "Oljepumpe"
+ ],
+ [
+  "1K",
+  "Ovn"
+ ],
+ [
+  "db",
+  "Papir"
+ ],
+ [
+  "8x",
+  "PCB-kort"
+ ],
+ [
+  "dg",
+  "Pensjonert avfall"
+ ],
+ [
+  "8y",
+  "Plast"
+ ],
+ [
+  "dc",
+  "Plutonium"
+ ],
+ [
+  "8H",
+  "Pølse"
+ ],
+ [
+  "66",
+  "Polymerisasjonsanlegg"
+ ],
+ [
+  "8A",
+  "Potet"
+ ],
+ [
+  "fM",
+  "Presset aluminiumsskrap"
+ ],
+ [
+  "dk",
+  "Presset avfall"
+ ],
+ [
+  "d7",
+  "Presset gullskrap"
+ ],
+ [
+  "d8",
+  "Presset jernskrap"
+ ],
+ [
+  "d0",
+  "Presset kobberskrap"
+ ],
+ [
+  "de",
+  "Presset resirkulerbart materiale"
+ ],
+ [
+  "d9",
+  "Produsert sand"
+ ],
+ [
+  "7g",
+  "Råolje"
+ ],
+ [
+  "6U",
+  "Raps"
+ ],
+ [
+  "8C",
+  "Resirkulerbart"
+ ],
+ [
+  "g9",
+  "Rød gjørme"
+ ],
+ [
+  "4A",
+  "Rotasjonsovn"
+ ],
+ [
+  "4x",
+  "Rotasjonsovn (gass)"
+ ],
+ [
+  "k",
+  "Røykpipe"
+ ],
+ [
+  "c",
+  "Røykpipe (stor)"
+ ],
+ [
+  "ga",
+  "Safir-enhet"
+ ],
+ [
+  "8F",
+  "Salt"
+ ],
+ [
+  "6R",
+  "Saltlake"
+ ],
+ [
+  "8G",
+  "Sand"
+ ],
+ [
+  "6W",
+  "Sement"
+ ],
+ [
+  "8J",
+  "Server"
+ ],
+ [
+  "48",
+  "Settetank"
+ ],
+ [
+  "8K",
+  "Silisium (poly)"
+ ],
+ [
+  "5n",
+  "Silisiumreaktor"
+ ],
+ [
+  "8L",
+  "Silisiumskive"
+ ],
+ [
+  "8I",
+  "Sjøvann"
+ ],
+ [
+  "1e",
+  "Sjøvannspumpe"
+ ],
+ [
+  "1g",
+  "Sjøvannspumpe (høy)"
+ ],
+ [
+  "g8",
+  "Skinnedeler"
+ ],
+ [
+  "7S",
+  "Skrotjern"
+ ],
+ [
+  "8M",
+  "Slagg"
+ ],
+ [
+  "8O",
+  "Slam"
+ ],
+ [
+  "g3",
+  "Smeltet aluminium"
+ ],
+ [
+  "8o",
+  "Smeltet glass"
+ ],
+ [
+  "8p",
+  "Smeltet jern"
+ ],
+ [
+  "8n",
+  "Smeltet kobber"
+ ],
+ [
+  "8q",
+  "Smeltet silisium"
+ ],
+ [
+  "8r",
+  "Smeltet stål"
+ ],
+ [
+  "g4",
+  "Smeltet titan"
+ ],
+ [
+  "g5",
+  "Smeltet titanlegering"
+ ],
+ [
+  "8Q",
+  "Solcelle"
+ ],
+ [
+  "8R",
+  "Solcelle mono"
+ ],
+ [
+  "6",
+  "Solcellepanel"
+ ],
+ [
+  "7",
+  "Solcellepanel (mono)"
+ ],
+ [
+  "8T",
+  "Soyabønner"
+ ],
+ [
+  "8Y",
+  "Stål"
+ ],
+ [
+  "gc",
+  "Stasjonsdeler"
+ ],
+ [
+  "gd",
+  "Stasjonsdeler (grunnleggende)"
+ ],
+ [
+  "8D",
+  "Stein"
+ ],
+ [
+  "4",
+  "Strømgenerator I"
+ ],
+ [
+  "5",
+  "Strømgenerator II"
+ ],
+ [
+  "8Z",
+  "Sukker"
+ ],
+ [
+  "90",
+  "Sukkerrør"
+ ],
+ [
+  "di",
+  "supertrykksdamp"
+ ],
+ [
+  "b4",
+  "Supertrykksturbin"
+ ],
+ [
+  "8S",
+  "Surt vann"
+ ],
+ [
+  "64",
+  "Survannsstripper"
+ ],
+ [
+  "gD",
+  "Svinghjul"
+ ],
+ [
+  "91",
+  "Svovel"
+ ],
+ [
+  "6I",
+  "Syre"
+ ],
+ [
+  "cY",
+  "Teppebrensel"
+ ],
+ [
+  "cZ",
+  "Teppebrensel (anriket)"
+ ],
+ [
+  "1E",
+  "Termisk avsaltingsanlegg"
+ ],
+ [
+  "gf",
+  "Titanklorid"
+ ],
+ [
+  "ge",
+  "Titanlegering"
+ ],
+ [
+  "gh",
+  "Titanmalm"
+ ],
+ [
+  "gj",
+  "Titanslagg"
+ ],
+ [
+  "gk",
+  "Titansvamp"
+ ],
+ [
+  "92",
+  "Tofu"
+ ],
+ [
+  "dl",
+  "Treflis"
+ ],
+ [
+  "dj",
+  "Treplante"
+ ],
+ [
+  "9i",
+  "Treverk"
+ ],
+ [
+  "5J",
+  "Tung destillasjon I"
+ ],
+ [
+  "5L",
+  "Tung destillasjon II"
+ ],
+ [
+  "7J",
+  "Tungolje"
+ ],
+ [
+  "95",
+  "Uranmalm"
+ ],
+ [
+  "96",
+  "Uranmalmpulver"
+ ],
+ [
+  "98",
+  "Uranstang"
+ ],
+ [
+  "7O",
+  "Urent kobber"
+ ],
+ [
+  "d3",
+  "Utarmet uran"
+ ],
+ [
+  "8V",
+  "Uttømt damp"
+ ],
+ [
+  "s",
+  "Væskedumping"
+ ],
+ [
+  "8z",
+  "Valmue"
+ ],
+ [
+  "9f",
+  "Vann"
+ ],
+ [
+  "1I",
+  "Vannkjøler"
+ ],
+ [
+  "7Z",
+  "Vedlikehold I"
+ ],
+ [
+  "80",
+  "Vedlikehold II"
+ ],
+ [
+  "81",
+  "Vedlikehold III"
+ ],
+ [
+  "6i",
+  "Vedlikeholdsdepot (grunnleggende)"
+ ],
+ [
+  "6f",
+  "Vedlikeholdsdepot I"
+ ],
+ [
+  "6c",
+  "Vedlikeholdsdepot II"
+ ],
+ [
+  "69",
+  "Vedlikeholdsdepot III"
+ ]
+]

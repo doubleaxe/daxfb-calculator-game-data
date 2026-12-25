@@ -1,0 +1,1282 @@
+[
+ [
+  "9",
+  "Algeline destilleerija"
+ ],
+ [
+  "fK",
+  "Alumiinium"
+ ],
+ [
+  "eM",
+  "Alumiiniumi elektrolüüsiseade"
+ ],
+ [
+  "fL",
+  "Alumiiniumijääk"
+ ],
+ [
+  "fJ",
+  "Alumiiniumoksiid"
+ ],
+ [
+  "6K",
+  "Ammoniaak"
+ ],
+ [
+  "S",
+  "Anaeroobne kääriti"
+ ],
+ [
+  "6N",
+  "Antibiootikumid"
+ ],
+ [
+  "72",
+  "Arvutusvõimsus"
+ ],
+ [
+  "3r",
+  "Assembly I"
+ ],
+ [
+  "3h",
+  "Assembly II"
+ ],
+ [
+  "2O",
+  "Assembly III"
+ ],
+ [
+  "2o",
+  "Assembly IV"
+ ],
+ [
+  "2d",
+  "Assembly V"
+ ],
+ [
+  "fN",
+  "Asteroidikiirendi osad"
+ ],
+ [
+  "8W",
+  "Aur (kõrgsurve)"
+ ],
+ [
+  "8X",
+  "Aur (madalsurve)"
+ ],
+ [
+  "di",
+  "Aur (ülerõhk)"
+ ],
+ [
+  "8V",
+  "Aur: puuduv rõhk"
+ ],
+ [
+  "1A",
+  "Aurustamistiik"
+ ],
+ [
+  "1w",
+  "Aurustamistiik (lisaküttega)"
+ ],
+ [
+  "9a",
+  "Autovaruosad"
+ ],
+ [
+  "9b",
+  "Autovaruosad II"
+ ],
+ [
+  "9c",
+  "Autovaruosad III"
+ ],
+ [
+  "fO",
+  "Bauksiit"
+ ],
+ [
+  "1S",
+  "Betoonisegisti"
+ ],
+ [
+  "1P",
+  "Betoonisegisti II"
+ ],
+ [
+  "1M",
+  "Betoonisegisti III"
+ ],
+ [
+  "73",
+  "Betoonplaat"
+ ],
+ [
+  "fP",
+  "Boksiitpulber"
+ ],
+ [
+  "7j",
+  "Desoaine"
+ ],
+ [
+  "5J",
+  "Destilleerimine (I järk)"
+ ],
+ [
+  "5L",
+  "Destilleerimine (II järk)"
+ ],
+ [
+  "5N",
+  "Destilleerimine (III järk)"
+ ],
+ [
+  "7h",
+  "Diisel"
+ ],
+ [
+  "8",
+  "Diiselgeneraator"
+ ],
+ [
+  "b5",
+  "Diiselgeneraator II"
+ ],
+ [
+  "74",
+  "Ehitusmaterjal I"
+ ],
+ [
+  "75",
+  "Ehitusmaterjal II"
+ ],
+ [
+  "76",
+  "Ehitusmaterjal III"
+ ],
+ [
+  "77",
+  "Ehitusmaterjal IV"
+ ],
+ [
+  "7l",
+  "Elekter"
+ ],
+ [
+  "4",
+  "Elektrigeneraator"
+ ],
+ [
+  "5",
+  "Elektrigeneraator (suur)"
+ ],
+ [
+  "1u",
+  "Elektriline boiler"
+ ],
+ [
+  "40",
+  "Elektrolüsaator"
+ ],
+ [
+  "c0",
+  "Elektrolüsaator II"
+ ],
+ [
+  "7m",
+  "Elektroonika"
+ ],
+ [
+  "7n",
+  "Elektroonika II"
+ ],
+ [
+  "7o",
+  "Elektroonika III"
+ ],
+ [
+  "fY",
+  "Elektroonika IV"
+ ],
+ [
+  "6O",
+  "Elusaine"
+ ],
+ [
+  "7p",
+  "Etanool"
+ ],
+ [
+  "7u",
+  "Filtermaterjal"
+ ],
+ [
+  "1m",
+  "Gaasiboiler"
+ ],
+ [
+  "1c",
+  "Gaasisüstepump"
+ ],
+ [
+  "7H",
+  "Grafiit"
+ ],
+ [
+  "dl",
+  "Hakkpuit"
+ ],
+ [
+  "6I",
+  "Hape"
+ ],
+ [
+  "8w",
+  "Hapnik"
+ ],
+ [
+  "8S",
+  "Happevesi"
+ ],
+ [
+  "64",
+  "Hapuvee eemaldaja"
+ ],
+ [
+  "7q",
+  "Heitgaas"
+ ],
+ [
+  "M",
+  "Heitgaasipuhasti"
+ ],
+ [
+  "7Z",
+  "Hooldus I"
+ ],
+ [
+  "80",
+  "Hooldus II"
+ ],
+ [
+  "81",
+  "Hooldus III"
+ ],
+ [
+  "69",
+  "Hooldusdepoo III"
+ ],
+ [
+  "6f",
+  "Hooldusjaam"
+ ],
+ [
+  "6i",
+  "Hooldusjaam (algeline)"
+ ],
+ [
+  "6c",
+  "Hooldusjaam II"
+ ],
+ [
+  "gD",
+  "Hooratas"
+ ],
+ [
+  "fZ",
+  "Hüdreeritud alumiiniumoksiid"
+ ],
+ [
+  "g0",
+  "Impordikaubad"
+ ],
+ [
+  "gd",
+  "Jaama osad (põhiline)"
+ ],
+ [
+  "gc",
+  "Jaamaosad"
+ ],
+ [
+  "9d",
+  "Jäätmed"
+ ],
+ [
+  "dk",
+  "Jäätmed, pressitud"
+ ],
+ [
+  "7v",
+  "Jahu"
+ ],
+ [
+  "6Y",
+  "Jahutatud vesi"
+ ],
+ [
+  "52",
+  "Jahutusega metallivalaja"
+ ],
+ [
+  "50",
+  "Jahutusega valumasin II"
+ ],
+ [
+  "4c",
+  "Jahutustorn"
+ ],
+ [
+  "4g",
+  "Jahutustorn (suur)"
+ ],
+ [
+  "99",
+  "Juurvili"
+ ],
+ [
+  "4K",
+  "Kaarahi"
+ ],
+ [
+  "4C",
+  "Kaarahi II"
+ ],
+ [
+  "44",
+  "Käärituspaak"
+ ],
+ [
+  "6X",
+  "Kana lihakeha"
+ ],
+ [
+  "8A",
+  "Kartul"
+ ],
+ [
+  "dh",
+  "Kasutatud MOX"
+ ],
+ [
+  "5D",
+  "Keemiatehas"
+ ],
+ [
+  "5s",
+  "Keemiatehas II"
+ ],
+ [
+  "fQ",
+  "Keemiline kütus"
+ ],
+ [
+  "7X",
+  "Kerge õli"
+ ],
+ [
+  "8a",
+  "Keskmine õli"
+ ],
+ [
+  "3A",
+  "Kiibimasin II"
+ ],
+ [
+  "dg",
+  "Kiirituseta jääde"
+ ],
+ [
+  "8D",
+  "Kivim"
+ ],
+ [
+  "7z",
+  "Klaas"
+ ],
+ [
+  "6S",
+  "Klaasipuru"
+ ],
+ [
+  "7A",
+  "Klaasisegu"
+ ],
+ [
+  "5j",
+  "Klaasitootja"
+ ],
+ [
+  "5h",
+  "Klaasitootja II"
+ ],
+ [
+  "6Z",
+  "Kloor"
+ ],
+ [
+  "7L",
+  "Kodukaubad"
+ ],
+ [
+  "7K",
+  "Kodumasinad"
+ ],
+ [
+  "dm",
+  "Kollakook"
+ ],
+ [
+  "fR",
+  "Kompaktne reaktor"
+ ],
+ [
+  "fU",
+  "Komposiitpaneel"
+ ],
+ [
+  "fS",
+  "Komposiittuum"
+ ],
+ [
+  "71",
+  "Kompost"
+ ],
+ [
+  "g6",
+  "Kontoritarbed"
+ ],
+ [
+  "6T",
+  "Kook"
+ ],
+ [
+  "4T",
+  "Kõrgahi"
+ ],
+ [
+  "4M",
+  "Kõrgahi II"
+ ],
+ [
+  "1",
+  "Kõrgsurveturbiin"
+ ],
+ [
+  "0",
+  "Kõrgsurveturbiin II"
+ ],
+ [
+  "k",
+  "Korsten"
+ ],
+ [
+  "c",
+  "Korsten (suur)"
+ ],
+ [
+  "gb",
+  "Kosmosesondi osad"
+ ],
+ [
+  "5V",
+  "Krakkimisüksus"
+ ],
+ [
+  "5l",
+  "Kristalliseerija"
+ ],
+ [
+  "7I",
+  "Kruus"
+ ],
+ [
+  "7B",
+  "Kuld"
+ ],
+ [
+  "d7",
+  "Kullajääk pressitud"
+ ],
+ [
+  "7D",
+  "Kullamaagi kontsentraat"
+ ],
+ [
+  "7F",
+  "Kullamaagi pulber"
+ ],
+ [
+  "7C",
+  "Kullamaak"
+ ],
+ [
+  "7G",
+  "Kullapuru"
+ ],
+ [
+  "5p",
+  "Kullasulatusahi"
+ ],
+ [
+  "8E",
+  "Kumm"
+ ],
+ [
+  "5P",
+  "Kummitootja"
+ ],
+ [
+  "6x",
+  "Küpsetusmasin"
+ ],
+ [
+  "7y",
+  "Kütusegaas"
+ ],
+ [
+  "8B",
+  "Kvarts"
+ ],
+ [
+  "dd",
+  "Kvarts purustatud"
+ ],
+ [
+  "g1",
+  "Lääts"
+ ],
+ [
+  "es",
+  "Läätsupoleerija"
+ ],
+ [
+  "7T",
+  "Laborivarustus"
+ ],
+ [
+  "7U",
+  "Laborivarustus II"
+ ],
+ [
+  "7V",
+  "Laborivarustus III"
+ ],
+ [
+  "7W",
+  "Laborivarustus IV"
+ ],
+ [
+  "8u",
+  "Lämmastik"
+ ],
+ [
+  "6P",
+  "Leib"
+ ],
+ [
+  "82",
+  "Liha"
+ ],
+ [
+  "83",
+  "Lihalõikmed"
+ ],
+ [
+  "8G",
+  "Liiv"
+ ],
+ [
+  "d6",
+  "Lõhustumisprodukt"
+ ],
+ [
+  "6M",
+  "Loomasööt"
+ ],
+ [
+  "7Y",
+  "Lubjakivi"
+ ],
+ [
+  "g2",
+  "Luksuskaubad"
+ ],
+ [
+  "3",
+  "Madalrõhuturbiin"
+ ],
+ [
+  "2",
+  "Madalrõhuturbiin II"
+ ],
+ [
+  "7e",
+  "Mais"
+ ],
+ [
+  "7f",
+  "Maisimass"
+ ],
+ [
+  "86",
+  "Meditsiinitehnika"
+ ],
+ [
+  "87",
+  "Meditsiinivahendid"
+ ],
+ [
+  "88",
+  "Meditsiinivahendid II"
+ ],
+ [
+  "89",
+  "Meditsiinivahendid III"
+ ],
+ [
+  "fV",
+  "Meeskonna tarbed"
+ ],
+ [
+  "85",
+  "Mehaaniline energia"
+ ],
+ [
+  "84",
+  "Mehaanilised varuosad"
+ ],
+ [
+  "1g",
+  "Mereveepump (Suur)"
+ ],
+ [
+  "8I",
+  "Merevesi"
+ ],
+ [
+  "54",
+  "Metalli valumasin II"
+ ],
+ [
+  "57",
+  "Metallivalaja"
+ ],
+ [
+  "3N",
+  "Mikrokiibi masin"
+ ],
+ [
+  "8b",
+  "Mikrokiibid"
+ ],
+ [
+  "8c",
+  "Mikrokiipide etapp 1 a"
+ ],
+ [
+  "8d",
+  "Mikrokiipide etapp 1 b"
+ ],
+ [
+  "8e",
+  "Mikrokiipide etapp 1 c"
+ ],
+ [
+  "8f",
+  "Mikrokiipide etapp 2 a"
+ ],
+ [
+  "8g",
+  "Mikrokiipide etapp 2 b"
+ ],
+ [
+  "8h",
+  "Mikrokiipide etapp 2 c"
+ ],
+ [
+  "8i",
+  "Mikrokiipide etapp 3 a"
+ ],
+ [
+  "8j",
+  "Mikrokiipide etapp 3 b"
+ ],
+ [
+  "8k",
+  "Mikrokiipide etapp 3 c"
+ ],
+ [
+  "8l",
+  "Mikrokiipide etapp 4 a"
+ ],
+ [
+  "8m",
+  "Mikrokiipide etapp 4 b"
+ ],
+ [
+  "8z",
+  "Moonid"
+ ],
+ [
+  "8s",
+  "Morfiin"
+ ],
+ [
+  "da",
+  "MOX varras"
+ ],
+ [
+  "8O",
+  "Muda"
+ ],
+ [
+  "7i",
+  "Muld"
+ ],
+ [
+  "7k",
+  "Munad"
+ ],
+ [
+  "93",
+  "Mürgine läga"
+ ],
+ [
+  "18",
+  "Naftapumpla"
+ ],
+ [
+  "9h",
+  "Nisu"
+ ],
+ [
+  "3y",
+  "Õhu eraldaja"
+ ],
+ [
+  "6J",
+  "Õhusaaste"
+ ],
+ [
+  "1e",
+  "Ookeani veepump"
+ ],
+ [
+  "db",
+  "Paber"
+ ],
+ [
+  "8Q",
+  "Päikeseelement"
+ ],
+ [
+  "8R",
+  "Päikeseelement mono"
+ ],
+ [
+  "6",
+  "Päikesepaneel"
+ ],
+ [
+  "7",
+  "Päiksepaneel (mono)"
+ ],
+ [
+  "8x",
+  "PCB"
+ ],
+ [
+  "8y",
+  "Plastik"
+ ],
+ [
+  "dc",
+  "Plutoonium"
+ ],
+ [
+  "fT",
+  "Põhiline komposiidituum"
+ ],
+ [
+  "1a",
+  "Põhjaveepump"
+ ],
+ [
+  "D",
+  "Põleti"
+ ],
+ [
+  "10",
+  "Põleti (tahketele jäätmetele)"
+ ],
+ [
+  "bP",
+  "Põletustehas"
+ ],
+ [
+  "66",
+  "Polümerisatsioonitehas"
+ ],
+ [
+  "8L",
+  "Pooljuht vahvel"
+ ],
+ [
+  "4x",
+  "Pöördahi (gaas)"
+ ],
+ [
+  "bB",
+  "Press"
+ ],
+ [
+  "fM",
+  "Pressitud alumiiniumijäägid"
+ ],
+ [
+  "7O",
+  "Puhastamata vask"
+ ],
+ [
+  "9i",
+  "Puit"
+ ],
+ [
+  "g9",
+  "Punane muda"
+ ],
+ [
+  "4o",
+  "Purustaja"
+ ],
+ [
+  "bH",
+  "Purustaja"
+ ],
+ [
+  "7E",
+  "Purustatud kullamaak"
+ ],
+ [
+  "8N",
+  "Purustatud räbu"
+ ],
+ [
+  "7R",
+  "Purustatud rauamaak"
+ ],
+ [
+  "gi",
+  "Purustatud titaanimaak"
+ ],
+ [
+  "7c",
+  "Purustatud vasemaak"
+ ],
+ [
+  "cf",
+  "Purusti (suur)"
+ ],
+ [
+  "dj",
+  "Puu istik"
+ ],
+ [
+  "7x",
+  "Puuvili"
+ ],
+ [
+  "8M",
+  "Räbu"
+ ],
+ [
+  "ad",
+  "Radioaktiivsete jäätmete ladustamine"
+ ],
+ [
+  "8K",
+  "Räni (polü)"
+ ],
+ [
+  "5n",
+  "Ränireaktor"
+ ],
+ [
+  "6U",
+  "Raps"
+ ],
+ [
+  "7J",
+  "Raske õli"
+ ],
+ [
+  "d8",
+  "Rauajääk pressitud"
+ ],
+ [
+  "7Q",
+  "Rauamaak"
+ ],
+ [
+  "7S",
+  "Rauapuru"
+ ],
+ [
+  "5f",
+  "Rauasulatusahi"
+ ],
+ [
+  "5d",
+  "Rauasulatusahi II"
+ ],
+ [
+  "7P",
+  "Raud"
+ ],
+ [
+  "O",
+  "Reovee puhastamine"
+ ],
+ [
+  "s",
+  "Reoveetoru"
+ ],
+ [
+  "9e",
+  "Reovesi"
+ ],
+ [
+  "d4",
+  "Rikastatud uraan (20%)"
+ ],
+ [
+  "d5",
+  "Rikastatud uraan (4%)"
+ ],
+ [
+  "4k",
+  "Rikastustehas"
+ ],
+ [
+  "g8",
+  "Rööbastee osad"
+ ],
+ [
+  "ga",
+  "Safiir vahvel"
+ ],
+ [
+  "bh",
+  "Segisti II"
+ ],
+ [
+  "1X",
+  "Segumasin"
+ ],
+ [
+  "cY",
+  "Seguoksiidkütus"
+ ],
+ [
+  "8J",
+  "Serverarvuti"
+ ],
+ [
+  "48",
+  "Settimispaak"
+ ],
+ [
+  "4m",
+  "Söetootja"
+ ],
+ [
+  "92",
+  "Sojakohupiim"
+ ],
+ [
+  "8T",
+  "Sojauba"
+ ],
+ [
+  "8F",
+  "Sool"
+ ],
+ [
+  "6R",
+  "Soolvesi"
+ ],
+ [
+  "90",
+  "Suhkruroog"
+ ],
+ [
+  "8Z",
+  "Suhkur"
+ ],
+ [
+  "eR",
+  "Sulami segumasin"
+ ],
+ [
+  "b4",
+  "Supersurveturbiin"
+ ],
+ [
+  "70",
+  "Süsi"
+ ],
+ [
+  "6V",
+  "Süsinikdioksiid"
+ ],
+ [
+  "8P",
+  "Suupiste"
+ ],
+ [
+  "8C",
+  "Taaskasutatav materjal"
+ ],
+ [
+  "de",
+  "Taaskasutatavad materjalid, pressitud"
+ ],
+ [
+  "78",
+  "Tarbeelektroonika"
+ ],
+ [
+  "fW",
+  "Teemant"
+ ],
+ [
+  "fX",
+  "Teemantpasta"
+ ],
+ [
+  "eq",
+  "Teemantreaktor"
+ ],
+ [
+  "cZ",
+  "Tekikütus (rikastatud)"
+ ],
+ [
+  "1K",
+  "Telliskivitehas"
+ ],
+ [
+  "8Y",
+  "Teras"
+ ],
+ [
+  "1E",
+  "Termiline magestamine"
+ ],
+ [
+  "gh",
+  "Titaani maak"
+ ],
+ [
+  "gj",
+  "Titaani valand"
+ ],
+ [
+  "ge",
+  "Titaanisulam"
+ ],
+ [
+  "gk",
+  "Titaaniumivaht"
+ ],
+ [
+  "gg",
+  "Titaanklorid (puhas)"
+ ],
+ [
+  "gf",
+  "Titaankloriid"
+ ],
+ [
+  "6k",
+  "Toidujahvati"
+ ],
+ [
+  "79",
+  "Toiduõli"
+ ],
+ [
+  "7w",
+  "Toidupakk"
+ ],
+ [
+  "6p",
+  "Toidutöötlemismasin"
+ ],
+ [
+  "d9",
+  "Toodetud liiv"
+ ],
+ [
+  "8t",
+  "Toorbensiin"
+ ],
+ [
+  "7g",
+  "Toornafta"
+ ],
+ [
+  "4A",
+  "Trummelahi"
+ ],
+ [
+  "6W",
+  "Tsement"
+ ],
+ [
+  "6L",
+  "Tuimestid"
+ ],
+ [
+  "c8",
+  "Tuuma ümbertöötlemise tehas"
+ ],
+ [
+  "8U",
+  "Tuumajääde"
+ ],
+ [
+  "d1",
+  "Tuumkütus"
+ ],
+ [
+  "d2",
+  "Tuumkütus (kasutatud)"
+ ],
+ [
+  "df",
+  "Ümbertöödeldud uraan (1%)"
+ ],
+ [
+  "95",
+  "Uraani maak"
+ ],
+ [
+  "98",
+  "Uraani varras"
+ ],
+ [
+  "96",
+  "Uraanimaagi pulber"
+ ],
+ [
+  "91",
+  "Väävel"
+ ],
+ [
+  "d3",
+  "Vaesestatud uraan"
+ ],
+ [
+  "7r",
+  "Väetis (mahe)"
+ ],
+ [
+  "7s",
+  "Väetis I"
+ ],
+ [
+  "7t",
+  "Väetis II"
+ ],
+ [
+  "g3",
+  "Valualumiinium"
+ ],
+ [
+  "8o",
+  "Valuklaas"
+ ],
+ [
+  "8q",
+  "Valuräni"
+ ],
+ [
+  "8p",
+  "Valuraud"
+ ],
+ [
+  "8r",
+  "Valuteras"
+ ],
+ [
+  "g4",
+  "Valutitaan"
+ ],
+ [
+  "g5",
+  "Valutitaansulam"
+ ],
+ [
+  "8n",
+  "Valuvask"
+ ],
+ [
+  "5a",
+  "Vase elektrolüüsija"
+ ],
+ [
+  "d0",
+  "Vase jääk pressitud"
+ ],
+ [
+  "7b",
+  "Vasemaak"
+ ],
+ [
+  "7d",
+  "Vasepuru"
+ ],
+ [
+  "7a",
+  "Vask"
+ ],
+ [
+  "1i",
+  "Veeboiler"
+ ],
+ [
+  "1I",
+  "Veejahuti"
+ ],
+ [
+  "9g",
+  "Veesaaste"
+ ],
+ [
+  "9f",
+  "Vesi"
+ ],
+ [
+  "7M",
+  "Vesinik"
+ ],
+ [
+  "7N",
+  "Vesinikfluoriid"
+ ],
+ [
+  "62",
+  "Vesiniku reformaator"
+ ],
+ [
+  "8H",
+  "Vorst"
+ ]
+]

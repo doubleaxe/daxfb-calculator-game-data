@@ -1,0 +1,1282 @@
+[
+ [
+  "s",
+  "Abocador de líquids"
+ ],
+ [
+  "8Y",
+  "Acer"
+ ],
+ [
+  "8r",
+  "Acer fos"
+ ],
+ [
+  "6I",
+  "Àcid"
+ ],
+ [
+  "71",
+  "Adob"
+ ],
+ [
+  "9f",
+  "Aigua"
+ ],
+ [
+  "8S",
+  "Aigua àcida"
+ ],
+ [
+  "8I",
+  "Aigua de mar"
+ ],
+ [
+  "6Y",
+  "Aigua refrigerada"
+ ],
+ [
+  "9e",
+  "Aigües residuals"
+ ],
+ [
+  "ge",
+  "Aliatge de titani"
+ ],
+ [
+  "g5",
+  "Aliatge de titani fos"
+ ],
+ [
+  "6M",
+  "Alimentació animal"
+ ],
+ [
+  "4T",
+  "Alt forn"
+ ],
+ [
+  "4M",
+  "Alt forn II"
+ ],
+ [
+  "fJ",
+  "Alúmina"
+ ],
+ [
+  "fZ",
+  "Alúmina hidratada"
+ ],
+ [
+  "fK",
+  "Alumini"
+ ],
+ [
+  "g3",
+  "Alumini fos"
+ ],
+ [
+  "6K",
+  "Amoníac"
+ ],
+ [
+  "6L",
+  "Anestèsics"
+ ],
+ [
+  "6N",
+  "Antibiòtics"
+ ],
+ [
+  "7L",
+  "Articles de la llar"
+ ],
+ [
+  "3r",
+  "Assembly I"
+ ],
+ [
+  "3h",
+  "Assembly II"
+ ],
+ [
+  "2O",
+  "Assembly III"
+ ],
+ [
+  "2o",
+  "Assembly IV"
+ ],
+ [
+  "2d",
+  "Assembly V"
+ ],
+ [
+  "98",
+  "Barra d'urani"
+ ],
+ [
+  "da",
+  "Barra MOX"
+ ],
+ [
+  "dh",
+  "Barra MOX gastada"
+ ],
+ [
+  "fO",
+  "Bauxita"
+ ],
+ [
+  "8P",
+  "berenar"
+ ],
+ [
+  "S",
+  "Biodigestor anaeròbic"
+ ],
+ [
+  "6O",
+  "Biomassa"
+ ],
+ [
+  "9h",
+  "Blat"
+ ],
+ [
+  "7e",
+  "Blat de moro"
+ ],
+ [
+  "1e",
+  "Bomba d'aigua de mar"
+ ],
+ [
+  "1g",
+  "Bomba d'aigua de mar (alta)"
+ ],
+ [
+  "1a",
+  "Bomba d'aigua subterrània"
+ ],
+ [
+  "1c",
+  "Bomba d'injecció de gas"
+ ],
+ [
+  "18",
+  "Bomba d'oli"
+ ],
+ [
+  "8H",
+  "Botifarra"
+ ],
+ [
+  "1i",
+  "Caldera"
+ ],
+ [
+  "1m",
+  "Caldera de gas"
+ ],
+ [
+  "1u",
+  "Caldera elèctrica"
+ ],
+ [
+  "90",
+  "Canya de sucre"
+ ],
+ [
+  "70",
+  "Carbó"
+ ],
+ [
+  "4m",
+  "Carbonera"
+ ],
+ [
+  "6X",
+  "Carcassa de pollastre"
+ ],
+ [
+  "82",
+  "Carn"
+ ],
+ [
+  "8E",
+  "Cautxú"
+ ],
+ [
+  "eM",
+  "Cel·la d'alumini"
+ ],
+ [
+  "8Q",
+  "Cèl·lula solar"
+ ],
+ [
+  "8R",
+  "Cèl·lula solar mono"
+ ],
+ [
+  "6W",
+  "Ciment"
+ ],
+ [
+  "6Z",
+  "Clor"
+ ],
+ [
+  "gf",
+  "Clorur de titani"
+ ],
+ [
+  "gg",
+  "Clorur de titani (pur)"
+ ],
+ [
+  "6U",
+  "Colza"
+ ],
+ [
+  "cY",
+  "Combustible de cobertura"
+ ],
+ [
+  "cZ",
+  "Combustible de cobertura (enriquit)"
+ ],
+ [
+  "d1",
+  "Combustible del nucli"
+ ],
+ [
+  "d2",
+  "Combustible del nucli (gastat)"
+ ],
+ [
+  "8U",
+  "Combustible gastat"
+ ],
+ [
+  "fQ",
+  "Combustible químic"
+ ],
+ [
+  "bB",
+  "Compactadora"
+ ],
+ [
+  "72",
+  "Computació"
+ ],
+ [
+  "7D",
+  "Concentrat de mineral d'or"
+ ],
+ [
+  "6J",
+  "Contaminació de l'aire"
+ ],
+ [
+  "7a",
+  "Coure"
+ ],
+ [
+  "8n",
+  "Coure fos"
+ ],
+ [
+  "7O",
+  "Coure impur"
+ ],
+ [
+  "5l",
+  "Cristal·litzador de silici"
+ ],
+ [
+  "7g",
+  "Cru"
+ ],
+ [
+  "7j",
+  "Desinfectant"
+ ],
+ [
+  "1E",
+  "Dessalinitzadora tèrmica"
+ ],
+ [
+  "5J",
+  "Destil·lació (etapa I)"
+ ],
+ [
+  "5L",
+  "Destil·lació (etapa II)"
+ ],
+ [
+  "5N",
+  "Destil·lació (etapa III)"
+ ],
+ [
+  "9",
+  "Destil·leria bàsica"
+ ],
+ [
+  "fW",
+  "Diamant"
+ ],
+ [
+  "6V",
+  "Diòxid de carboni"
+ ],
+ [
+  "6f",
+  "Dipòsit de manteniment"
+ ],
+ [
+  "6i",
+  "Dipòsit de manteniment (bàsic)"
+ ],
+ [
+  "6c",
+  "Dipòsit de manteniment II"
+ ],
+ [
+  "69",
+  "Dipòsit de manteniment III"
+ ],
+ [
+  "7l",
+  "Electricitat"
+ ],
+ [
+  "7K",
+  "Electrodomèstics"
+ ],
+ [
+  "5a",
+  "Electròlisi del coure"
+ ],
+ [
+  "40",
+  "Electrolitzador"
+ ],
+ [
+  "c0",
+  "Electrolitzador II"
+ ],
+ [
+  "7m",
+  "Electrònica"
+ ],
+ [
+  "78",
+  "Electrònica de consum"
+ ],
+ [
+  "7n",
+  "Electrònica II"
+ ],
+ [
+  "7o",
+  "Electrònica III"
+ ],
+ [
+  "fY",
+  "Electrònica IV"
+ ],
+ [
+  "7T",
+  "Equip de laboratori"
+ ],
+ [
+  "7U",
+  "Equip de laboratori II"
+ ],
+ [
+  "7V",
+  "Equip de laboratori III"
+ ],
+ [
+  "7W",
+  "Equip de laboratori IV"
+ ],
+ [
+  "86",
+  "Equip mèdic"
+ ],
+ [
+  "7q",
+  "Escapament"
+ ],
+ [
+  "8M",
+  "Escòria"
+ ],
+ [
+  "gj",
+  "Escòria de titani"
+ ],
+ [
+  "8N",
+  "Escòria triturada"
+ ],
+ [
+  "gk",
+  "Esponja de titani"
+ ],
+ [
+  "1A",
+  "Estany d'evaporació"
+ ],
+ [
+  "1w",
+  "Estany d'evaporació (escalfat)"
+ ],
+ [
+  "dl",
+  "Estelles de fusta"
+ ],
+ [
+  "7p",
+  "Etanol"
+ ],
+ [
+  "5P",
+  "Fabrica de cautxú"
+ ],
+ [
+  "1K",
+  "Fàbrica de maons"
+ ],
+ [
+  "5j",
+  "Fàbrica de vidre"
+ ],
+ [
+  "5h",
+  "Fàbrica de vidre II"
+ ],
+ [
+  "7v",
+  "Farina"
+ ],
+ [
+  "fL",
+  "Ferralla d'alumini"
+ ],
+ [
+  "fM",
+  "Ferralla d'alumini premsada"
+ ],
+ [
+  "7G",
+  "Ferralla d'or"
+ ],
+ [
+  "d7",
+  "Ferralla d'or premsada"
+ ],
+ [
+  "7d",
+  "Ferralla de coure"
+ ],
+ [
+  "d0",
+  "Ferralla de coure premsada"
+ ],
+ [
+  "7S",
+  "Ferralla de ferro"
+ ],
+ [
+  "d8",
+  "Ferralla de ferro premsada"
+ ],
+ [
+  "7P",
+  "Ferro"
+ ],
+ [
+  "8p",
+  "Ferro fos"
+ ],
+ [
+  "7r",
+  "Fertilitzant (orgànic)"
+ ],
+ [
+  "7s",
+  "Fertilitzant I"
+ ],
+ [
+  "7t",
+  "Fertilitzant II"
+ ],
+ [
+  "D",
+  "Flamarada"
+ ],
+ [
+  "7N",
+  "Fluorur d'hidrogen"
+ ],
+ [
+  "1S",
+  "Formigonera"
+ ],
+ [
+  "1P",
+  "Formigonera II"
+ ],
+ [
+  "1M",
+  "Formigonera III"
+ ],
+ [
+  "4K",
+  "Forn d'arc elèctric"
+ ],
+ [
+  "4C",
+  "Forn d'arc elèctric II"
+ ],
+ [
+  "5p",
+  "Forn d'or"
+ ],
+ [
+  "5f",
+  "Forn d'oxigen"
+ ],
+ [
+  "5d",
+  "Forn d'oxigen II"
+ ],
+ [
+  "4A",
+  "Forn rotatori"
+ ],
+ [
+  "4x",
+  "Forn rotatori (a gas)"
+ ],
+ [
+  "M",
+  "Fregadora d'escapament"
+ ],
+ [
+  "7x",
+  "Fruita"
+ ],
+ [
+  "k",
+  "Fumeral"
+ ],
+ [
+  "c",
+  "Fumeral (gran)"
+ ],
+ [
+  "9i",
+  "Fusta"
+ ],
+ [
+  "7y",
+  "Gas combustible"
+ ],
+ [
+  "7h",
+  "Gasoil"
+ ],
+ [
+  "4",
+  "Generador d'energia"
+ ],
+ [
+  "5",
+  "Generador d'energia (enorme)"
+ ],
+ [
+  "8",
+  "Generador dièsel"
+ ],
+ [
+  "b5",
+  "Generador dièsel II"
+ ],
+ [
+  "7H",
+  "Grafit"
+ ],
+ [
+  "7I",
+  "Grava"
+ ],
+ [
+  "7M",
+  "Hidrogen"
+ ],
+ [
+  "10",
+  "Incineradora de residus sòlids"
+ ],
+ [
+  "9g",
+  "La contaminació de l'aigua"
+ ],
+ [
+  "57",
+  "Laminador de metal"
+ ],
+ [
+  "54",
+  "Laminador II"
+ ],
+ [
+  "52",
+  "Laminador refrigerat"
+ ],
+ [
+  "50",
+  "Laminador refrigerat II"
+ ],
+ [
+  "g1",
+  "Lent"
+ ],
+ [
+  "73",
+  "Llosa de formigó"
+ ],
+ [
+  "g9",
+  "Llot vermell"
+ ],
+ [
+  "8O",
+  "Llots"
+ ],
+ [
+  "9d",
+  "Malbaratament"
+ ],
+ [
+  "7Z",
+  "Manteniment I"
+ ],
+ [
+  "80",
+  "Manteniment II"
+ ],
+ [
+  "81",
+  "Manteniment III"
+ ],
+ [
+  "3N",
+  "Màquina de microxips"
+ ],
+ [
+  "3A",
+  "Màquina de microxips II"
+ ],
+ [
+  "g0",
+  "Mercaderies importades"
+ ],
+ [
+  "7A",
+  "Mescla de vidre"
+ ],
+ [
+  "eR",
+  "Mesclador d'aliatges"
+ ],
+ [
+  "1X",
+  "Mescladora"
+ ],
+ [
+  "bh",
+  "Mescladora II"
+ ],
+ [
+  "8b",
+  "Microxips"
+ ],
+ [
+  "8c",
+  "Microxips etapa 1 a"
+ ],
+ [
+  "8d",
+  "Microxips etapa 1 b"
+ ],
+ [
+  "8e",
+  "Microxips etapa 1 c"
+ ],
+ [
+  "8f",
+  "Microxips etapa 2 a"
+ ],
+ [
+  "8g",
+  "Microxips etapa 2 b"
+ ],
+ [
+  "8h",
+  "Microxips etapa 2 c"
+ ],
+ [
+  "8i",
+  "Microxips etapa 3 a"
+ ],
+ [
+  "8j",
+  "Microxips etapa 3 b"
+ ],
+ [
+  "8k",
+  "Microxips etapa 3 c"
+ ],
+ [
+  "8l",
+  "Microxips etapa 4 a"
+ ],
+ [
+  "8m",
+  "Microxips etapa 4 b"
+ ],
+ [
+  "7C",
+  "Mineral d'or"
+ ],
+ [
+  "7E",
+  "Mineral d'or triturat"
+ ],
+ [
+  "95",
+  "mineral d'urani"
+ ],
+ [
+  "96",
+  "Mineral d'urani triturat"
+ ],
+ [
+  "7b",
+  "Mineral de coure"
+ ],
+ [
+  "7c",
+  "Mineral de coure triturat"
+ ],
+ [
+  "7Q",
+  "Mineral de ferro"
+ ],
+ [
+  "7R",
+  "Mineral de ferro triturat"
+ ],
+ [
+  "gh",
+  "Mineral de titani"
+ ],
+ [
+  "gi",
+  "Mineral de titani triturat"
+ ],
+ [
+  "7u",
+  "Mitjans filtrants"
+ ],
+ [
+  "6k",
+  "Molí"
+ ],
+ [
+  "8s",
+  "Morfina"
+ ],
+ [
+  "8t",
+  "Nafta"
+ ],
+ [
+  "8u",
+  "Nitrogen (gas)"
+ ],
+ [
+  "fT",
+  "Nucli bàsic de compòsit"
+ ],
+ [
+  "fS",
+  "Nucli de compòsit"
+ ],
+ [
+  "8L",
+  "Oblea de silici"
+ ],
+ [
+  "ga",
+  "Oblia de safir"
+ ],
+ [
+  "79",
+  "Oli de cuina"
+ ],
+ [
+  "7X",
+  "Oli lleuger"
+ ],
+ [
+  "8a",
+  "Oli mitjà"
+ ],
+ [
+  "7J",
+  "Oli pesat"
+ ],
+ [
+  "7B",
+  "Or"
+ ],
+ [
+  "7k",
+  "Ous"
+ ],
+ [
+  "8w",
+  "Oxigen"
+ ],
+ [
+  "6P",
+  "Pa"
+ ],
+ [
+  "fU",
+  "Panell de compòsit"
+ ],
+ [
+  "6",
+  "Panell solar"
+ ],
+ [
+  "7",
+  "Panell solar (mono)"
+ ],
+ [
+  "db",
+  "Paper"
+ ],
+ [
+  "7w",
+  "Paquet d'aliments"
+ ],
+ [
+  "gc",
+  "Parts de l'estació"
+ ],
+ [
+  "gd",
+  "Parts de l'estació (bàsic)"
+ ],
+ [
+  "gb",
+  "Parts de la sonda espacial"
+ ],
+ [
+  "fN",
+  "Parts de propulsors d'asteroides"
+ ],
+ [
+  "9b",
+  "Parts de vehicles II"
+ ],
+ [
+  "9c",
+  "Parts de vehicles III"
+ ],
+ [
+  "g8",
+  "Parts de via fèrria"
+ ],
+ [
+  "84",
+  "Parts mecàniques"
+ ],
+ [
+  "fX",
+  "Pasta de diamant"
+ ],
+ [
+  "6T",
+  "Pastís"
+ ],
+ [
+  "dm",
+  "Pastís groc"
+ ],
+ [
+  "8A",
+  "Patata"
+ ],
+ [
+  "8x",
+  "PCB"
+ ],
+ [
+  "74",
+  "Peces de construcció"
+ ],
+ [
+  "75",
+  "Peces de construcció II"
+ ],
+ [
+  "76",
+  "Peces de construcció III"
+ ],
+ [
+  "77",
+  "Peces de construcció IV"
+ ],
+ [
+  "9a",
+  "Peces de vehicles"
+ ],
+ [
+  "8D",
+  "Pedra"
+ ],
+ [
+  "7Y",
+  "Pedra calcària"
+ ],
+ [
+  "dj",
+  "Plançó d'arbre"
+ ],
+ [
+  "4k",
+  "Planta d'enriquiment"
+ ],
+ [
+  "66",
+  "Planta de polimerització"
+ ],
+ [
+  "c8",
+  "Planta de reprocessament nuclear"
+ ],
+ [
+  "3y",
+  "Planta de separació d'aire"
+ ],
+ [
+  "bP",
+  "Planta incineradora"
+ ],
+ [
+  "5D",
+  "Planta química"
+ ],
+ [
+  "5s",
+  "Planta química II"
+ ],
+ [
+  "8y",
+  "Plàstic"
+ ],
+ [
+  "dc",
+  "Plutoni"
+ ],
+ [
+  "es",
+  "Polidora de lents"
+ ],
+ [
+  "fP",
+  "Pols de bauxita"
+ ],
+ [
+  "7F",
+  "Pols de mineral d'or"
+ ],
+ [
+  "85",
+  "Potència mecànica"
+ ],
+ [
+  "6p",
+  "Processador d'aliments"
+ ],
+ [
+  "d6",
+  "Producte de fissió"
+ ],
+ [
+  "g2",
+  "Productes de luxe"
+ ],
+ [
+  "7f",
+  "Puré de blat de moro"
+ ],
+ [
+  "93",
+  "Purín tòxic"
+ ],
+ [
+  "8B",
+  "Quars"
+ ],
+ [
+  "dd",
+  "Quars triturat"
+ ],
+ [
+  "fR",
+  "Reactor compacte"
+ ],
+ [
+  "eq",
+  "Reactor de diamants"
+ ],
+ [
+  "5n",
+  "Reactor de silici"
+ ],
+ [
+  "8C",
+  "Reciclables"
+ ],
+ [
+  "de",
+  "Reciclables premsats"
+ ],
+ [
+  "62",
+  "Reformador d'hidrogen"
+ ],
+ [
+  "1I",
+  "Refrigerador d'aigua"
+ ],
+ [
+  "dg",
+  "Residus nuclears retirats"
+ ],
+ [
+  "dk",
+  "Residus premsats"
+ ],
+ [
+  "ad",
+  "Residus radioactius emmagatzemats"
+ ],
+ [
+  "8z",
+  "Rosella"
+ ],
+ [
+  "8F",
+  "Sal"
+ ],
+ [
+  "6R",
+  "Salmorra"
+ ],
+ [
+  "64",
+  "Separador d'aigua àcida"
+ ],
+ [
+  "8J",
+  "Servidor"
+ ],
+ [
+  "8K",
+  "Silici (poli)"
+ ],
+ [
+  "8q",
+  "Silici fos"
+ ],
+ [
+  "91",
+  "Sofre"
+ ],
+ [
+  "8T",
+  "Soja"
+ ],
+ [
+  "8G",
+  "Sorra"
+ ],
+ [
+  "d9",
+  "Sorra manufacturada"
+ ],
+ [
+  "g6",
+  "Subministraments d'oficina"
+ ],
+ [
+  "fV",
+  "Subministraments de la tripulació"
+ ],
+ [
+  "87",
+  "Subministraments mèdics"
+ ],
+ [
+  "88",
+  "Subministraments mèdics II"
+ ],
+ [
+  "89",
+  "Subministraments mèdics III"
+ ],
+ [
+  "8Z",
+  "Sucre"
+ ],
+ [
+  "44",
+  "Tanc de fermentació"
+ ],
+ [
+  "48",
+  "Tanc de sedimentació"
+ ],
+ [
+  "7i",
+  "Terra"
+ ],
+ [
+  "g4",
+  "Titani fos"
+ ],
+ [
+  "92",
+  "Tófu"
+ ],
+ [
+  "4c",
+  "Torre de refrigeració"
+ ],
+ [
+  "4g",
+  "Torre de refrigeració (grossa)"
+ ],
+ [
+  "O",
+  "Tractament d'aigües residuals"
+ ],
+ [
+  "4o",
+  "Trituradora"
+ ],
+ [
+  "bH",
+  "Trituradora"
+ ],
+ [
+  "cf",
+  "Trituradora (grossa)"
+ ],
+ [
+  "83",
+  "Trossos de carn"
+ ],
+ [
+  "1",
+  "Turbina d'alta pressió"
+ ],
+ [
+  "0",
+  "Turbina d'alta pressió II"
+ ],
+ [
+  "3",
+  "Turbina de baixa pressió"
+ ],
+ [
+  "2",
+  "Turbina de baixa pressió II"
+ ],
+ [
+  "b4",
+  "Turbina de superpressió"
+ ],
+ [
+  "6x",
+  "Unitat de cocció"
+ ],
+ [
+  "5V",
+  "Unitat de craqueig"
+ ],
+ [
+  "d4",
+  "Urani enriquit (20 %)"
+ ],
+ [
+  "d5",
+  "Urani enriquit (4 %)"
+ ],
+ [
+  "d3",
+  "Urani esgotat"
+ ],
+ [
+  "df",
+  "Urani reprocessat (1 %)"
+ ],
+ [
+  "8W",
+  "Vapor (a alta pressió)"
+ ],
+ [
+  "8X",
+  "Vapor (a baixa pressió)"
+ ],
+ [
+  "di",
+  "Vapor (a pressió molt alta)"
+ ],
+ [
+  "8V",
+  "Vapor (esgotat)"
+ ],
+ [
+  "99",
+  "Verdures"
+ ],
+ [
+  "7z",
+  "Vidre"
+ ],
+ [
+  "8o",
+  "Vidre fos"
+ ],
+ [
+  "6S",
+  "Vidre trencat"
+ ],
+ [
+  "gD",
+  "Volant d'inèrcia"
+ ]
+]

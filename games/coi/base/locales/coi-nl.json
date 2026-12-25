@@ -1,0 +1,1282 @@
+[
+ [
+  "8A",
+  "Aardappel"
+ ],
+ [
+  "7i",
+  "Aarde"
+ ],
+ [
+  "9d",
+  "Afval"
+ ],
+ [
+  "10",
+  "Afval\\u00ADverbrandings\\u00ADoven"
+ ],
+ [
+  "9e",
+  "Afvalwater"
+ ],
+ [
+  "O",
+  "Afvalwater zuiverings\\u00ADinstallatie"
+ ],
+ [
+  "fK",
+  "Aluminium"
+ ],
+ [
+  "eM",
+  "Aluminium cel"
+ ],
+ [
+  "fL",
+  "Aluminium schroot"
+ ],
+ [
+  "fJ",
+  "Aluminiumoxide"
+ ],
+ [
+  "6K",
+  "Ammoniak"
+ ],
+ [
+  "6N",
+  "Antibiotica"
+ ],
+ [
+  "3r",
+  "Assembly I"
+ ],
+ [
+  "3h",
+  "Assembly II"
+ ],
+ [
+  "2O",
+  "Assembly III"
+ ],
+ [
+  "2o",
+  "Assembly IV"
+ ],
+ [
+  "2d",
+  "Assembly V"
+ ],
+ [
+  "fN",
+  "Asteroïdebooster onderdelen"
+ ],
+ [
+  "9",
+  "Basis Distilleerderij"
+ ],
+ [
+  "fO",
+  "Bauxiet"
+ ],
+ [
+  "fP",
+  "Bauxiet poeder"
+ ],
+ [
+  "fV",
+  "Bemanningsbenodigdheden"
+ ],
+ [
+  "73",
+  "Betonblok"
+ ],
+ [
+  "1S",
+  "Betonmolen"
+ ],
+ [
+  "1P",
+  "Betonmolen II"
+ ],
+ [
+  "1M",
+  "Betonmolen III"
+ ],
+ [
+  "48",
+  "Bezinktank"
+ ],
+ [
+  "S",
+  "Biogasinstallatie"
+ ],
+ [
+  "6O",
+  "Biomassa"
+ ],
+ [
+  "7y",
+  "Brand\\u00ADstof\\u00AD\\u00ADgas"
+ ],
+ [
+  "4o",
+  "Breker"
+ ],
+ [
+  "cf",
+  "Breker (groot)"
+ ],
+ [
+  "6P",
+  "Brood"
+ ],
+ [
+  "6W",
+  "Cement"
+ ],
+ [
+  "fQ",
+  "Chemische brandstof"
+ ],
+ [
+  "5D",
+  "Chemische fabriek"
+ ],
+ [
+  "5s",
+  "Chemische fabriek II"
+ ],
+ [
+  "6Z",
+  "Chloor"
+ ],
+ [
+  "fR",
+  "Compacte reactor"
+ ],
+ [
+  "fS",
+  "Composiet kern"
+ ],
+ [
+  "fT",
+  "Composiet kern (basis)"
+ ],
+ [
+  "fU",
+  "Composiet paneel"
+ ],
+ [
+  "71",
+  "Compost"
+ ],
+ [
+  "74",
+  "Constructie\\u00ADonderdelen"
+ ],
+ [
+  "75",
+  "Constructie\\u00ADonderdelen II"
+ ],
+ [
+  "76",
+  "Constructie\\u00ADonderdelen III"
+ ],
+ [
+  "77",
+  "Constructie\\u00ADonderdelen IV"
+ ],
+ [
+  "78",
+  "Consumenten\\u00ADelektronica"
+ ],
+ [
+  "fW",
+  "Diamant"
+ ],
+ [
+  "fX",
+  "Diamantpasta"
+ ],
+ [
+  "eq",
+  "Diamantreactor"
+ ],
+ [
+  "6M",
+  "Diervoeder"
+ ],
+ [
+  "7h",
+  "Diesel"
+ ],
+ [
+  "8",
+  "Dieselgenerator"
+ ],
+ [
+  "b5",
+  "Dieselgenerator II"
+ ],
+ [
+  "5J",
+  "Distillatie (fase\\u00A0I)"
+ ],
+ [
+  "5L",
+  "Distillatie (fase\\u00A0II)"
+ ],
+ [
+  "5N",
+  "Distillatie (fase\\u00A0III)"
+ ],
+ [
+  "4A",
+  "Draaitrommel\\u00ADoven"
+ ],
+ [
+  "4x",
+  "Draaitrommel\\u00ADoven (gas)"
+ ],
+ [
+  "7k",
+  "Eieren"
+ ],
+ [
+  "c0",
+  "Electrolyser II"
+ ],
+ [
+  "fY",
+  "Electronica IV"
+ ],
+ [
+  "7l",
+  "Elektriciteit"
+ ],
+ [
+  "40",
+  "Elektrolyser"
+ ],
+ [
+  "7m",
+  "Elektronica"
+ ],
+ [
+  "7n",
+  "Elektronica II"
+ ],
+ [
+  "7o",
+  "Elektronica III"
+ ],
+ [
+  "7p",
+  "Ethanol"
+ ],
+ [
+  "D",
+  "Fakkel"
+ ],
+ [
+  "7u",
+  "Filtermedia"
+ ],
+ [
+  "7x",
+  "Fruit"
+ ],
+ [
+  "1c",
+  "Gasinjectiepomp"
+ ],
+ [
+  "7q",
+  "Gasuitstoot"
+ ],
+ [
+  "M",
+  "Gaswasser"
+ ],
+ [
+  "d9",
+  "Gefabriceerd zand"
+ ],
+ [
+  "fZ",
+  "Gehydrateerd aluminiumoxide"
+ ],
+ [
+  "6Y",
+  "Gekoeld water"
+ ],
+ [
+  "52",
+  "Gekoelde gieterij"
+ ],
+ [
+  "50",
+  "Gekoelde gieterij II"
+ ],
+ [
+  "7E",
+  "Gemalen gouderts"
+ ],
+ [
+  "7R",
+  "Gemalen ijzererts"
+ ],
+ [
+  "7c",
+  "Gemalen kopererts"
+ ],
+ [
+  "dd",
+  "Gemalen kwarts"
+ ],
+ [
+  "8N",
+  "Gemalen slak"
+ ],
+ [
+  "gi",
+  "Gemalen titaniumerts"
+ ],
+ [
+  "dk",
+  "Geperst afval"
+ ],
+ [
+  "fM",
+  "Geperst aluminium schroot"
+ ],
+ [
+  "d7",
+  "Geperst goudschroot"
+ ],
+ [
+  "d8",
+  "Geperst ijzerschroot"
+ ],
+ [
+  "d0",
+  "Geperst koperschroot"
+ ],
+ [
+  "de",
+  "Geperste recyclebare materialen"
+ ],
+ [
+  "df",
+  "Gerecycled uranium (1%)"
+ ],
+ [
+  "g3",
+  "Gesmolten aluminium"
+ ],
+ [
+  "8o",
+  "Gesmolten glas"
+ ],
+ [
+  "8p",
+  "Gesmolten ijzer"
+ ],
+ [
+  "8n",
+  "Gesmolten koper"
+ ],
+ [
+  "8q",
+  "Gesmolten silicium"
+ ],
+ [
+  "8r",
+  "Gesmolten staal"
+ ],
+ [
+  "g4",
+  "Gesmolten titanium"
+ ],
+ [
+  "g5",
+  "Gesmolten titaniumlegering"
+ ],
+ [
+  "93",
+  "Giftig afvalwater"
+ ],
+ [
+  "44",
+  "Gistingstank"
+ ],
+ [
+  "7z",
+  "Glas"
+ ],
+ [
+  "6S",
+  "Glasafval"
+ ],
+ [
+  "5j",
+  "Glasmakerij"
+ ],
+ [
+  "5h",
+  "Glasmakerij II"
+ ],
+ [
+  "7A",
+  "Glasmix"
+ ],
+ [
+  "7B",
+  "Goud"
+ ],
+ [
+  "7G",
+  "Goud schroot"
+ ],
+ [
+  "7C",
+  "Gouderts"
+ ],
+ [
+  "7D",
+  "Gouderts concentraat"
+ ],
+ [
+  "7F",
+  "Goudertspoeder"
+ ],
+ [
+  "5p",
+  "Goudsmelterij"
+ ],
+ [
+  "7H",
+  "Grafiet"
+ ],
+ [
+  "7I",
+  "Gravel"
+ ],
+ [
+  "99",
+  "Groenten"
+ ],
+ [
+  "1a",
+  "Grondwater\\u00ADpomp"
+ ],
+ [
+  "8a",
+  "Halfzware olie"
+ ],
+ [
+  "1",
+  "Hogedrukturbine"
+ ],
+ [
+  "0",
+  "Hogedrukturbine II"
+ ],
+ [
+  "4T",
+  "Hoogoven"
+ ],
+ [
+  "4M",
+  "Hoogoven II"
+ ],
+ [
+  "9i",
+  "Hout"
+ ],
+ [
+  "dl",
+  "Houtsnippers"
+ ],
+ [
+  "7K",
+  "Huishoud\\u00ADapparaten"
+ ],
+ [
+  "7L",
+  "Huishoud\\u00ADproducten"
+ ],
+ [
+  "7P",
+  "IJzer"
+ ],
+ [
+  "7S",
+  "IJzer schroot"
+ ],
+ [
+  "7Q",
+  "IJzererts"
+ ],
+ [
+  "g0",
+  "Import\\u00ADgoederen"
+ ],
+ [
+  "6x",
+  "Industriële bakkerij"
+ ],
+ [
+  "bH",
+  "Industriële versnipper\\u00ADmachine"
+ ],
+ [
+  "dj",
+  "Jonge boom (spil)"
+ ],
+ [
+  "1K",
+  "Kalkoven"
+ ],
+ [
+  "7Y",
+  "Kalksteen"
+ ],
+ [
+  "g6",
+  "Kantoor\\u00ADartikelen"
+ ],
+ [
+  "d1",
+  "Kernbrandstof"
+ ],
+ [
+  "d2",
+  "Kernbrandstof (gebruikt)"
+ ],
+ [
+  "6X",
+  "Kipkarkas"
+ ],
+ [
+  "4c",
+  "Koeltoren"
+ ],
+ [
+  "4g",
+  "Koeltoren (groot)"
+ ],
+ [
+  "70",
+  "Kolen"
+ ],
+ [
+  "4m",
+  "Kolenbranderij"
+ ],
+ [
+  "79",
+  "Kookolie"
+ ],
+ [
+  "6V",
+  "Koolstof\\u00ADdioxide"
+ ],
+ [
+  "6U",
+  "Koolzaad"
+ ],
+ [
+  "7a",
+  "Koper"
+ ],
+ [
+  "5a",
+  "Koper elektrolyse"
+ ],
+ [
+  "7d",
+  "Koper schroot"
+ ],
+ [
+  "7b",
+  "Kopererts"
+ ],
+ [
+  "5V",
+  "Kraakinstallatie"
+ ],
+ [
+  "5l",
+  "Kristallisator"
+ ],
+ [
+  "7s",
+  "Kunstmest I"
+ ],
+ [
+  "7t",
+  "Kunstmest II"
+ ],
+ [
+  "8y",
+  "Kunststof"
+ ],
+ [
+  "8B",
+  "Kwarts"
+ ],
+ [
+  "cY",
+  "Kweekmantelbrandstof"
+ ],
+ [
+  "cZ",
+  "Kweekmantelbrandstof (verrijkt)"
+ ],
+ [
+  "7T",
+  "Laboratoriumapparatuur"
+ ],
+ [
+  "7U",
+  "Laboratoriumapparatuur II"
+ ],
+ [
+  "7V",
+  "Laboratoriumapparatuur III"
+ ],
+ [
+  "7W",
+  "Laboratoriumapparatuur IV"
+ ],
+ [
+  "3",
+  "Lagedrukturbine"
+ ],
+ [
+  "2",
+  "Lagedrukturbine II"
+ ],
+ [
+  "eR",
+  "Legeringmixer"
+ ],
+ [
+  "g1",
+  "Lens"
+ ],
+ [
+  "es",
+  "Lens polijstmachine"
+ ],
+ [
+  "7X",
+  "Lichte olie"
+ ],
+ [
+  "3y",
+  "Luchtscheidings\\u00ADinstallatie"
+ ],
+ [
+  "6J",
+  "Luchtvervuiling"
+ ],
+ [
+  "g2",
+  "Luxe goederen"
+ ],
+ [
+  "7e",
+  "Maïs"
+ ],
+ [
+  "7f",
+  "Maïspuree"
+ ],
+ [
+  "85",
+  "Mechanische energie"
+ ],
+ [
+  "84",
+  "Mechanische onderdelen"
+ ],
+ [
+  "86",
+  "Medische apparatuur"
+ ],
+ [
+  "87",
+  "Medische hulpmiddelen"
+ ],
+ [
+  "88",
+  "Medische hulpmiddelen II"
+ ],
+ [
+  "89",
+  "Medische hulpmiddelen III"
+ ],
+ [
+  "7v",
+  "Meel"
+ ],
+ [
+  "57",
+  "Metaalgieterij"
+ ],
+ [
+  "54",
+  "Metaalgieterij II"
+ ],
+ [
+  "3N",
+  "Microchip machine"
+ ],
+ [
+  "3A",
+  "Microchip machine II"
+ ],
+ [
+  "8b",
+  "Microchips"
+ ],
+ [
+  "8c",
+  "Microchips fase 1 a"
+ ],
+ [
+  "8d",
+  "Microchips fase 1 b"
+ ],
+ [
+  "8e",
+  "Microchips fase 1 c"
+ ],
+ [
+  "8f",
+  "Microchips fase 2 a"
+ ],
+ [
+  "8g",
+  "Microchips fase 2 b"
+ ],
+ [
+  "8h",
+  "Microchips fase 2 c"
+ ],
+ [
+  "8i",
+  "Microchips fase 3 a"
+ ],
+ [
+  "8j",
+  "Microchips fase 3 b"
+ ],
+ [
+  "8k",
+  "Microchips fase 3 c"
+ ],
+ [
+  "8l",
+  "Microchips fase 4 a"
+ ],
+ [
+  "8m",
+  "Microchips fase 4 b"
+ ],
+ [
+  "1X",
+  "Mixer"
+ ],
+ [
+  "bh",
+  "Mixer II"
+ ],
+ [
+  "8R",
+  "Mono zonnecel"
+ ],
+ [
+  "8s",
+  "Morfine"
+ ],
+ [
+  "da",
+  "MOX-brandstofstaaf"
+ ],
+ [
+  "8t",
+  "Nafta"
+ ],
+ [
+  "c8",
+  "Nucleaire opwerkings\\u00ADfabriek"
+ ],
+ [
+  "18",
+  "Oliepomp"
+ ],
+ [
+  "7Z",
+  "Onderhoud I"
+ ],
+ [
+  "80",
+  "Onderhoud II"
+ ],
+ [
+  "81",
+  "Onderhoud III"
+ ],
+ [
+  "6f",
+  "Onderhouds\\u00ADdepot"
+ ],
+ [
+  "6i",
+  "Onderhouds\\u00ADdepot (basis)"
+ ],
+ [
+  "6c",
+  "Onderhouds\\u00ADdepot II"
+ ],
+ [
+  "69",
+  "Onderhouds\\u00ADdepot III"
+ ],
+ [
+  "7j",
+  "Ontsmettingsmiddel"
+ ],
+ [
+  "7O",
+  "Onzuivere koper"
+ ],
+ [
+  "ad",
+  "Opslag radioactief afval"
+ ],
+ [
+  "7r",
+  "Organische meststof"
+ ],
+ [
+  "8z",
+  "Papaver"
+ ],
+ [
+  "db",
+  "Papier"
+ ],
+ [
+  "6R",
+  "Pekel"
+ ],
+ [
+  "bB",
+  "Pers"
+ ],
+ [
+  "dc",
+  "Plutonium"
+ ],
+ [
+  "66",
+  "Polymerisatie fabriek"
+ ],
+ [
+  "8K",
+  "Polysilicium"
+ ],
+ [
+  "8x",
+  "Printplaat"
+ ],
+ [
+  "8C",
+  "Recyclebare materialen"
+ ],
+ [
+  "72",
+  "Rekenkracht"
+ ],
+ [
+  "g9",
+  "Rode modder"
+ ],
+ [
+  "8E",
+  "Rubber"
+ ],
+ [
+  "5P",
+  "Rubberfabriek"
+ ],
+ [
+  "gb",
+  "Ruimtesondes"
+ ],
+ [
+  "gc",
+  "Ruimtevaartonderdelen"
+ ],
+ [
+  "gd",
+  "Ruimtevaartonderdelen (basis)"
+ ],
+ [
+  "7g",
+  "Ruwe olie"
+ ],
+ [
+  "ga",
+  "Saffier wafer"
+ ],
+ [
+  "k",
+  "Schoorsteen"
+ ],
+ [
+  "c",
+  "Schoorsteen (groot)"
+ ],
+ [
+  "8J",
+  "Server"
+ ],
+ [
+  "5n",
+  "Silicium reactor"
+ ],
+ [
+  "8L",
+  "Silicium wafer"
+ ],
+ [
+  "8M",
+  "Slak"
+ ],
+ [
+  "8O",
+  "Slib"
+ ],
+ [
+  "8P",
+  "Snack"
+ ],
+ [
+  "8T",
+  "Sojaboon"
+ ],
+ [
+  "d6",
+  "Splijtingsproduct"
+ ],
+ [
+  "g8",
+  "Spoor\\u00ADonderdelen"
+ ],
+ [
+  "8Y",
+  "Staal"
+ ],
+ [
+  "8D",
+  "Steen"
+ ],
+ [
+  "8u",
+  "Stikstof"
+ ],
+ [
+  "8W",
+  "Stoom (hogedruk)"
+ ],
+ [
+  "8X",
+  "Stoom (lagedruk)"
+ ],
+ [
+  "di",
+  "Stoom (oververhitte)"
+ ],
+ [
+  "8V",
+  "Stoom (verzwakt)"
+ ],
+ [
+  "1i",
+  "Stoomketel"
+ ],
+ [
+  "1u",
+  "Stoomketel (elektrisch)"
+ ],
+ [
+  "1m",
+  "Stoomketel (gas)"
+ ],
+ [
+  "dg",
+  "Stralingsvrij afval"
+ ],
+ [
+  "4",
+  "Stroomgenerator"
+ ],
+ [
+  "5",
+  "Stroomgenerator (groot)"
+ ],
+ [
+  "8Z",
+  "Suiker"
+ ],
+ [
+  "90",
+  "Suikerriet"
+ ],
+ [
+  "b4",
+  "Superdruk\\u00ADturbine"
+ ],
+ [
+  "6T",
+  "Taart"
+ ],
+ [
+  "9h",
+  "Tarwe"
+ ],
+ [
+  "1E",
+  "Thermische ontziltings\\u00ADinstallatie"
+ ],
+ [
+  "gf",
+  "Titaniumchloride"
+ ],
+ [
+  "gg",
+  "Titaniumchloride (puur)"
+ ],
+ [
+  "gh",
+  "Titaniumerts"
+ ],
+ [
+  "ge",
+  "Titaniumlegering"
+ ],
+ [
+  "gj",
+  "Titaniumslak"
+ ],
+ [
+  "gk",
+  "Titaniumspons"
+ ],
+ [
+  "92",
+  "Tofu"
+ ],
+ [
+  "98",
+  "Uranium\\u00ADbrandstof\\u00ADstaaf"
+ ],
+ [
+  "95",
+  "Uraniumerts"
+ ],
+ [
+  "96",
+  "Uraniumerts\\u00ADpoeder"
+ ],
+ [
+  "d3",
+  "Verarmd uranium"
+ ],
+ [
+  "bP",
+  "Verbrandings\\u00ADoven"
+ ],
+ [
+  "dh",
+  "Verbruikte MOX"
+ ],
+ [
+  "8U",
+  "Verbruikte splijtstof"
+ ],
+ [
+  "1A",
+  "Verdampings\\u00ADvijver"
+ ],
+ [
+  "1w",
+  "Verdampings\\u00ADvijver (verwarmd)"
+ ],
+ [
+  "6L",
+  "Verdovingsmiddelen"
+ ],
+ [
+  "4k",
+  "Verrijkings\\u00ADinstallatie"
+ ],
+ [
+  "d4",
+  "Verrijkt uranium (20%)"
+ ],
+ [
+  "d5",
+  "Verrijkt uranium (4%)"
+ ],
+ [
+  "4K",
+  "Vlamboogoven"
+ ],
+ [
+  "4C",
+  "Vlamboogoven II"
+ ],
+ [
+  "82",
+  "Vlees"
+ ],
+ [
+  "83",
+  "Vleessnippers"
+ ],
+ [
+  "gD",
+  "Vliegwiel"
+ ],
+ [
+  "s",
+  "Vloeistofafvoer"
+ ],
+ [
+  "7w",
+  "Voedsel\\u00ADpakket"
+ ],
+ [
+  "6p",
+  "Voedselfabriek"
+ ],
+ [
+  "6k",
+  "Voedselmolen"
+ ],
+ [
+  "9a",
+  "Voertuig\\u00ADonderdelen"
+ ],
+ [
+  "9b",
+  "Voertuig\\u00ADonderdelen II"
+ ],
+ [
+  "9c",
+  "Voertuig\\u00ADonderdelen III"
+ ],
+ [
+  "9f",
+  "Water"
+ ],
+ [
+  "1I",
+  "Waterkoeler"
+ ],
+ [
+  "7M",
+  "Waterstof"
+ ],
+ [
+  "7N",
+  "Waterstof\\u00ADfluoride"
+ ],
+ [
+  "62",
+  "Waterstof\\u00ADhervormer"
+ ],
+ [
+  "9g",
+  "Watervervuiling"
+ ],
+ [
+  "8H",
+  "Worst"
+ ],
+ [
+  "dm",
+  "Yellowcake"
+ ],
+ [
+  "8G",
+  "Zand"
+ ],
+ [
+  "8I",
+  "Zeewater"
+ ],
+ [
+  "1e",
+  "Zeewaterpomp"
+ ],
+ [
+  "1g",
+  "Zeewaterpomp (groot)"
+ ],
+ [
+  "8Q",
+  "Zonnecel"
+ ],
+ [
+  "6",
+  "Zonnepaneel"
+ ],
+ [
+  "7",
+  "Zonnepaneel (mono)"
+ ],
+ [
+  "8F",
+  "Zout"
+ ],
+ [
+  "6I",
+  "Zuur"
+ ],
+ [
+  "8w",
+  "Zuurstof"
+ ],
+ [
+  "5f",
+  "Zuurstof hoogoven"
+ ],
+ [
+  "5d",
+  "Zuurstof hoogoven II"
+ ],
+ [
+  "8S",
+  "Zuurwater"
+ ],
+ [
+  "64",
+  "Zuurwater\\u00ADstripper"
+ ],
+ [
+  "7J",
+  "Zware olie"
+ ],
+ [
+  "91",
+  "Zwavel"
+ ]
+]

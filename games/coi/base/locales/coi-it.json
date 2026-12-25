@@ -1,0 +1,1282 @@
+[
+ [
+  "8Y",
+  "Acciaio"
+ ],
+ [
+  "8r",
+  "Acciaio fuso"
+ ],
+ [
+  "6I",
+  "Acido"
+ ],
+ [
+  "9f",
+  "Acqua"
+ ],
+ [
+  "8S",
+  "Acqua acida"
+ ],
+ [
+  "8I",
+  "Acqua di mare"
+ ],
+ [
+  "6Y",
+  "Acqua refrigerata"
+ ],
+ [
+  "9e",
+  "Acque reflue"
+ ],
+ [
+  "fJ",
+  "Allumina"
+ ],
+ [
+  "fZ",
+  "Allumina idratata"
+ ],
+ [
+  "fK",
+  "Alluminio"
+ ],
+ [
+  "g3",
+  "Alluminio fuso"
+ ],
+ [
+  "fL",
+  "Alluminio riciclato"
+ ],
+ [
+  "fM",
+  "Alluminio riciclato pressato"
+ ],
+ [
+  "4T",
+  "Altoforno"
+ ],
+ [
+  "4M",
+  "Altoforno II"
+ ],
+ [
+  "6K",
+  "Ammoniaca"
+ ],
+ [
+  "6L",
+  "Anestetici"
+ ],
+ [
+  "6N",
+  "Antibiotici"
+ ],
+ [
+  "7L",
+  "Articoli per la casa"
+ ],
+ [
+  "3r",
+  "Assembly I"
+ ],
+ [
+  "3h",
+  "Assembly II"
+ ],
+ [
+  "2O",
+  "Assembly III"
+ ],
+ [
+  "2o",
+  "Assembly IV"
+ ],
+ [
+  "2d",
+  "Assembly V"
+ ],
+ [
+  "7T",
+  "Attrezzatura da laboratorio"
+ ],
+ [
+  "7U",
+  "Attrezzatura da laboratorio II"
+ ],
+ [
+  "7V",
+  "Attrezzatura da laboratorio III"
+ ],
+ [
+  "7W",
+  "Attrezzatura da laboratorio IV"
+ ],
+ [
+  "86",
+  "Attrezzatura medica"
+ ],
+ [
+  "8u",
+  "Azoto"
+ ],
+ [
+  "da",
+  "Barra di MOX"
+ ],
+ [
+  "98",
+  "Barra di uranio"
+ ],
+ [
+  "g2",
+  "Beni di lusso"
+ ],
+ [
+  "g0",
+  "Beni importati"
+ ],
+ [
+  "6O",
+  "Biomassa"
+ ],
+ [
+  "fN",
+  "Booster per asteroidi"
+ ],
+ [
+  "10",
+  "Bruciatore"
+ ],
+ [
+  "7Y",
+  "Calcare"
+ ],
+ [
+  "1i",
+  "Caldaia"
+ ],
+ [
+  "1m",
+  "Caldaia a gas"
+ ],
+ [
+  "1u",
+  "Caldaia elettrica"
+ ],
+ [
+  "90",
+  "Canna da zucchero"
+ ],
+ [
+  "4m",
+  "Carbonaia"
+ ],
+ [
+  "70",
+  "Carbone"
+ ],
+ [
+  "fQ",
+  "Carburante chimico"
+ ],
+ [
+  "6X",
+  "Carcassa di pollo"
+ ],
+ [
+  "82",
+  "Carne"
+ ],
+ [
+  "db",
+  "Carta"
+ ],
+ [
+  "eM",
+  "Cella elettrolitica"
+ ],
+ [
+  "8Q",
+  "Cella solare"
+ ],
+ [
+  "8R",
+  "Cella solare monocristallina"
+ ],
+ [
+  "6W",
+  "Cemento"
+ ],
+ [
+  "k",
+  "Ciminiera"
+ ],
+ [
+  "c",
+  "Ciminiera (grande)"
+ ],
+ [
+  "dl",
+  "Cippato di legno"
+ ],
+ [
+  "8x",
+  "Circuito stampato"
+ ],
+ [
+  "6Z",
+  "Cloro"
+ ],
+ [
+  "gf",
+  "Cloruro di titanio"
+ ],
+ [
+  "gg",
+  "Cloruro di titanio puro"
+ ],
+ [
+  "6U",
+  "Colza"
+ ],
+ [
+  "cY",
+  "Combustibile del mantello"
+ ],
+ [
+  "cZ",
+  "Combustibile del mantello (arricchito)"
+ ],
+ [
+  "d1",
+  "Combustibile del nocciolo"
+ ],
+ [
+  "d2",
+  "Combustibile del nocciolo (esausto)"
+ ],
+ [
+  "dh",
+  "Combustibile MOX esausto"
+ ],
+ [
+  "8U",
+  "Combustibile nucleare esausto"
+ ],
+ [
+  "bB",
+  "Compattatore"
+ ],
+ [
+  "74",
+  "Componenti di costruzione"
+ ],
+ [
+  "75",
+  "Componenti di costruzione II"
+ ],
+ [
+  "76",
+  "Componenti di costruzione III"
+ ],
+ [
+  "77",
+  "Componenti di costruzione IV"
+ ],
+ [
+  "g8",
+  "Componenti ferroviari"
+ ],
+ [
+  "84",
+  "Componenti meccanici"
+ ],
+ [
+  "9a",
+  "Componenti per veicoli"
+ ],
+ [
+  "9b",
+  "Componenti per veicoli II"
+ ],
+ [
+  "9c",
+  "Componenti per veicoli III"
+ ],
+ [
+  "gd",
+  "Componenti spaziali I"
+ ],
+ [
+  "gc",
+  "Componenti spaziali II"
+ ],
+ [
+  "71",
+  "Compost"
+ ],
+ [
+  "dm",
+  "Concentrato di uranio"
+ ],
+ [
+  "7w",
+  "Confezione di alimenti"
+ ],
+ [
+  "5l",
+  "Cristallizzatore"
+ ],
+ [
+  "6f",
+  "Deposito di manutenzione"
+ ],
+ [
+  "6i",
+  "Deposito di manutenzione (base)"
+ ],
+ [
+  "6c",
+  "Deposito di manutenzione II"
+ ],
+ [
+  "69",
+  "Deposito di manutenzione III"
+ ],
+ [
+  "ad",
+  "Deposito scorie radioattive"
+ ],
+ [
+  "O",
+  "Depuratore acque reflue"
+ ],
+ [
+  "M",
+  "Depuratore gas di scarico"
+ ],
+ [
+  "fW",
+  "Diamanti"
+ ],
+ [
+  "7h",
+  "Diesel"
+ ],
+ [
+  "S",
+  "Digestore anaerobico"
+ ],
+ [
+  "6V",
+  "Diossido di carbonio"
+ ],
+ [
+  "64",
+  "Disgregatore di acqua acida"
+ ],
+ [
+  "7j",
+  "Disinfettante"
+ ],
+ [
+  "1E",
+  "Dissalatore termico"
+ ],
+ [
+  "9",
+  "Distillatore base"
+ ],
+ [
+  "5J",
+  "Distillatore fase I"
+ ],
+ [
+  "5L",
+  "Distillatore fase II"
+ ],
+ [
+  "5N",
+  "Distillatore fase III"
+ ],
+ [
+  "7l",
+  "Elettricità"
+ ],
+ [
+  "7K",
+  "Elettrodomestici"
+ ],
+ [
+  "40",
+  "Elettrolizzatore"
+ ],
+ [
+  "5a",
+  "Elettrolizzatore di rame"
+ ],
+ [
+  "c0",
+  "Elettrolizzatore II"
+ ],
+ [
+  "7m",
+  "Elettronica"
+ ],
+ [
+  "78",
+  "Elettronica di consumo"
+ ],
+ [
+  "7n",
+  "Elettronica II"
+ ],
+ [
+  "7o",
+  "Elettronica III"
+ ],
+ [
+  "fY",
+  "Elettronica IV"
+ ],
+ [
+  "7p",
+  "Etanolo"
+ ],
+ [
+  "8O",
+  "Fanghi"
+ ],
+ [
+  "g9",
+  "Fango rosso"
+ ],
+ [
+  "7v",
+  "Farina"
+ ],
+ [
+  "7P",
+  "Ferro"
+ ],
+ [
+  "8p",
+  "Ferro fuso"
+ ],
+ [
+  "7S",
+  "Ferro riciclato"
+ ],
+ [
+  "d8",
+  "Ferro riciclato pressato"
+ ],
+ [
+  "7s",
+  "Fertilizzante I"
+ ],
+ [
+  "7t",
+  "Fertilizzante II"
+ ],
+ [
+  "7r",
+  "Fertilizzante organico"
+ ],
+ [
+  "7u",
+  "Filtro multistrato"
+ ],
+ [
+  "7N",
+  "Fluoruro di idrogeno"
+ ],
+ [
+  "5j",
+  "Formatrice del vetro"
+ ],
+ [
+  "5h",
+  "Formatrice del vetro II"
+ ],
+ [
+  "1K",
+  "Fornace"
+ ],
+ [
+  "4K",
+  "Fornace ad arco elettrico"
+ ],
+ [
+  "4C",
+  "Fornace ad arco elettrico II"
+ ],
+ [
+  "5f",
+  "Fornace ad ossigeno"
+ ],
+ [
+  "5d",
+  "Fornace ad ossigeno II"
+ ],
+ [
+  "5p",
+  "Fornace per l’oro"
+ ],
+ [
+  "87",
+  "Forniture mediche"
+ ],
+ [
+  "88",
+  "Forniture mediche II"
+ ],
+ [
+  "89",
+  "Forniture mediche III"
+ ],
+ [
+  "g6",
+  "Forniture per ufficio"
+ ],
+ [
+  "6x",
+  "Forno alimentare"
+ ],
+ [
+  "4A",
+  "Forno rotativo"
+ ],
+ [
+  "4x",
+  "Forno rotativo a gas"
+ ],
+ [
+  "4o",
+  "Frantumatore"
+ ],
+ [
+  "cf",
+  "Frantumatore (grande)"
+ ],
+ [
+  "3y",
+  "Frazionatore dell'aria"
+ ],
+ [
+  "7x",
+  "Frutta"
+ ],
+ [
+  "7y",
+  "Gas combustibile"
+ ],
+ [
+  "7q",
+  "Gas di scarico"
+ ],
+ [
+  "4",
+  "Generatore di elettricità"
+ ],
+ [
+  "5",
+  "Generatore di elettricità (grande)"
+ ],
+ [
+  "8",
+  "Generatore diesel"
+ ],
+ [
+  "b5",
+  "Generatore diesel II"
+ ],
+ [
+  "7I",
+  "Ghiaia"
+ ],
+ [
+  "8E",
+  "Gomma"
+ ],
+ [
+  "7H",
+  "Grafite"
+ ],
+ [
+  "9h",
+  "Grano"
+ ],
+ [
+  "7M",
+  "Idrogeno"
+ ],
+ [
+  "6p",
+  "Impianto alimentare"
+ ],
+ [
+  "5D",
+  "Impianto chimico"
+ ],
+ [
+  "5s",
+  "Impianto chimico II"
+ ],
+ [
+  "4k",
+  "Impianto di arricchimento"
+ ],
+ [
+  "57",
+  "Impianto di colata"
+ ],
+ [
+  "54",
+  "Impianto di colata II"
+ ],
+ [
+  "52",
+  "Impianto di colata raffreddato"
+ ],
+ [
+  "50",
+  "Impianto di colata raffreddato II"
+ ],
+ [
+  "bP",
+  "Inceneritore"
+ ],
+ [
+  "9g",
+  "Inquinamento dell'acqua"
+ ],
+ [
+  "6J",
+  "Inquinamento dell'aria"
+ ],
+ [
+  "73",
+  "Lastre di calcestruzzo"
+ ],
+ [
+  "ge",
+  "Lega di titanio"
+ ],
+ [
+  "g5",
+  "Lega di titanio fusa"
+ ],
+ [
+  "9i",
+  "Legno"
+ ],
+ [
+  "g1",
+  "Lenti"
+ ],
+ [
+  "93",
+  "Liquame tossico"
+ ],
+ [
+  "es",
+  "Lucidatore di lenti"
+ ],
+ [
+  "3N",
+  "Macchina per microchip"
+ ],
+ [
+  "3A",
+  "Macchina per microchip II"
+ ],
+ [
+  "7e",
+  "Mais"
+ ],
+ [
+  "6M",
+  "Mangime"
+ ],
+ [
+  "7Z",
+  "Manutenzione I"
+ ],
+ [
+  "80",
+  "Manutenzione II"
+ ],
+ [
+  "81",
+  "Manutenzione III"
+ ],
+ [
+  "8C",
+  "Materiali riciclabili"
+ ],
+ [
+  "de",
+  "Materiali riciclabili pressati"
+ ],
+ [
+  "8b",
+  "Microchip"
+ ],
+ [
+  "8c",
+  "Microchip fase 1a"
+ ],
+ [
+  "8d",
+  "Microchip fase 1b"
+ ],
+ [
+  "8e",
+  "Microchip fase 1c"
+ ],
+ [
+  "8f",
+  "Microchip fase 2a"
+ ],
+ [
+  "8g",
+  "Microchip fase 2b"
+ ],
+ [
+  "8j",
+  "Microchip fase 3b"
+ ],
+ [
+  "8k",
+  "Microchip fase 3c"
+ ],
+ [
+  "8l",
+  "Microchip fase 4a"
+ ],
+ [
+  "8m",
+  "Microchip fase 4b"
+ ],
+ [
+  "8h",
+  "Microchips fase 2c"
+ ],
+ [
+  "8i",
+  "Microchips fase 3a"
+ ],
+ [
+  "7C",
+  "Minerale d'oro"
+ ],
+ [
+  "7D",
+  "Minerale d'oro concentrato"
+ ],
+ [
+  "7E",
+  "Minerale d'oro frantumato"
+ ],
+ [
+  "7F",
+  "Minerale d'oro polverizzato"
+ ],
+ [
+  "fO",
+  "Minerale di bauxite"
+ ],
+ [
+  "fP",
+  "Minerale di bauxite polverizzato"
+ ],
+ [
+  "7Q",
+  "Minerale di ferro"
+ ],
+ [
+  "7R",
+  "Minerale di ferro frantumato"
+ ],
+ [
+  "7b",
+  "Minerale di rame"
+ ],
+ [
+  "7c",
+  "Minerale di rame frantumato"
+ ],
+ [
+  "gh",
+  "Minerale di titanio"
+ ],
+ [
+  "gi",
+  "Minerale di titanio frantumato"
+ ],
+ [
+  "95",
+  "Minerale di uranio"
+ ],
+ [
+  "96",
+  "Minerale di uranio polverizzato"
+ ],
+ [
+  "7A",
+  "Miscela di vetro"
+ ],
+ [
+  "1X",
+  "Miscelatore"
+ ],
+ [
+  "1S",
+  "Miscelatore di calcestruzzo"
+ ],
+ [
+  "1P",
+  "Miscelatore di calcestruzzo II"
+ ],
+ [
+  "1M",
+  "Miscelatore di calcestruzzo III"
+ ],
+ [
+  "eR",
+  "Miscelatore di leghe"
+ ],
+ [
+  "bh",
+  "Miscelatore II"
+ ],
+ [
+  "8s",
+  "Morfina"
+ ],
+ [
+  "6k",
+  "Mulino"
+ ],
+ [
+  "8t",
+  "Nafta"
+ ],
+ [
+  "fS",
+  "Nucleo composito"
+ ],
+ [
+  "fT",
+  "Nucleo composito base"
+ ],
+ [
+  "79",
+  "Olio da cucina"
+ ],
+ [
+  "7B",
+  "Oro"
+ ],
+ [
+  "7G",
+  "Oro riciclato"
+ ],
+ [
+  "d7",
+  "Oro riciclato pressato"
+ ],
+ [
+  "8w",
+  "Ossigeno"
+ ],
+ [
+  "6P",
+  "Pane"
+ ],
+ [
+  "fU",
+  "Pannello composito"
+ ],
+ [
+  "6",
+  "Pannello solare"
+ ],
+ [
+  "7",
+  "Pannello solare (monocristallino)"
+ ],
+ [
+  "8z",
+  "Papavero"
+ ],
+ [
+  "fX",
+  "Pasta diamantata"
+ ],
+ [
+  "8A",
+  "Patate"
+ ],
+ [
+  "7g",
+  "Petrolio greggio"
+ ],
+ [
+  "7X",
+  "Petrolio leggero"
+ ],
+ [
+  "8a",
+  "Petrolio medio"
+ ],
+ [
+  "7J",
+  "Petrolio pesante"
+ ],
+ [
+  "dj",
+  "Piantine"
+ ],
+ [
+  "8y",
+  "Plastica"
+ ],
+ [
+  "dc",
+  "Plutonio"
+ ],
+ [
+  "5P",
+  "Polimerizzatore di gomma"
+ ],
+ [
+  "66",
+  "Polimerizzatore di plastica"
+ ],
+ [
+  "1c",
+  "Pompa di iniezione gas"
+ ],
+ [
+  "1e",
+  "Pompa per acqua di mare"
+ ],
+ [
+  "1g",
+  "Pompa per acqua di mare (alta)"
+ ],
+ [
+  "1a",
+  "Pompa per acqua sotterranea"
+ ],
+ [
+  "18",
+  "Pompa petrolifera"
+ ],
+ [
+  "72",
+  "Potenza di calcolo"
+ ],
+ [
+  "85",
+  "Potenza meccanica"
+ ],
+ [
+  "d6",
+  "Prodotti di fissione"
+ ],
+ [
+  "7f",
+  "Purea di mais"
+ ],
+ [
+  "8B",
+  "Quarzo"
+ ],
+ [
+  "dd",
+  "Quarzo frantumato"
+ ],
+ [
+  "7a",
+  "Rame"
+ ],
+ [
+  "8n",
+  "Rame fuso"
+ ],
+ [
+  "7O",
+  "Rame impuro"
+ ],
+ [
+  "7d",
+  "Rame riciclato"
+ ],
+ [
+  "d0",
+  "Rame riciclato pressato"
+ ],
+ [
+  "5n",
+  "Reattore al silicio"
+ ],
+ [
+  "fR",
+  "Reattore compatto"
+ ],
+ [
+  "eq",
+  "Reattore di diamanti"
+ ],
+ [
+  "62",
+  "Reformer di idrogeno"
+ ],
+ [
+  "1I",
+  "Refrigeratore d’acqua"
+ ],
+ [
+  "9d",
+  "Rifiuti"
+ ],
+ [
+  "dk",
+  "Rifiuti pressati"
+ ],
+ [
+  "c8",
+  "Riprocessatore nucleare"
+ ],
+ [
+  "8D",
+  "Roccia"
+ ],
+ [
+  "8G",
+  "Sabbia"
+ ],
+ [
+  "d9",
+  "Sabbia artificiale"
+ ],
+ [
+  "6R",
+  "Salamoia"
+ ],
+ [
+  "8F",
+  "Sale"
+ ],
+ [
+  "8H",
+  "Salsiccia"
+ ],
+ [
+  "s",
+  "Scarico liquidi"
+ ],
+ [
+  "83",
+  "Scarti di carne"
+ ],
+ [
+  "8M",
+  "Scorie"
+ ],
+ [
+  "gj",
+  "Scorie di titanio"
+ ],
+ [
+  "8N",
+  "Scorie frantumate"
+ ],
+ [
+  "dg",
+  "Scorie nucleari inerti"
+ ],
+ [
+  "fV",
+  "Scorte equipaggio"
+ ],
+ [
+  "44",
+  "Serbatoio di fermentazione"
+ ],
+ [
+  "8J",
+  "Server"
+ ],
+ [
+  "8q",
+  "Silicio fuso"
+ ],
+ [
+  "8K",
+  "Silicio policristallino"
+ ],
+ [
+  "8P",
+  "Snack"
+ ],
+ [
+  "8T",
+  "Soia"
+ ],
+ [
+  "gb",
+  "Sonde spaziali"
+ ],
+ [
+  "gk",
+  "Spugna di titanio"
+ ],
+ [
+  "7i",
+  "Terra"
+ ],
+ [
+  "g4",
+  "Titanio fuso"
+ ],
+ [
+  "92",
+  "Tofu"
+ ],
+ [
+  "D",
+  "Torcia"
+ ],
+ [
+  "4c",
+  "Torre di raffreddamento"
+ ],
+ [
+  "4g",
+  "Torre di raffreddamento (grande)"
+ ],
+ [
+  "6T",
+  "Torta"
+ ],
+ [
+  "bH",
+  "Trituratore"
+ ],
+ [
+  "3",
+  "Turbina a bassa pressione"
+ ],
+ [
+  "2",
+  "Turbina a bassa pressione II"
+ ],
+ [
+  "1",
+  "Turbina ad alta pressione"
+ ],
+ [
+  "0",
+  "Turbina ad alta pressione II"
+ ],
+ [
+  "b4",
+  "Turbina super pressurizzata"
+ ],
+ [
+  "5V",
+  "Unità di cracking"
+ ],
+ [
+  "7k",
+  "Uova"
+ ],
+ [
+  "d4",
+  "Uranio arricchito (20%)"
+ ],
+ [
+  "d5",
+  "Uranio arricchito (4%)"
+ ],
+ [
+  "d3",
+  "Uranio impoverito"
+ ],
+ [
+  "df",
+  "Uranio riprocessato (1%)"
+ ],
+ [
+  "8X",
+  "Vapore a bassa pressione"
+ ],
+ [
+  "8W",
+  "Vapore ad alta pressione"
+ ],
+ [
+  "8V",
+  "Vapore esausto"
+ ],
+ [
+  "di",
+  "Vapore super pressurizzato"
+ ],
+ [
+  "1A",
+  "Vasca di evaporazione"
+ ],
+ [
+  "1w",
+  "Vasca di evaporazione riscaldata"
+ ],
+ [
+  "48",
+  "Vasca di sedimentazione"
+ ],
+ [
+  "99",
+  "Verdure"
+ ],
+ [
+  "7z",
+  "Vetro"
+ ],
+ [
+  "8o",
+  "Vetro fuso"
+ ],
+ [
+  "6S",
+  "Vetro riciclato"
+ ],
+ [
+  "gD",
+  "Volano"
+ ],
+ [
+  "8L",
+  "Wafer di silicio"
+ ],
+ [
+  "ga",
+  "Wafer di zaffiro"
+ ],
+ [
+  "91",
+  "Zolfo"
+ ],
+ [
+  "8Z",
+  "Zucchero"
+ ]
+]

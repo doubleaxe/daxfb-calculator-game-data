@@ -1,0 +1,1282 @@
+[
+ [
+  "6K",
+  "Amoniak"
+ ],
+ [
+  "6L",
+  "Anestetika"
+ ],
+ [
+  "6N",
+  "Antibiotika"
+ ],
+ [
+  "3r",
+  "Assembly I"
+ ],
+ [
+  "3h",
+  "Assembly II"
+ ],
+ [
+  "2O",
+  "Assembly III"
+ ],
+ [
+  "2o",
+  "Assembly IV"
+ ],
+ [
+  "2d",
+  "Assembly V"
+ ],
+ [
+  "9a",
+  "Autodíly"
+ ],
+ [
+  "9b",
+  "Autodíly II"
+ ],
+ [
+  "9c",
+  "Autodíly III"
+ ],
+ [
+  "7w",
+  "Balíček potravin"
+ ],
+ [
+  "fO",
+  "Bauxit"
+ ],
+ [
+  "fP",
+  "Bauxitový prášek"
+ ],
+ [
+  "73",
+  "Betonová deska"
+ ],
+ [
+  "6O",
+  "Biomasa"
+ ],
+ [
+  "8A",
+  "Brambora"
+ ],
+ [
+  "6W",
+  "Cement"
+ ],
+ [
+  "1e",
+  "Čerpadlo mořské vody"
+ ],
+ [
+  "1g",
+  "Čerpadlo mořské vody (Vysoký)"
+ ],
+ [
+  "1a",
+  "Čerpadlo na spodní vodu"
+ ],
+ [
+  "g9",
+  "Červený kal"
+ ],
+ [
+  "fQ",
+  "Chemické palivo"
+ ],
+ [
+  "5D",
+  "Chemický závod"
+ ],
+ [
+  "5s",
+  "Chemický závod II"
+ ],
+ [
+  "4c",
+  "Chladící věž"
+ ],
+ [
+  "52",
+  "Chlazená slévárna"
+ ],
+ [
+  "50",
+  "Chlazená slévárna II"
+ ],
+ [
+  "6Y",
+  "Chlazená voda"
+ ],
+ [
+  "6P",
+  "Chléb"
+ ],
+ [
+  "6Z",
+  "Chlór"
+ ],
+ [
+  "gf",
+  "Chlorid titanu"
+ ],
+ [
+  "gg",
+  "Chlorid titanu (čistý)"
+ ],
+ [
+  "M",
+  "Čistička plynů"
+ ],
+ [
+  "64",
+  "Čístička průmyslových odpadních vod"
+ ],
+ [
+  "g1",
+  "Čočky"
+ ],
+ [
+  "8Z",
+  "Cukr"
+ ],
+ [
+  "90",
+  "Cukrová třtina"
+ ],
+ [
+  "6i",
+  "Depo údržby (základní)"
+ ],
+ [
+  "6f",
+  "Depo údržby I"
+ ],
+ [
+  "6c",
+  "Depo údržby II"
+ ],
+ [
+  "69",
+  "Depo údržby III"
+ ],
+ [
+  "5J",
+  "Destilace (fáze I)"
+ ],
+ [
+  "5L",
+  "Destilace (fáze II)"
+ ],
+ [
+  "5N",
+  "Destilace (fáze III)"
+ ],
+ [
+  "7j",
+  "Dezinfekce"
+ ],
+ [
+  "fW",
+  "Diamant"
+ ],
+ [
+  "fX",
+  "Diamantová pasta"
+ ],
+ [
+  "eq",
+  "Diamantový reaktor"
+ ],
+ [
+  "7h",
+  "Diesel"
+ ],
+ [
+  "8",
+  "Dieselový generátor"
+ ],
+ [
+  "b5",
+  "Dieselový generátor II"
+ ],
+ [
+  "gb",
+  "Díly vesmírné sondy"
+ ],
+ [
+  "7L",
+  "Domácí potřeby"
+ ],
+ [
+  "7K",
+  "Domácí spotřebiče"
+ ],
+ [
+  "6T",
+  "Dort"
+ ],
+ [
+  "7c",
+  "Drcená měděná ruda"
+ ],
+ [
+  "8N",
+  "Drcená struska"
+ ],
+ [
+  "gi",
+  "Drcená titanová ruda"
+ ],
+ [
+  "7R",
+  "Drcená železná ruda"
+ ],
+ [
+  "7E",
+  "Drcená zlatá ruda"
+ ],
+ [
+  "dd",
+  "Drcený křemen"
+ ],
+ [
+  "dl",
+  "Dřevní štěpka"
+ ],
+ [
+  "9i",
+  "Dřevo"
+ ],
+ [
+  "4o",
+  "Drtič"
+ ],
+ [
+  "cf",
+  "Drtič (velký)"
+ ],
+ [
+  "8u",
+  "Dusík"
+ ],
+ [
+  "7l",
+  "elektřina"
+ ],
+ [
+  "40",
+  "Elektrolyzér"
+ ],
+ [
+  "c0",
+  "Elektrolyzér II"
+ ],
+ [
+  "5a",
+  "Elektrolyzér mědi"
+ ],
+ [
+  "7m",
+  "Elektronika"
+ ],
+ [
+  "7n",
+  "Elektronika II"
+ ],
+ [
+  "7o",
+  "Elektronika III"
+ ],
+ [
+  "fY",
+  "Elektronika IV"
+ ],
+ [
+  "7p",
+  "Ethanol"
+ ],
+ [
+  "44",
+  "Fermentační nádrž"
+ ],
+ [
+  "7u",
+  "Filtrační média"
+ ],
+ [
+  "7N",
+  "Fluorovodík"
+ ],
+ [
+  "4",
+  "Generátor energie"
+ ],
+ [
+  "5",
+  "Generátor energie (velký)"
+ ],
+ [
+  "7H",
+  "Grafit"
+ ],
+ [
+  "8E",
+  "Guma"
+ ],
+ [
+  "7i",
+  "Hlína"
+ ],
+ [
+  "fK",
+  "Hliník"
+ ],
+ [
+  "fL",
+  "Hliníkový šrot"
+ ],
+ [
+  "7s",
+  "Hnojivo I"
+ ],
+ [
+  "7t",
+  "Hnojivo II"
+ ],
+ [
+  "fZ",
+  "Hydratovaný oxid hlinitý"
+ ],
+ [
+  "g0",
+  "Importované zboží"
+ ],
+ [
+  "d1",
+  "Jaderné palivo"
+ ],
+ [
+  "d2",
+  "Jaderné palivo (vyhořelé)"
+ ],
+ [
+  "8O",
+  "Kal"
+ ],
+ [
+  "g6",
+  "Kancelářské potřeby"
+ ],
+ [
+  "4m",
+  "Karbonizér"
+ ],
+ [
+  "8H",
+  "Klobása"
+ ],
+ [
+  "g8",
+  "Kolejnice"
+ ],
+ [
+  "k",
+  "Komín"
+ ],
+ [
+  "c",
+  "Komín (Velký)"
+ ],
+ [
+  "fR",
+  "Kompaktní reaktor"
+ ],
+ [
+  "71",
+  "Kompost"
+ ],
+ [
+  "fS",
+  "Kompozitní jádro"
+ ],
+ [
+  "fU",
+  "Kompozitní panel"
+ ],
+ [
+  "7D",
+  "Koncentrát zlaté rudy"
+ ],
+ [
+  "1i",
+  "Kotel"
+ ],
+ [
+  "1u",
+  "Kotel (elektrický)"
+ ],
+ [
+  "1m",
+  "Kotel (zemní plyn)"
+ ],
+ [
+  "5V",
+  "Krakovací jednotka"
+ ],
+ [
+  "8B",
+  "Křemen"
+ ],
+ [
+  "8K",
+  "Křemík (poly)"
+ ],
+ [
+  "5n",
+  "Křemíkový krystalizátor"
+ ],
+ [
+  "6M",
+  "Krmivo pro zvířata"
+ ],
+ [
+  "5l",
+  "Krystalizátor"
+ ],
+ [
+  "7e",
+  "Kukuřice"
+ ],
+ [
+  "7f",
+  "Kukuřičná kaše"
+ ],
+ [
+  "6X",
+  "Kuřecí skelet"
+ ],
+ [
+  "8S",
+  "Kyselá voda"
+ ],
+ [
+  "6I",
+  "Kyselina"
+ ],
+ [
+  "8w",
+  "Kyslík"
+ ],
+ [
+  "5f",
+  "Kyslíková pec"
+ ],
+ [
+  "5d",
+  "Kyslíková pec II"
+ ],
+ [
+  "7T",
+  "Laboratorní vybavení"
+ ],
+ [
+  "7U",
+  "Laboratorní vybavení II"
+ ],
+ [
+  "7V",
+  "Laboratorní vybavení III"
+ ],
+ [
+  "7W",
+  "Laboratorní vybavení IV"
+ ],
+ [
+  "7X",
+  "Lehký olej"
+ ],
+ [
+  "es",
+  "Leštič čoček"
+ ],
+ [
+  "bB",
+  "Lis"
+ ],
+ [
+  "fM",
+  "Lisovaný hliníkový šrot"
+ ],
+ [
+  "d0",
+  "Lisovaný měděný šrot"
+ ],
+ [
+  "dk",
+  "Lisovaný odpad"
+ ],
+ [
+  "de",
+  "Lisovaný recyklát"
+ ],
+ [
+  "d8",
+  "Lisovaný železný šrot"
+ ],
+ [
+  "d7",
+  "Lisovaný zlatý šrot"
+ ],
+ [
+  "g2",
+  "Luxusní zboží"
+ ],
+ [
+  "8z",
+  "Mák"
+ ],
+ [
+  "82",
+  "Maso"
+ ],
+ [
+  "85",
+  "mechanická síla"
+ ],
+ [
+  "84",
+  "Mechanické části"
+ ],
+ [
+  "7a",
+  "Měď"
+ ],
+ [
+  "7b",
+  "Měděná ruda"
+ ],
+ [
+  "7d",
+  "Měděný šrot"
+ ],
+ [
+  "1S",
+  "Míchačka betonu"
+ ],
+ [
+  "1P",
+  "Míchačka betonu II"
+ ],
+ [
+  "1M",
+  "Míchačka betonu III"
+ ],
+ [
+  "eR",
+  "Míchačka slitin"
+ ],
+ [
+  "3N",
+  "Mikročipové zařízení"
+ ],
+ [
+  "3A",
+  "Mikročipové zařízení II"
+ ],
+ [
+  "8b",
+  "Mikročipy"
+ ],
+ [
+  "8c",
+  "Mikročipy fáze 1 a"
+ ],
+ [
+  "8d",
+  "Mikročipy fáze 1 b"
+ ],
+ [
+  "8e",
+  "Mikročipy fáze 1 c"
+ ],
+ [
+  "8f",
+  "Mikročipy fáze 2 a"
+ ],
+ [
+  "8g",
+  "Mikročipy fáze 2 b"
+ ],
+ [
+  "8h",
+  "Mikročipy fáze 2 c"
+ ],
+ [
+  "8i",
+  "Mikročipy fáze 3 a"
+ ],
+ [
+  "8j",
+  "Mikročipy fáze 3 b"
+ ],
+ [
+  "8k",
+  "Mikročipy fáze 3 c"
+ ],
+ [
+  "8l",
+  "Mikročipy fáze 4 a"
+ ],
+ [
+  "8m",
+  "Mikročipy fáze 4 b"
+ ],
+ [
+  "6k",
+  "Mlýn"
+ ],
+ [
+  "8R",
+  "Mono solární článek"
+ ],
+ [
+  "8s",
+  "Morfium"
+ ],
+ [
+  "8I",
+  "Mořská voda"
+ ],
+ [
+  "7v",
+  "Mouka"
+ ],
+ [
+  "da",
+  "MOX tyč"
+ ],
+ [
+  "8t",
+  "Nafta"
+ ],
+ [
+  "7O",
+  "Nečistá měď"
+ ],
+ [
+  "3",
+  "Nízkotlaká turbína"
+ ],
+ [
+  "2",
+  "Nízkotlaká turbína II"
+ ],
+ [
+  "4K",
+  "Oblouková pec"
+ ],
+ [
+  "4C",
+  "Oblouková pec II"
+ ],
+ [
+  "d4",
+  "Obohacený uran (20%)"
+ ],
+ [
+  "d5",
+  "Obohacený uran (4%)"
+ ],
+ [
+  "4k",
+  "Obohacování uranu"
+ ],
+ [
+  "8Y",
+  "Ocel"
+ ],
+ [
+  "1I",
+  "Ochlazovač vody"
+ ],
+ [
+  "d3",
+  "Ochuzený uran"
+ ],
+ [
+  "3y",
+  "Oddělovač vzduchu"
+ ],
+ [
+  "9d",
+  "Odpad"
+ ],
+ [
+  "9e",
+  "Odpadní voda"
+ ],
+ [
+  "1A",
+  "Odpařovací bazén"
+ ],
+ [
+  "1w",
+  "Odpařovací bazén (vyhřívaný)"
+ ],
+ [
+  "83",
+  "Odřezky z masa"
+ ],
+ [
+  "s",
+  "Odtokové potrubí"
+ ],
+ [
+  "79",
+  "Olej na vaření"
+ ],
+ [
+  "7r",
+  "Organické hnojivo"
+ ],
+ [
+  "7x",
+  "Ovoce"
+ ],
+ [
+  "fJ",
+  "Oxid hlinitý"
+ ],
+ [
+  "6V",
+  "Oxid uhličitý"
+ ],
+ [
+  "db",
+  "Papír"
+ ],
+ [
+  "8X",
+  "Pára (N.Tlak)"
+ ],
+ [
+  "di",
+  "Pára (super)"
+ ],
+ [
+  "8W",
+  "Pára (V.Tlak)"
+ ],
+ [
+  "8x",
+  "PCB"
+ ],
+ [
+  "5p",
+  "Pec na zlato"
+ ],
+ [
+  "6x",
+  "Pekárna"
+ ],
+ [
+  "8G",
+  "Písek"
+ ],
+ [
+  "8y",
+  "Plast"
+ ],
+ [
+  "cY",
+  "Plášťové palivo"
+ ],
+ [
+  "cZ",
+  "Plášťové palivo (Obohacené)"
+ ],
+ [
+  "dc",
+  "Plutonium"
+ ],
+ [
+  "7y",
+  "Plyn"
+ ],
+ [
+  "66",
+  "Polymerizační zařízení"
+ ],
+ [
+  "96",
+  "Prášek uranové rudy"
+ ],
+ [
+  "7F",
+  "Prášek zlaté rudy"
+ ],
+ [
+  "df",
+  "Přepracovaný uran (1%)"
+ ],
+ [
+  "1X",
+  "Průmyslová míchačka"
+ ],
+ [
+  "bh",
+  "Průmyslová míchačka II"
+ ],
+ [
+  "9h",
+  "Pšenice"
+ ],
+ [
+  "8C",
+  "Recyklát"
+ ],
+ [
+  "6U",
+  "Řepka"
+ ],
+ [
+  "18",
+  "Ropný vrt"
+ ],
+ [
+  "4A",
+  "Rotační pec"
+ ],
+ [
+  "4x",
+  "Rotační pec (plyn)"
+ ],
+ [
+  "6S",
+  "Rozbité sklo"
+ ],
+ [
+  "8n",
+  "Roztavená měď"
+ ],
+ [
+  "8r",
+  "Roztavená ocel"
+ ],
+ [
+  "g5",
+  "Roztavená titanová slitina"
+ ],
+ [
+  "8o",
+  "Roztavené sklo"
+ ],
+ [
+  "8p",
+  "Roztavené železo"
+ ],
+ [
+  "g3",
+  "Roztavený hliník"
+ ],
+ [
+  "8q",
+  "Roztavený křemík"
+ ],
+ [
+  "g4",
+  "Roztavený titan"
+ ],
+ [
+  "ga",
+  "Safírová destička"
+ ],
+ [
+  "dj",
+  "Sazenice stromu"
+ ],
+ [
+  "8J",
+  "Server"
+ ],
+ [
+  "gD",
+  "Setrvačník"
+ ],
+ [
+  "8L",
+  "Silikonové destičky"
+ ],
+ [
+  "91",
+  "Síra"
+ ],
+ [
+  "8D",
+  "Skála"
+ ],
+ [
+  "bH",
+  "Skartovač"
+ ],
+ [
+  "ad",
+  "Sklad radioaktivního odpadu"
+ ],
+ [
+  "5j",
+  "Sklář"
+ ],
+ [
+  "5h",
+  "Sklář II"
+ ],
+ [
+  "7A",
+  "Skleněná směs"
+ ],
+ [
+  "7z",
+  "Sklo"
+ ],
+ [
+  "57",
+  "Slévárna"
+ ],
+ [
+  "54",
+  "Slévárna II"
+ ],
+ [
+  "8T",
+  "Sója"
+ ],
+ [
+  "8Q",
+  "Solární článek"
+ ],
+ [
+  "6",
+  "Solární panel"
+ ],
+ [
+  "7",
+  "Solární panel (mono)"
+ ],
+ [
+  "6R",
+  "Solný roztok"
+ ],
+ [
+  "gc",
+  "Součásti stanice"
+ ],
+ [
+  "gd",
+  "Součásti stanice (základní)"
+ ],
+ [
+  "fN",
+  "Součástky trysek na asteroid"
+ ],
+ [
+  "D",
+  "Spalovač odpadních plynů"
+ ],
+ [
+  "10",
+  "Spalovna (na tuhá paliva)"
+ ],
+ [
+  "bP",
+  "Spalovna odpadu"
+ ],
+ [
+  "78",
+  "Spotřební elektronika"
+ ],
+ [
+  "74",
+  "Stavební díly"
+ ],
+ [
+  "75",
+  "Stavební díly II"
+ ],
+ [
+  "76",
+  "Stavební díly III"
+ ],
+ [
+  "77",
+  "Stavební díly IV"
+ ],
+ [
+  "d6",
+  "Štěpný produkt"
+ ],
+ [
+  "7I",
+  "Štěrk"
+ ],
+ [
+  "8a",
+  "Střední olej"
+ ],
+ [
+  "8M",
+  "Struska"
+ ],
+ [
+  "8F",
+  "Sůl"
+ ],
+ [
+  "b4",
+  "Supertlaká turbína"
+ ],
+ [
+  "7g",
+  "Surová ropa"
+ ],
+ [
+  "8P",
+  "Svačina"
+ ],
+ [
+  "1E",
+  "Tepelný odsolovač"
+ ],
+ [
+  "7J",
+  "Těžký olej"
+ ],
+ [
+  "gk",
+  "Titanová houba"
+ ],
+ [
+  "gh",
+  "Titanová ruda"
+ ],
+ [
+  "ge",
+  "Titanová slitina"
+ ],
+ [
+  "gj",
+  "Titanová struska"
+ ],
+ [
+  "92",
+  "Tofu"
+ ],
+ [
+  "93",
+  "Toxická břečka"
+ ],
+ [
+  "7Z",
+  "Údržba I"
+ ],
+ [
+  "80",
+  "Údržba II"
+ ],
+ [
+  "81",
+  "Údržba III"
+ ],
+ [
+  "70",
+  "Uhlí"
+ ],
+ [
+  "d9",
+  "Umělý písek"
+ ],
+ [
+  "95",
+  "Uranová ruda"
+ ],
+ [
+  "98",
+  "Uranová tyč"
+ ],
+ [
+  "48",
+  "Usazovací nádrž"
+ ],
+ [
+  "7Y",
+  "Vápenec"
+ ],
+ [
+  "7k",
+  "Vejce"
+ ],
+ [
+  "4g",
+  "Velká chladicí věž"
+ ],
+ [
+  "9f",
+  "Voda"
+ ],
+ [
+  "7M",
+  "Vodík"
+ ],
+ [
+  "62",
+  "Vodíkový reformátor"
+ ],
+ [
+  "1c",
+  "Vstřikovací čerpadlo plynu"
+ ],
+ [
+  "8V",
+  "Vyčerpaná pára"
+ ],
+ [
+  "S",
+  "Vyhnívací jímka"
+ ],
+ [
+  "8U",
+  "Vyhořelé palivo"
+ ],
+ [
+  "dh",
+  "Vyhořelý MOX"
+ ],
+ [
+  "1K",
+  "Vypalovací pec"
+ ],
+ [
+  "72",
+  "Výpočty"
+ ],
+ [
+  "dg",
+  "Vyřazený odpad"
+ ],
+ [
+  "eM",
+  "Výrobna hliníku"
+ ],
+ [
+  "5P",
+  "Výrobník gumy"
+ ],
+ [
+  "4T",
+  "Vysoká pec"
+ ],
+ [
+  "4M",
+  "Vysoká pec II"
+ ],
+ [
+  "1",
+  "Vysokotlaká turbína"
+ ],
+ [
+  "0",
+  "Vysokotlaká turbína II"
+ ],
+ [
+  "dm",
+  "Yellowcake"
+ ],
+ [
+  "9",
+  "Základní destilátor"
+ ],
+ [
+  "fT",
+  "Základní kompozitní jádro"
+ ],
+ [
+  "fV",
+  "Zásoby posádky"
+ ],
+ [
+  "c8",
+  "Závod na přepracování jaderných materiálů"
+ ],
+ [
+  "86",
+  "Zdravotní vybavení"
+ ],
+ [
+  "87",
+  "Zdravotnický materiál"
+ ],
+ [
+  "88",
+  "Zdravotnický materiál II"
+ ],
+ [
+  "89",
+  "Zdravotnický materiál III"
+ ],
+ [
+  "99",
+  "Zelenina"
+ ],
+ [
+  "7Q",
+  "Železná ruda"
+ ],
+ [
+  "7S",
+  "Železný šrot"
+ ],
+ [
+  "7P",
+  "Železo"
+ ],
+ [
+  "7C",
+  "Zlatá ruda"
+ ],
+ [
+  "7B",
+  "Zlato"
+ ],
+ [
+  "7G",
+  "Zlatý šrot"
+ ],
+ [
+  "9g",
+  "Znečištění vody"
+ ],
+ [
+  "6J",
+  "Znečištění vzduchu"
+ ],
+ [
+  "7q",
+  "Zplodiny"
+ ],
+ [
+  "6p",
+  "Zpracování jídla"
+ ],
+ [
+  "O",
+  "Zpracování odpadu"
+ ]
+]
