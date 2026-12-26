@@ -1,0 +1,92 @@
+{
+ "locales": [
+  {
+   "file": "ca.json",
+   "locale": "ca"
+  },
+  {
+   "file": "cs.json",
+   "locale": "cs"
+  },
+  {
+   "file": "de.json",
+   "locale": "de"
+  },
+  {
+   "file": "en.json",
+   "locale": "en"
+  },
+  {
+   "file": "en_GB.json",
+   "locale": "en_GB"
+  },
+  {
+   "file": "es.json",
+   "locale": "es"
+  },
+  {
+   "file": "et.json",
+   "locale": "et"
+  },
+  {
+   "file": "fr.json",
+   "locale": "fr"
+  },
+  {
+   "file": "hu.json",
+   "locale": "hu"
+  },
+  {
+   "file": "it.json",
+   "locale": "it"
+  },
+  {
+   "file": "ja.json",
+   "locale": "ja"
+  },
+  {
+   "file": "ko.json",
+   "locale": "ko"
+  },
+  {
+   "file": "nb_NO.json",
+   "locale": "nb_NO"
+  },
+  {
+   "file": "nl.json",
+   "locale": "nl"
+  },
+  {
+   "file": "pl.json",
+   "locale": "pl"
+  },
+  {
+   "file": "pt_BR.json",
+   "locale": "pt_BR"
+  },
+  {
+   "file": "ru.json",
+   "locale": "ru"
+  },
+  {
+   "file": "sv.json",
+   "locale": "sv"
+  },
+  {
+   "file": "tr.json",
+   "locale": "tr"
+  },
+  {
+   "file": "uk.json",
+   "locale": "uk"
+  },
+  {
+   "file": "zh_Hans.json",
+   "locale": "zh_Hans"
+  },
+  {
+   "file": "zh_Hant.json",
+   "locale": "zh_Hant"
+  }
+ ]
+}
